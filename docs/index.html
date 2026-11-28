@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كريزي لودو | Crazy Ludo</title>
+<meta name="description" content="كريزي لودو: لودو، تعبان شقي ودومينو في لعبة واحدة على أندرويد. أونلاين مع صحابك أو ضد الكمبيوتر. مجانية وبدون إعلانات.">
+<meta name="theme-color" content="#0d1a4a">
+<meta property="og:title" content="كريزي لودو | Crazy Ludo">
+<meta property="og:description" content="لودو وتعبان شقي ودومينو مع صحابك. مجانية، بدون إعلانات.">
+<meta property="og:image" content="assets/logo-ar.webp">
+<link rel="icon" href="assets/icon.webp">
+<style>
+@font-face{font-family:Cairo;src:url(assets/cairo.woff) format("woff");font-weight:200 1000;font-display:swap}
+:root{--navy:#1B2C6B;--deep:#0b1640;--panel:#232F64;--gold:#FFC53D;--gold2:#FFD54F;--ice:#DDE3FF;--soft:#9FB4E6;--red:#EF5350}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,sans-serif;background:var(--deep);color:#fff;overflow-x:hidden;line-height:1.6}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(120% 70% at 50% 0%,#2a43a3 0%,var(--navy) 38%,var(--deep) 80%)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:rgba(11,22,64,.7);border-bottom:1px solid rgba(255,197,61,.18)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;color:var(--gold);text-decoration:none}
+nav .brand img{width:34px;height:34px;border-radius:9px}
+.nav-r{display:flex;gap:10px;align-items:center}
+.pill{border:2px solid var(--gold);color:var(--gold);background:transparent;border-radius:99px;padding:3px 14px;font:800 14px Cairo;cursor:pointer;text-decoration:none}
+.pill:hover{background:var(--gold);color:#201500}
+/* hero */
+.hero{position:relative;text-align:center;padding:34px 0 60px;overflow:hidden}
+.beam{position:absolute;top:-40px;width:34vw;height:120%;background:linear-gradient(180deg,rgba(255,236,160,.28),transparent 70%);filter:blur(14px);transform-origin:top;z-index:-1;animation:sway 7s ease-in-out infinite alternate}
+.beam.b1{left:6%;transform:rotate(14deg)}.beam.b2{right:6%;transform:rotate(-14deg);animation-delay:-3s}
+@keyframes sway{to{opacity:.45;transform:rotate(0deg)}}
+.logo{width:min(380px,78vw);margin:0 auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5));animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(-1.5deg)}}
+h1{text-wrap:balance;font-size:clamp(28px,6.4vw,54px);font-weight:900;line-height:1.25;margin:8px 0 6px;text-shadow:0 4px 0 rgba(0,0,0,.35)}
+h1 em{font-style:normal;color:var(--gold);}
+.tag{font-size:clamp(20px,4.6vw,28px);font-weight:900;color:var(--ice);margin-bottom:6px}
+.sub{color:var(--ice);font-size:clamp(16px,3.6vw,21px);max-width:620px;margin:0 auto 22px}
+.cta{display:inline-flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#2a1b00;font-weight:900;font-size:clamp(20px,5vw,27px);padding:14px 40px;border-radius:22px;background:linear-gradient(180deg,#ffe38a,var(--gold) 55%,#f0a400);box-shadow:0 7px 0 #a86f00,0 18px 34px rgba(255,197,61,.35);animation:pulse 2.2s infinite;position:relative;transition:transform .12s}
+.cta small{font-size:13px;font-weight:700;opacity:.8}
+.cta:active{transform:translateY(5px);box-shadow:0 2px 0 #a86f00}
+@keyframes pulse{50%{box-shadow:0 7px 0 #a86f00,0 18px 54px rgba(255,197,61,.75)}}
+.meta{margin-top:14px;color:var(--soft);font-size:14px}
+.meta b{color:var(--ice)}
+/* floaters */
+.float{position:absolute;z-index:-1;pointer-events:none;opacity:.95;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-22px) rotate(8deg)}}
+.pawn{width:46px;height:78px;position:absolute}
+.pawn::before{content:"";position:absolute;left:11px;top:0;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9,transparent 40%),var(--c)}
+.pawn::after{content:"";position:absolute;left:0;bottom:0;width:46px;height:58px;border-radius:50% 50% 12px 12px/70% 70% 12px 12px;clip-path:polygon(32% 0,68% 0,100% 100%,0 100%);background:linear-gradient(90deg,#fff3 0,transparent 35%),var(--c)}
+.die{width:54px;height:54px;border-radius:14px;background:#fff;box-shadow:inset -4px -5px 0 #0002,0 8px 16px #0005;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:9px;gap:2px}
+.die i{width:100%;height:100%;border-radius:50%;background:#111;transform:scale(.8)}
+.star{position:absolute;color:var(--gold);animation:tw 2.6s infinite}
+@keyframes tw{50%{opacity:.2;transform:scale(.5)}}
+/* sections */
+section{padding:56px 0;position:relative}
+h2{text-align:center;font-size:clamp(26px,5.5vw,42px);font-weight:900;color:var(--gold);margin-bottom:8px;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.lead{text-align:center;color:var(--ice);max-width:640px;margin:0 auto 32px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,#2c3b82,var(--panel));border:2.5px solid var(--c,var(--gold));border-radius:24px;padding:22px;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:transform .25s}
+.card:hover{transform:translateY(-6px) rotate(-.6deg)}
+.card .ic{font-size:40px}
+.card h3{font-size:24px;color:var(--gold2);font-weight:900}
+.card p{color:var(--ice)}
+/* dice game */
+.dicebox{display:flex;flex-direction:column;align-items:center;gap:18px}
+.scene{width:110px;height:110px;perspective:600px;cursor:pointer;margin:6px 0}
+.cube{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.face{position:absolute;inset:0;background:#fff;border-radius:20px;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:16px;box-shadow:inset 0 0 0 3px #e6e9f5,inset -6px -8px 0 #0002}
+.face i{border-radius:50%;background:#14193a;margin:3px}
+.f1{transform:rotateY(0) translateZ(55px)}.f2{transform:rotateY(90deg) translateZ(55px)}.f3{transform:rotateX(90deg) translateZ(55px)}
+.f4{transform:rotateX(-90deg) translateZ(55px)}.f5{transform:rotateY(-90deg) translateZ(55px)}.f6{transform:rotateY(180deg) translateZ(55px)}
+.say{font-size:22px;font-weight:800;color:var(--gold2);min-height:36px;text-align:center}
+/* carousel */
+.car{position:relative}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 8vw 34px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.ph{margin:0;flex:0 0 min(260px,66vw);scroll-snap-align:center;border-radius:34px;border:6px solid #0a0f2c;background:#0a0f2c;box-shadow:0 0 0 2px var(--gold),0 20px 40px rgba(0,0,0,.55);overflow:hidden;transition:transform .3s}
+.ph:hover{transform:translateY(-8px) scale(1.02)}
+.ph img{width:100%;height:auto;aspect-ratio:1/2;object-fit:cover}
+.ph figcaption{padding:8px;text-align:center;font-weight:800;font-size:14px;color:var(--gold2);background:#0a0f2c}
+.arrow{position:absolute;top:44%;width:46px;height:46px;border-radius:50%;border:2px solid var(--gold);background:rgba(11,22,64,.85);color:var(--gold);font-size:22px;cursor:pointer;z-index:3;display:none}
+.arrow.l{left:8px}.arrow.r{right:8px}
+@media(min-width:900px){.arrow{display:block}.track{padding:20px calc(50% - 530px)}}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.step{position:relative;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,197,61,.35);border-radius:22px;padding:26px 20px 20px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;inset-inline-start:18px;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#2a1b00;font-weight:900;font-size:22px;display:grid;place-items:center;box-shadow:0 4px 0 #a86f00}
+.step b{color:var(--gold2);font-size:19px}
+.step p{color:var(--ice)}
+.pawns{display:flex;gap:8px;justify-content:center;margin-top:20px}
+.dot{width:20px;height:20px;border-radius:50%}
+/* install */
+.install{background:rgba(0,0,0,.25);border:1.5px dashed rgba(255,197,61,.5);border-radius:22px;padding:22px 26px;max-width:720px;margin:26px auto 0;color:var(--ice)}
+.install ol{padding-inline-start:22px}
+.install h3{color:var(--gold);margin-bottom:6px}
+.about{max-width:720px;margin:0 auto;text-align:center;color:var(--ice)}
+footer{padding:34px 0 50px;text-align:center;color:var(--soft);font-size:14px;border-top:1px solid rgba(255,197,61,.15)}
+canvas#cf{position:fixed;inset:0;pointer-events:none;z-index:50}
+@media(max-width:700px){.hero .die{display:none}.float{opacity:.8}.float .pawn{transform:scale(.8)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="cf"></canvas>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/icon.webp" alt="" width="34" height="34"><span data-t="brand">كريزي لودو</span></a>
+  <div class="nav-r"><a class="pill" href="#get" data-t="navdl">حمّل</a><button class="pill" id="lang" aria-label="language">EN</button></div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="beam b1"></div><div class="beam b2"></div>
+  <div class="float" style="left:5%;top:90px;animation-delay:-1s"><div class="pawn" style="--c:#e53935"></div></div>
+  <div class="float" style="right:6%;top:130px;animation-delay:-3s"><div class="pawn" style="--c:#fdd835"></div></div>
+  <div class="float" style="left:12%;top:360px;animation-delay:-2s;transform:scale(.7)"><div class="pawn" style="--c:#43a047"></div></div>
+  <div class="float" style="right:13%;top:380px;animation-delay:-4s;transform:scale(.7)"><div class="pawn" style="--c:#1e88e5"></div></div>
+  <div class="float" style="left:20%;top:40px;animation-delay:-2.5s"><div class="die"><i></i><i style="grid-area:3/1"></i><i style="grid-area:2/2"></i><i style="grid-area:1/3"></i><i style="grid-area:3/3"></i><i style="grid-area:1/1"></i></div></div>
+  <div class="float" style="right:21%;top:60px;animation-delay:-5s"><div class="die" style="transform:rotate(18deg)"><i style="grid-area:1/1"></i><i style="grid-area:2/2"></i><i style="grid-area:3/3"></i></div></div>
+  <span class="star" style="left:30%;top:150px">✦</span><span class="star" style="right:28%;top:210px;animation-delay:-1s">✦</span><span class="star" style="left:8%;top:260px;animation-delay:-2s">✦</span><span class="star" style="right:9%;top:290px;animation-delay:-.5s">✦</span>
+  <div class="wrap">
+    <img class="logo" id="logo" src="assets/logo-ar.webp" alt="كريزي لودو" width="380" height="380" fetchpriority="high">
+    <h1 data-t="h1" data-html="1">اضرب واهرب.. <em>دي كريزي لودو!</em></h1>
+    <p class="tag" data-t="tag">الزهر بيتكلم مصري</p>
+    <p class="sub" data-t="sub">لودو وتعبان شقي ودومينو في لعبة واحدة. العب أونلاين مع صحابك أو اتحدّى الكمبيوتر. مجانية وبدون إعلانات.</p>
+    <a class="cta" id="dl" href="https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.17.apk" rel="noopener"><span data-t="dl">⬇ حمّل اللعبة</span><small id="dlsmall" data-t="dlsmall">ملف APK لأندرويد</small></a>
+    <p class="meta"><span data-t="ver">آخر إصدار</span>: <b id="verv">0.17</b> · <span data-t="size">حوالي 6 ميجا</span> · <span data-t="free">مجانية</span></p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2 class="rv" data-t="s_games">تلات ألعاب في تطبيق واحد</h2>
+    <p class="lead rv" data-t="s_games_p">اختار اللي على مزاجك. كلهم أونلاين مع صحابك أو ضد الكمبيوتر.</p>
+    <div class="cards">
+      <div class="card rv" style="--c:#FFC53D"><div class="ic">🎲</div><h3 data-t="g1">لودو المجنونة</h3><p data-t="g1p">اللودو اللي بتعرفه، بس بدماغ مصرية. أربع لاعبين، وكل واحد يوصّل حجره الأول.</p></div>
+      <div class="card rv" style="--c:#4caf50"><div class="ic">🐍</div><h3 data-t="g2">التعبان الشقي</h3><p data-t="g2p">السلم والتعبان الكلاسيكي. أول واحد يوصل 100 يكسب، والتعبان مش بيرحم.</p></div>
+      <div class="card rv" style="--c:#26c6da"><div class="ic">🧩</div><h3 data-t="g3">دومينو</h3><p data-t="g3p">سحب وبلوك. العب أونلاين أو ضد الكمبيوتر.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="rv" data-t="s_roll">جرّب الزهر</h2>
+    <p class="lead rv" data-t="s_roll_p">دوس على الزهرة. (ده زهر للتسلية، مش اللعبة نفسها.)</p>
+    <div class="dicebox rv">
+      <div class="scene" id="scene" role="button" tabindex="0" aria-label="roll"><div class="cube" id="cube"></div></div>
+      <div class="say" id="say">🎲</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="rv" data-t="s_shots">شوف اللعبة من جوه</h2>
+  <p class="lead rv wrap" data-t="s_shots_p">دي شاشات حقيقية من اللعبة.</p>
+  <div class="car rv">
+    <button class="arrow l" id="pl" aria-label="prev">‹</button><button class="arrow r" id="nx" aria-label="next">›</button>
+    <div class="track" id="track">
+      <figure class="ph"><img src="assets/s1.webp" loading="lazy" width="540" height="1080" alt=""><figcaption data-t="c1">القايمة الرئيسية</figcaption></figure>
+      <figure class="ph"><img src="assets/s2.webp" loading="lazy" width="540" height="1080" alt=""><figcaption data-t="c2">لودو: الماتش ابتدى</figcaption></figure>
+      <figure class="ph"><img src="assets/s3.webp" loading="lazy" width="540" height="1080" alt=""><figcaption data-t="c3">الزهر والحجارة</figcaption></figure>
+      <figure class="ph"><img src="assets/s4.webp" loading="lazy" width="540" height="1080" alt=""><figcaption data-t="c4">المتجر وجمل صوتية مضحكة</figcaption></figure>
+      <figure class="ph"><img src="assets/s5.webp" loading="lazy" width="540" height="1080" alt=""><figcaption data-t="c5">الأصدقاء والدعوات</figcaption></figure>
+      <figure class="ph"><img src="assets/s6.webp" loading="lazy" width="540" height="1080" alt=""><figcaption data-t="c6">بالإنجليزي كمان</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="rv" data-t="s_how">إزاي تلعب لودو</h2>
+    <p class="lead rv" data-t="s_how_p">أربع خطوات وإنت جاهز.</p>
+    <div class="steps">
+      <div class="step rv"><b data-t="h1t">ارمي الزهرة</b><p data-t="h1p">دوس على الزهرة في دورك. لازم تجيب 6 عشان تطلّع حجر من البيت.</p></div>
+      <div class="step rv"><b data-t="h2t">حرّك حجرك</b><p data-t="h2p">اختار الحجر اللي هيمشي بعدد النقط اللي طلعت. الحجر اللي ينفع يتحرك بيلمع.</p></div>
+      <div class="step rv"><b data-t="h3t">كُل حجارتهم</b><p data-t="h3p">لو وقفت على حجر خصمك (برة الخانات الآمنة اللي عليها نجمة) بيرجع بيته.</p></div>
+      <div class="step rv"><b data-t="h4t">وصّل الأربعة</b><p data-t="h4p">أول واحد يوصّل حجاره الأربعة للنص يكسب الماتش.</p></div>
+    </div>
+    <div class="pawns rv"><span class="dot" style="background:#e53935"></span><span class="dot" style="background:#1e88e5"></span><span class="dot" style="background:#43a047"></span><span class="dot" style="background:#fdd835"></span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="rv" data-t="s_feat">فيها إيه كمان</h2>
+    <p class="lead rv"> </p>
+    <div class="cards">
+      <div class="card rv"><div class="ic">👫</div><h3 data-t="f1">صحابك أونلاين</h3><p data-t="f1p">ضيف صحابك برقم اللاعب، شوف مين أونلاين، وابعتله دعوة للعب.</p></div>
+      <div class="card rv" style="--c:#ef5350"><div class="ic">🗣️</div><h3 data-t="f2">متجر وجمل مضحكة</h3><p data-t="f2p">أشكال زهر وإطارات وجمل صوتية تضحّك الجماعة. الدهب للتزويق بس، مش بيأثر على الفوز.</p></div>
+      <div class="card rv" style="--c:#4caf50"><div class="ic">📵</div><h3 data-t="f3">بدون إعلانات</h3><p data-t="f3p">مفيش إعلانات خالص. عربي وإنجليزي، والشاشة طولية.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="get">
+  <div class="wrap" style="text-align:center">
+    <h2 class="rv" data-t="s_get">جاهز؟ حمّل وإلعب</h2>
+    <p class="lead rv" data-t="s_get_p">اللعبة لأندرويد. التحميل من هنا مباشرة.</p>
+    <a class="cta rv" id="dl2" href="https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.17.apk" rel="noopener"><span data-t="dl">⬇ حمّل اللعبة</span><small data-t="dlsmall">ملف APK لأندرويد</small></a>
+    <div class="install rv" style="text-align:start">
+      <h3 data-t="ih">طريقة التثبيت</h3>
+      <ol>
+        <li data-t="i1">نزّل الملف من الزرار فوق.</li>
+        <li data-t="i2">افتحه من التحميلات. لو أندرويد سألك، اسمح بالتثبيت من المتصفح اللي نزّلت منه (ده عشان اللعبة مش على متجر جوجل).</li>
+        <li data-t="i3">دوس تثبيت وافتح اللعبة. التحديثات بتيجي جوه اللعبة.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about rv">
+    <h2 data-t="s_about">عن اللعبة</h2>
+    <p data-t="about">كريزي لودو مشروع شخصي بيعمله شخص واحد، فممكن تلاقي أخطاء وإحنا بنصلحها أول بأول. اللعبة مش تابعة لأي شركة ألعاب ومش منسوخة من أي لعبة تانية.</p>
+  </div>
+</section>
+
+<footer><div class="wrap"><span data-t="foot">صُنعت بحب في مصر. مشروع شخصي، بدون إعلانات.</span> · <a href="https://github.com/mohasalem061-hub/crazy-ludo-releases" data-t="rel">كل الإصدارات</a></div></footer>
+
+<script>
+const T={ar:{},en:{
+brand:"Crazy Ludo",tag:"The dice talk Egyptian",navdl:"Download",h1:"Hit and run.. <em>this is Crazy Ludo!</em>",
+sub:"Ludo, Snake race and Dominoes in one game. Play online with friends or take on the computer. Free, no ads.",
+dl:"⬇ Download the game",dlsmall:"Android APK file",ver:"Latest version",size:"about 6 MB",free:"Free",
+s_games:"Three games, one app",s_games_p:"Pick your mood. All of them work online with friends or against the computer.",
+g1:"Crazy Ludo",g1p:"The Ludo you know, with an Egyptian twist. Four players, first to bring all pawns home.",
+g2:"Crazy Snake",g2p:"The classic snakes and ladders race to 100. The snakes show no mercy.",g3:"Dominoes",g3p:"Draw and block. Play online or against the computer.",
+s_roll:"Try the dice",s_roll_p:"Tap the dice. (Just for fun, not the game itself.)",
+s_shots:"See the game from inside",s_shots_p:"These are real screens from the game.",
+c1:"Main menu",c2:"Ludo: the match begins",c3:"Dice and pawns",c4:"Store with funny voice lines",c5:"Friends and invites",c6:"In English too",
+s_how:"How to play Ludo",s_how_p:"Four steps and you are ready.",
+h1t:"Roll the dice",h1p:"Tap the dice on your turn. You need a 6 to bring a pawn out of home.",
+h2t:"Move your pawn",h2p:"Pick the pawn to move by the number you rolled. Pawns that can move glow.",
+h3t:"Capture theirs",h3p:"Land on an opponent's pawn (outside the star safe squares) and it goes back home.",
+h4t:"Bring all four home",h4p:"First player to bring all four pawns to the center wins.",
+s_feat:"What else is inside",f1:"Friends online",f1p:"Add friends by player ID, see who is online, and send a game invite.",
+f2:"Store and funny voice lines",f2p:"Dice skins, frames and voice lines that crack up the group. Gold is cosmetic only and never affects winning.",
+f3:"No ads",f3p:"No ads at all. Arabic and English, portrait screen.",
+s_get:"Ready? Download and play",s_get_p:"The game is for Android. Download straight from here.",
+ih:"How to install",i1:"Download the file with the button above.",i2:"Open it from Downloads. If Android asks, allow installs from the browser you used (the game is not on Google Play).",i3:"Tap Install and open the game. Updates arrive inside the game.",
+s_about:"About the game",about:"Crazy Ludo is a personal project made by one person, so you may find bugs and they get fixed as we go. It is not affiliated with any game company and is not a copy of any other game.",
+foot:"Made with love in Egypt. A personal project, no ads.",rel:"All releases",priv:"Privacy policy"}};
+document.querySelectorAll("[data-t]").forEach(e=>{T.ar[e.dataset.t]=e.dataset.html?e.innerHTML:e.textContent});
+function setLang(l){const r=document.documentElement;r.lang=l;r.dir=l==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-t]").forEach(e=>{const v=T[l][e.dataset.t];if(v!=null)e.innerHTML=v});
+ document.getElementById("lang").textContent=l==="ar"?"EN":"عربي";
+ document.getElementById("logo").src=l==="ar"?"assets/logo-ar.webp":"assets/logo-en.webp";
+ document.title=l==="ar"?"كريزي لودو | Crazy Ludo":"Crazy Ludo | كريزي لودو";
+ try{localStorage.lang=l}catch(e){}}
+document.getElementById("lang").onclick=()=>setLang(document.documentElement.lang==="ar"?"en":"ar");
+let sl;try{sl=localStorage.lang}catch(e){}
+if(sl==="en"||(!sl&&!/^ar/i.test(navigator.language||"ar")))setLang("en");
+/* latest APK follows version.json */
+fetch("https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/version.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
+ if(j&&/^https:\/\/raw\.githubusercontent\.com\/mohasalem061-hub\/crazy-ludo-releases\//.test(j.url)){
+  document.getElementById("dl").href=j.url;document.getElementById("dl2").href=j.url;document.getElementById("verv").textContent=j.ver}}).catch(()=>{});
+/* dice */
+const cube=document.getElementById("cube"),P={1:[5],2:[1,9],3:[1,5,9],4:[1,3,7,9],5:[1,3,5,7,9],6:[1,3,4,6,7,9]};
+for(let f=1;f<=6;f++){const d=document.createElement("div");d.className="face f"+f;for(const p of P[f]){const i=document.createElement("i");i.style.gridArea=Math.ceil(p/3)+"/"+((p-1)%3+1);d.appendChild(i)}cube.appendChild(d)}
+const rot={1:[0,0],2:[0,-90],3:[-90,0],4:[90,0],5:[0,90],6:[0,180]};
+const lines={ar:{1:"واحد؟ يا خسارة!",2:"اتنين.. بالراحة",3:"تلاتة، ماشي الحال",4:"أربعة حلوة",5:"خمسة! قرّبت",6:"سيّـــــة! طلّع حجر!"},en:{1:"One? Ouch!",2:"Two.. slow and steady",3:"Three, not bad",4:"Four, nice",5:"Five! Close one",6:"SIX! Bring one out!"}};
+let spin=0;
+function roll(){const n=1+Math.floor(Math.random()*6);spin++;const [x,y]=rot[n];
+ cube.style.transform=`rotateX(${x-720*spin}deg) rotateY(${y-720*spin}deg)`;
+ document.getElementById("say").textContent="…";
+ setTimeout(()=>{document.getElementById("say").textContent=lines[document.documentElement.lang][n];if(n===6)boom(innerWidth/2,innerHeight/2,70)},1100)}
+const sc=document.getElementById("scene");sc.onclick=roll;sc.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();roll()}};
+cube.style.transform="rotateX(-25deg) rotateY(35deg)";
+/* carousel */
+const tr=document.getElementById("track");
+function mv(d){tr.scrollBy({left:d*270*(document.dir==="rtl"?1:1),behavior:"smooth"})}
+document.getElementById("nx").onclick=()=>mv(document.documentElement.dir==="rtl"?-1:1);
+document.getElementById("pl").onclick=()=>mv(document.documentElement.dir==="rtl"?1:-1);
+/* reveal + confetti */
+const cv=document.getElementById("cf"),cx=cv.getContext("2d");let ps=[];
+function fit(){cv.width=innerWidth;cv.height=innerHeight}fit();addEventListener("resize",fit);
+function boom(x,y,n){const cs=["#FFC53D","#ef5350","#1e88e5","#43a047","#fdd835","#fff"];
+ for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,s=4+Math.random()*9;ps.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-5,r:Math.random()*6,c:cs[i%6],l:90+Math.random()*40})}
+ if(ps.length===n)tick()}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);ps=ps.filter(p=>p.l-->0);
+ for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vy+=.28;p.vx*=.99;p.r+=.2;cx.fillStyle=p.c;cx.globalAlpha=Math.min(1,p.l/30);cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillRect(-5,-3,10,6);cx.restore()}
+ if(ps.length)requestAnimationFrame(tick);else cx.clearRect(0,0,cv.width,cv.height)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);
+ if(e.target.id==="dl2"){const b=e.target.getBoundingClientRect();boom(b.left+b.width/2,b.top+b.height/2,60)}}}),{threshold:.2});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+document.querySelectorAll(".cta").forEach(a=>a.addEventListener("click",e=>boom(e.clientX,e.clientY,50)));
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setTimeout(()=>boom(innerWidth/2,200,50),600);
+</script>
+</body>
+</html>
