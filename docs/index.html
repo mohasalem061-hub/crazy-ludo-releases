@@ -33,6 +33,7 @@ nav .brand img{width:34px;height:34px;border-radius:9px}
 .beam{position:absolute;top:-40px;width:34vw;height:120%;background:linear-gradient(180deg,rgba(255,236,160,.28),transparent 70%);filter:blur(14px);transform-origin:top;z-index:-1;animation:sway 7s ease-in-out infinite alternate}
 .beam.b1{left:6%;transform:rotate(14deg)}.beam.b2{right:6%;transform:rotate(-14deg);animation-delay:-3s}
 @keyframes sway{to{opacity:.45;transform:rotate(0deg)}}
+.surp{font-family:Cairo,sans-serif;font-weight:1000;font-size:clamp(30px,8.5vw,56px);line-height:1.2;margin:6px 0 10px;color:#FFD400;-webkit-text-stroke:4px #D32F2F;paint-order:stroke fill;text-shadow:0 3px 0 #C62828,0 6px 0 #8e1b1b,0 12px 18px rgba(0,0,0,.45);transform:rotate(-3deg);animation:pop 2.4s ease-in-out infinite}@keyframes pop{0%,100%{transform:rotate(-3deg) scale(1)}50%{transform:rotate(-1deg) scale(1.06)}}@media(prefers-reduced-motion:reduce){.surp{animation:none}}
 .logo{width:min(380px,78vw);margin:0 auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5));animation:bob 4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-12px) rotate(-1.5deg)}}
 h1{text-wrap:balance;font-size:clamp(28px,6.4vw,54px);font-weight:900;line-height:1.25;margin:8px 0 6px;text-shadow:0 4px 0 rgba(0,0,0,.35)}
@@ -125,6 +126,7 @@ canvas#cf{position:fixed;inset:0;pointer-events:none;z-index:50}
   <span class="star" style="left:30%;top:150px">✦</span><span class="star" style="right:28%;top:210px;animation-delay:-1s">✦</span><span class="star" style="left:8%;top:260px;animation-delay:-2s">✦</span><span class="star" style="right:9%;top:290px;animation-delay:-.5s">✦</span>
   <div class="wrap">
     <img class="logo" id="logo" src="assets/logo-ar.webp" alt="كريزي لودو" width="380" height="380" fetchpriority="high">
+    <p class="surp" data-t="surp">أسلوب اللعب: مفاجأة!!</p>
     <h1 data-t="h1" data-html="1">اضرب واهرب.. <em>دي كريزي لودو!</em></h1>
     <p class="tag" data-t="tag">الزهر بيتكلم مصري</p>
     <p class="sub" data-t="sub">لودو وتعبان شقي ودومينو في لعبة واحدة. العب أونلاين مع صحابك أو اتحدّى الكمبيوتر. مجانية وبدون إعلانات.</p>
@@ -225,7 +227,7 @@ canvas#cf{position:fixed;inset:0;pointer-events:none;z-index:50}
 
 <script>
 const T={ar:{},en:{
-brand:"Crazy Ludo",tag:"The dice talk Egyptian",navdl:"Download",h1:"Hit and run.. <em>this is Crazy Ludo!</em>",
+brand:"Crazy Ludo",tag:"The dice talk Egyptian",surp:"Play style: SURPRISE!!",navdl:"Download",h1:"Hit and run.. <em>this is Crazy Ludo!</em>",
 sub:"Ludo, Snake race and Dominoes in one game. Play online with friends or take on the computer. Free, no ads.",
 dl:"⬇ Download the game",dlsmall:"Android APK file",ver:"Latest version",size:"about 6 MB",free:"Free",
 s_games:"Three games, one app",s_games_p:"Pick your mood. All of them work online with friends or against the computer.",
