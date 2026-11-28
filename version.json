@@ -1,1 +1,20 @@
-{"code":13,"ver":"0.13","url":"https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.13.apk","sha256":"7a9422f60ad4146c4c195e0dd95b2b87b9776f007bb3ba8098c0df7d3c61ff4c"}
+{
+ "code": 13,
+ "ver": "0.13",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.13.apk",
+ "sha256": "be4c497acdbb8455b3a1bc4304c62c00a70dd7d6c3719557a7cef56034fbc877",
+ "patches": {
+  "10": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-10-13.ldp",
+   "sha256": "27d3a8782e5543ad68baee66d26d10dd38f0e37c7c8421fc844fda3b851ed402"
+  },
+  "11": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-11-13.ldp",
+   "sha256": "8428c76a37e732b7acdc549bde94006a58d0d1c97fd815bacfaf7a4c35525bd4"
+  },
+  "12": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-12-13.ldp",
+   "sha256": "c456d520a95ed792b5c06a88312794b56be16b9efd17b9e6e91e73ec8865b138"
+  }
+ }
+}
