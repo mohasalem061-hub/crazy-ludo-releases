@@ -65,6 +65,7 @@ h2{text-align:center;font-size:clamp(26px,5.5vw,42px);font-weight:900;color:var(
 .card{background:linear-gradient(180deg,#2c3b82,var(--panel));border:2.5px solid var(--c,var(--gold));border-radius:24px;padding:22px;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:transform .25s}
 .card:hover{transform:translateY(-6px) rotate(-.6deg)}
 .card .ic{font-size:40px}
+.gi{width:112px;height:auto;margin:-6px 0 6px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45));transition:transform .3s}.card:hover .gi{transform:rotate(-6deg) scale(1.08)}
 .card h3{font-size:24px;color:var(--gold2);font-weight:900}
 .card p{color:var(--ice)}
 /* dice game */
@@ -137,9 +138,9 @@ canvas#cf{position:fixed;inset:0;pointer-events:none;z-index:50}
     <h2 class="rv" data-t="s_games">تلات ألعاب في تطبيق واحد</h2>
     <p class="lead rv" data-t="s_games_p">اختار اللي على مزاجك. كلهم أونلاين مع صحابك أو ضد الكمبيوتر.</p>
     <div class="cards">
-      <div class="card rv" style="--c:#FFC53D"><div class="ic">🎲</div><h3 data-t="g1">لودو المجنونة</h3><p data-t="g1p">اللودو اللي بتعرفه، بس بدماغ مصرية. أربع لاعبين، وكل واحد يوصّل حجره الأول.</p></div>
-      <div class="card rv" style="--c:#4caf50"><div class="ic">🐍</div><h3 data-t="g2">التعبان الشقي</h3><p data-t="g2p">السلم والتعبان الكلاسيكي. أول واحد يوصل 100 يكسب، والتعبان مش بيرحم.</p></div>
-      <div class="card rv" style="--c:#26c6da"><div class="ic">🧩</div><h3 data-t="g3">دومينو</h3><p data-t="g3p">سحب وبلوك. العب أونلاين أو ضد الكمبيوتر.</p></div>
+      <div class="card rv" style="--c:#FFC53D"><img class="gi" src="assets/g1.webp" alt="" width="256" height="223" loading="lazy"><h3 data-t="g1">لودو المجنونة</h3><p data-t="g1p">اللودو اللي بتعرفه، بس بدماغ مصرية. أربع لاعبين، وكل واحد يوصّل حجره الأول.</p></div>
+      <div class="card rv" style="--c:#4caf50"><img class="gi" src="assets/g2.webp" alt="" width="256" height="229" loading="lazy"><h3 data-t="g2">التعبان الشقي</h3><p data-t="g2p">السلم والتعبان الكلاسيكي. أول واحد يوصل 100 يكسب، والتعبان مش بيرحم.</p></div>
+      <div class="card rv" style="--c:#26c6da"><img class="gi" src="assets/g3.webp" alt="" width="256" height="233" loading="lazy"><h3 data-t="g3">دومينو</h3><p data-t="g3p">سحب وبلوك. العب أونلاين أو ضد الكمبيوتر.</p></div>
     </div>
   </div>
 </section>
