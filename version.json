@@ -1,52 +1,56 @@
 {
- "code": 21,
- "ver": "0.21",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.21.apk",
- "sha256": "d4d098c8b5e74acf3060e0e1ed47d6d65c329ff2580bf6a8819bf87939f21468",
+ "code": 22,
+ "ver": "0.22",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.22.apk",
+ "sha256": "8d6f6683c6d3d65decdf482873cf857a81aedab9f78c968fe7273415bd3995ee",
  "patches": {
   "10": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-10-21.ldp",
-   "sha256": "2b2cf76ca976303dc2f072d528b360e3f73fe4fe758608e6ab149432876caf28"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-10-22.ldp",
+   "sha256": "bcfc2fb1ccbdd94c22da08fa41df883896dbe8a789b8603023a7ba42ad574cdf"
   },
   "11": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-11-21.ldp",
-   "sha256": "f2ec01ee1fcc501b0dd65e86bf50eeb69eeb01b309a254fe6f2f7abe7d82b995"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-11-22.ldp",
+   "sha256": "5dce4a7eb74337c34a80bdfe6a215b735599b131affa428f3c21f6c04a92f16f"
   },
   "12": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-12-21.ldp",
-   "sha256": "23e9d60345415653aef1ce9ca1b98b0d1d2f02513e43ce57acc29819ffdc8c98"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-12-22.ldp",
+   "sha256": "28c95297abb425b3f563c38c7a032fd80419a7dda6e860d46c45e04795fd579e"
   },
   "13": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-13-21.ldp",
-   "sha256": "8447cd5c3e3fa0d3aa589fb968e7e65cb67026aab03ace3ec867f6278f733ee0"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-13-22.ldp",
+   "sha256": "a7aaa60886578c9bf7c89a5e8a3e98b5b37f9d399c98dc644d8b23c1141c4d4b"
   },
   "14": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-14-21.ldp",
-   "sha256": "317058a1177299d0c6c203bc4933bf836247c74769c1fb444ed12ad2b8bf8437"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-14-22.ldp",
+   "sha256": "2f517dc990c3b2faeb28f165458e4e8b88078a1bc39ea4fafe6dcd5186ea7e27"
   },
   "15": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-15-21.ldp",
-   "sha256": "8d86428da9cc856b3d282846eb1fc6d27289123796a532b08d98d8396192a9c1"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-15-22.ldp",
+   "sha256": "88760770d5ad118969af0a864f3a90cecf2c3b1fc4b02e3e89cb9e0fc331ed2d"
   },
   "16": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-16-21.ldp",
-   "sha256": "1a4359160168d263ddfc76676821e08abd5c9e457b4f676e6ed3290b21a529fa"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-16-22.ldp",
+   "sha256": "1b16693919be66b68afb683377880c348ae4b6d12c5146dcc712caa0d2f8cd53"
   },
   "17": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-17-21.ldp",
-   "sha256": "c7d37df02545b1b2c79e38da8da3db6ac5af3b5ec791c41033c1dc0a5ea6cab2"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-17-22.ldp",
+   "sha256": "88cadc65576d5473980dd6fdc91335a4ebcc6c8ccaa42cd0d57bcacd6e98039e"
   },
   "18": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-18-21.ldp",
-   "sha256": "4dd1ace7cca779ad73115e1e2965cf42de15affca9e5a5818abaeaf60f3dd980"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-18-22.ldp",
+   "sha256": "a7243c4738a0d6dfc7def72f844e2585a5d8a216813bf8a9947c86f2717b266e"
   },
   "19": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-19-21.ldp",
-   "sha256": "465b6eb68498fe1d9337c822d0c8b5543b8c9b95a1449c8283e73b625f77ac94"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-19-22.ldp",
+   "sha256": "f1e5ec4aa3c1b95f81057dc23d509d1107b82a88a2001f4fc56ed218c1d9f091"
   },
   "20": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-20-21.ldp",
-   "sha256": "4055cc297342f66b0fc3c976c61d5d2c58bb4ffc291ba5643abfe2fd9df69866"
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-20-22.ldp",
+   "sha256": "78d730844fad33526dcf66609cdefca7035f81b3817037e1dc275e1010d89541"
+  },
+  "21": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-patch-21-22.ldp",
+   "sha256": "dac599b75039fa60b6aad39d296e760a90f7e2fa12392cf4db718aa58040b455"
   }
  }
 }
