@@ -1,26 +1,22 @@
 {
- "code": 50,
- "ver": "0.50",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.50.apk",
- "sha256": "84d7bb9947f3f8aabd860cd4b5f1bdae24f8de30db31a184c57403da9ac81dee",
+ "code": 51,
+ "ver": "0.51",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.51.apk",
+ "sha256": "f924a54d84b9a0c47adb028f01b52d73854ce12a39ca393d31ebe95bfe5838aa",
  "date": "2026-11-30",
- "size": 14166493,
+ "size": 14246819,
  "notes": [
   {
-   "ar": "الاسم بقى فريد: لو واخده لاعب تاني بيقترح عليك أسماء تانية.",
-   "en": "Names are unique: if yours is taken you get alternatives."
+   "ar": "شات الأصحاب الجديد: علامة صح لما توصل وصحين لما صاحبك يشوفها، وأزرار إبلاغ وحظر صغيرة فوق.",
+   "en": "New friend chat: one tick when sent, two when your friend has seen it, small report and block buttons on top."
   },
   {
-   "ar": "تواصل مع المطوّر من جوه اللعبة، ورسايل بين الأصحاب مع كتم وإبلاغ.",
-   "en": "Contact the developer in the game, and friend messages with mute and report."
+   "ar": "أيقونة الرسائل في كارت اللاعب بعداد الرسايل الجديدة.",
+   "en": "Messages icon on the player card with an unread counter."
   },
   {
-   "ar": "كارت إعدادات موحد في كل الألعاب، وتحسينات في شكل الدومينو.",
-   "en": "One shared settings card in every game, and Dominoes layout fixes."
-  },
-  {
-   "ar": "إعدادات بداية جديدة للاعب الجديد: صوت هادي.",
-   "en": "New starting settings for new players: quiet sound."
+   "ar": "تأكيد قبل تسجيل الخروج، وأيقونة جديدة للأير هوكي.",
+   "en": "Confirm before logging out, and a new Air Hockey icon."
   }
  ]
 }
