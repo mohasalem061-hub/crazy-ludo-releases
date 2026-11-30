@@ -1,22 +1,26 @@
 {
- "code": 41,
- "ver": "0.41",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.41.apk",
- "sha256": "7279c04637535ef188c9621ff029a70933e49836b9174624125ecec562c99ad3",
+ "code": 50,
+ "ver": "0.50",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.50.apk",
+ "sha256": "84d7bb9947f3f8aabd860cd4b5f1bdae24f8de30db31a184c57403da9ac81dee",
  "date": "2026-11-30",
- "size": 14185379,
+ "size": 14166493,
  "notes": [
   {
-   "ar": "أير هوكي أونلاين: العب مع صاحبك بكود الأوضة، الدخول 200 دنانير والفايز ياخد 800، ومع كل هدف ستيكر مختلف.",
-   "en": "Air Hockey online: play a friend with a room code, 200 coins entry and the winner gets 800, with a different sticker on every goal."
+   "ar": "الاسم بقى فريد: لو واخده لاعب تاني بيقترح عليك أسماء تانية.",
+   "en": "Names are unique: if yours is taken you get alternatives."
   },
   {
-   "ar": "الدومينو: لو في حجر واحد له مكان واحد بس بيتلعب لوحده، ولو في اختيار انت بتختار.",
-   "en": "Dominoes: when only one tile fits in only one place it is played for you; when there is a choice, you pick."
+   "ar": "تواصل مع المطوّر من جوه اللعبة، ورسايل بين الأصحاب مع كتم وإبلاغ.",
+   "en": "Contact the developer in the game, and friend messages with mute and report."
   },
   {
-   "ar": "إشعارات للتطبيق، وستيكرات وإيموجي في الرسائل.",
-   "en": "App notifications, plus stickers and emoji in messages."
+   "ar": "كارت إعدادات موحد في كل الألعاب، وتحسينات في شكل الدومينو.",
+   "en": "One shared settings card in every game, and Dominoes layout fixes."
+  },
+  {
+   "ar": "إعدادات بداية جديدة للاعب الجديد: صوت هادي.",
+   "en": "New starting settings for new players: quiet sound."
   }
  ]
 }
