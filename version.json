@@ -1,14 +1,14 @@
 {
- "code": 32,
- "ver": "0.32",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.32.apk",
- "sha256": "9550c0372b4c9d65937712a399146c5ae4d37f21d058002cac19b8ae3681fc61",
+ "code": 33,
+ "ver": "0.33",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.33.apk",
+ "sha256": "937453c9a93b8a52860e433d47584f7f13552d7ba56a7d3eab43a9d99060be0b",
  "date": "2026-11-30",
  "size": 11899999,
  "notes": [
   {
-   "ar": "لعبة جديدة: أير هوكي ضد الكمبيوتر - 10 أجوان، 3 جولات",
-   "en": "New game: Air Hockey vs the computer - 10 goals, 3 rounds"
+   "ar": "أير هوكي: مضربك بيتبع إصبعك أسرع، مضرب الكمبيوتر أبطأ، والطابة والمضارب أكبر شوية.",
+   "en": "Air Hockey: your paddle follows your finger faster, the computer's paddle is slower, and the puck and paddles are a bit bigger."
   }
  ]
 }
