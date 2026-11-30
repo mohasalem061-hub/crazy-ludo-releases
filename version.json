@@ -1,14 +1,22 @@
 {
- "code": 33,
- "ver": "0.33",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.33.apk",
- "sha256": "937453c9a93b8a52860e433d47584f7f13552d7ba56a7d3eab43a9d99060be0b",
+ "code": 41,
+ "ver": "0.41",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.41.apk",
+ "sha256": "7279c04637535ef188c9621ff029a70933e49836b9174624125ecec562c99ad3",
  "date": "2026-11-30",
- "size": 11899999,
+ "size": 14185379,
  "notes": [
   {
-   "ar": "أير هوكي: مضربك بيتبع إصبعك أسرع، مضرب الكمبيوتر أبطأ، والطابة والمضارب أكبر شوية.",
-   "en": "Air Hockey: your paddle follows your finger faster, the computer's paddle is slower, and the puck and paddles are a bit bigger."
+   "ar": "أير هوكي أونلاين: العب مع صاحبك بكود الأوضة، الدخول 200 دنانير والفايز ياخد 800، ومع كل هدف ستيكر مختلف.",
+   "en": "Air Hockey online: play a friend with a room code, 200 coins entry and the winner gets 800, with a different sticker on every goal."
+  },
+  {
+   "ar": "الدومينو: لو في حجر واحد له مكان واحد بس بيتلعب لوحده، ولو في اختيار انت بتختار.",
+   "en": "Dominoes: when only one tile fits in only one place it is played for you; when there is a choice, you pick."
+  },
+  {
+   "ar": "إشعارات للتطبيق، وستيكرات وإيموجي في الرسائل.",
+   "en": "App notifications, plus stickers and emoji in messages."
   }
  ]
 }
