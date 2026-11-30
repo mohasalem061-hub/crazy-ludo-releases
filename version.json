@@ -1,34 +1,34 @@
 {
- "code": 63,
- "ver": "0.63",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.63.apk",
- "sha256": "b0ee5f6fd235608f7354a1ae4718fc1e945825c6309b9dc1934d11fe335e20f8",
+ "code": 65,
+ "ver": "0.65",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.65.apk",
+ "sha256": "af15e4a824c17a4ef96303c602ab1a2194ac4d36737bc8ad47ed39d27fb18283",
  "date": "2026-11-30",
- "size": 14300574,
+ "size": 14304670,
  "notes": [
   {
-   "ar": "شريط تبويبات جديد عايم بأيقونات ملونة، والتبويب النشط في كبسولة ليلكي.",
-   "en": "New floating tab bar with colored icons, and the active tab in a lilac capsule."
+   "ar": "الشات أسرع ومفيش رسالة بتضيع ولا بتتكرر، وتقدر تبعت أكتر من رسالة ورا بعض.",
+   "en": "Faster chat: no message is lost or doubled, and you can send several in a row."
   },
   {
-   "ar": "نافذة الخروج من اللعبة بشكل جديد: ورقة من تحت الشاشة بأيقونة يد.",
-   "en": "New quit-game dialog: a bottom sheet with a waving hand icon."
+   "ar": "الرسايل العايمة في اللعبة على خلفية غامقة تبان بوضوح.",
+   "en": "Floating messages in the game now sit on a dark plate so they are easy to read."
   },
   {
-   "ar": "شات الأصحاب: رسالتك بتظهر فورا لما تبعتها، وعلامات الوصول والمشاهدة، وأزرار إبلاغ وحظر.",
-   "en": "Friend chat: your message shows instantly when you send it, with sent and seen ticks and report and block buttons."
+   "ar": "رسالة الشراء في المتجر بقت: تم الشراء، هتلاقيه في المكتبة.",
+   "en": "The shop purchase message is clearer."
   },
   {
-   "ar": "الأير هوكي: رجع التحكم باللمس، والأزرار بنفس شكل باقي الألعاب.",
-   "en": "Air Hockey: touch control is back, and the buttons match the other games."
+   "ar": "كارت التحديث بيظهر أسرع بعد ما ننزل نسخة جديدة.",
+   "en": "The update card shows up faster after a new release."
   },
   {
-   "ar": "أسعار جديدة في المتجر.",
-   "en": "New prices in the shop."
+   "ar": "شريط تبويبات جديد عايم بأيقونات ملونة.",
+   "en": "New floating tab bar with colored icons."
   },
   {
-   "ar": "صفحة تنزيل ثابتة ونص دعوة جاهز للأصحاب.",
-   "en": "A fixed download page and a ready invite text for friends."
+   "ar": "نافذة الخروج من اللعبة بشكل جديد.",
+   "en": "New quit-game dialog."
   }
  ]
 }
