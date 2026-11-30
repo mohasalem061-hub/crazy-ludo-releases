@@ -1,22 +1,34 @@
 {
- "code": 51,
- "ver": "0.51",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.51.apk",
- "sha256": "f924a54d84b9a0c47adb028f01b52d73854ce12a39ca393d31ebe95bfe5838aa",
+ "code": 63,
+ "ver": "0.63",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.63.apk",
+ "sha256": "b0ee5f6fd235608f7354a1ae4718fc1e945825c6309b9dc1934d11fe335e20f8",
  "date": "2026-11-30",
- "size": 14246819,
+ "size": 14300574,
  "notes": [
   {
-   "ar": "شات الأصحاب الجديد: علامة صح لما توصل وصحين لما صاحبك يشوفها، وأزرار إبلاغ وحظر صغيرة فوق.",
-   "en": "New friend chat: one tick when sent, two when your friend has seen it, small report and block buttons on top."
+   "ar": "شريط تبويبات جديد عايم بأيقونات ملونة، والتبويب النشط في كبسولة ليلكي.",
+   "en": "New floating tab bar with colored icons, and the active tab in a lilac capsule."
   },
   {
-   "ar": "أيقونة الرسائل في كارت اللاعب بعداد الرسايل الجديدة.",
-   "en": "Messages icon on the player card with an unread counter."
+   "ar": "نافذة الخروج من اللعبة بشكل جديد: ورقة من تحت الشاشة بأيقونة يد.",
+   "en": "New quit-game dialog: a bottom sheet with a waving hand icon."
   },
   {
-   "ar": "تأكيد قبل تسجيل الخروج، وأيقونة جديدة للأير هوكي.",
-   "en": "Confirm before logging out, and a new Air Hockey icon."
+   "ar": "شات الأصحاب: رسالتك بتظهر فورا لما تبعتها، وعلامات الوصول والمشاهدة، وأزرار إبلاغ وحظر.",
+   "en": "Friend chat: your message shows instantly when you send it, with sent and seen ticks and report and block buttons."
+  },
+  {
+   "ar": "الأير هوكي: رجع التحكم باللمس، والأزرار بنفس شكل باقي الألعاب.",
+   "en": "Air Hockey: touch control is back, and the buttons match the other games."
+  },
+  {
+   "ar": "أسعار جديدة في المتجر.",
+   "en": "New prices in the shop."
+  },
+  {
+   "ar": "صفحة تنزيل ثابتة ونص دعوة جاهز للأصحاب.",
+   "en": "A fixed download page and a ready invite text for friends."
   }
  ]
 }
