@@ -1,34 +1,30 @@
 {
- "code": 65,
- "ver": "0.65",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.65.apk",
- "sha256": "af15e4a824c17a4ef96303c602ab1a2194ac4d36737bc8ad47ed39d27fb18283",
+ "code": 66,
+ "ver": "0.66",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.66.apk",
+ "sha256": "3b61a794a5051bf3d1fed53c5c031c1a5e36bac83e8b4fb225e0aba8569a2923",
  "date": "2026-11-30",
- "size": 14304670,
+ "size": 14263710,
  "notes": [
   {
-   "ar": "الشات أسرع ومفيش رسالة بتضيع ولا بتتكرر، وتقدر تبعت أكتر من رسالة ورا بعض.",
-   "en": "Faster chat: no message is lost or doubled, and you can send several in a row."
+   "ar": "في لودو: لو عندك عسكريين أو أكتر على نفس البلاطة مبيتاكلوش إلا لو دخل عليهم عدو عدده أكتر منهم. عسكري واحد بيتاكل عادي.",
+   "en": "Ludo: two or more of your pieces on one tile are only captured by MORE enemy pieces arriving. A single piece is captured as usual."
   },
   {
-   "ar": "الرسايل العايمة في اللعبة على خلفية غامقة تبان بوضوح.",
-   "en": "Floating messages in the game now sit on a dark plate so they are easy to read."
+   "ar": "في لعب الفرق عسكري زميلك بيتحسب معاك على البلاطة.",
+   "en": "In team play your teammate's pieces count with yours on a tile."
   },
   {
-   "ar": "رسالة الشراء في المتجر بقت: تم الشراء، هتلاقيه في المكتبة.",
-   "en": "The shop purchase message is clearer."
+   "ar": "زراير اختيار الفريق بقت: معاك / اختاره.",
+   "en": "Team buttons now read: With you / Pick."
   },
   {
-   "ar": "كارت التحديث بيظهر أسرع بعد ما ننزل نسخة جديدة.",
-   "en": "The update card shows up faster after a new release."
+   "ar": "الشاشة الرئيسية بتبدأ من أول الشاشة فوق، وزرار اللغة بقى EN - AR وبنفس مقاس كبسولة الدهب.",
+   "en": "The home screen starts at the very top, and the language button reads EN - AR, the same size as the coin pill."
   },
   {
-   "ar": "شريط تبويبات جديد عايم بأيقونات ملونة.",
-   "en": "New floating tab bar with colored icons."
-  },
-  {
-   "ar": "نافذة الخروج من اللعبة بشكل جديد.",
-   "en": "New quit-game dialog."
+   "ar": "أيقونة جديدة للعبة.",
+   "en": "New app icon."
   }
  ]
 }
