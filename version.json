@@ -1,30 +1,46 @@
 {
- "code": 66,
- "ver": "0.66",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.66.apk",
- "sha256": "3b61a794a5051bf3d1fed53c5c031c1a5e36bac83e8b4fb225e0aba8569a2923",
- "date": "2026-11-30",
- "size": 14263710,
+ "code": 68,
+ "ver": "0.68",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.68.apk",
+ "sha256": "e2a8e66387658f2f7cf9502bea14ea35319eb0c83e12b3431cbc8428651dbdaf",
+ "date": "2026-12-01",
+ "size": 15558126,
  "notes": [
   {
-   "ar": "في لودو: لو عندك عسكريين أو أكتر على نفس البلاطة مبيتاكلوش إلا لو دخل عليهم عدو عدده أكتر منهم. عسكري واحد بيتاكل عادي.",
-   "en": "Ludo: two or more of your pieces on one tile are only captured by MORE enemy pieces arriving. A single piece is captured as usual."
+   "ar": "أيقونة طلبات الصداقة وأيقونة الرسايل جنب اللوجو، بعلامة حمرا تختفي لما تفتحهم",
+   "en": "Friend-request and messages icons beside the logo, with a red mark that clears when you open them"
   },
   {
-   "ar": "في لعب الفرق عسكري زميلك بيتحسب معاك على البلاطة.",
-   "en": "In team play your teammate's pieces count with yours on a tile."
+   "ar": "طلبات الصداقة بقت قايمة بأسماء وصور وأزرار قبول ورفض",
+   "en": "Friend requests are a list with names, photos, Accept and Decline"
   },
   {
-   "ar": "زراير اختيار الفريق بقت: معاك / اختاره.",
-   "en": "Team buttons now read: With you / Pick."
+   "ar": "رقم الأصدقاء بقى تلقائي لكل حساب جديد",
+   "en": "Every new account gets a friend ID automatically"
   },
   {
-   "ar": "الشاشة الرئيسية بتبدأ من أول الشاشة فوق، وزرار اللغة بقى EN - AR وبنفس مقاس كبسولة الدهب.",
-   "en": "The home screen starts at the very top, and the language button reads EN - AR, the same size as the coin pill."
+   "ar": "الشات بيفتح مع الكيبورد في التلات ألعاب من غير ما يغطي اللعبة",
+   "en": "Chat opens with the keyboard in all three games without covering the game"
   },
   {
-   "ar": "أيقونة جديدة للعبة.",
-   "en": "New app icon."
+   "ar": "الدومينو: أزرار فوق زي اللودو، وكارت النهاية بقى صح",
+   "en": "Dominoes: top buttons like Ludo, and the end card is fixed"
+  },
+  {
+   "ar": "موسيقى اللعبة: 6 مقاطع + My Samurai Girl - GEFO",
+   "en": "Game music: 6 tracks + My Samurai Girl by GEFO"
+  },
+  {
+   "ar": "الشات بيفتح بآخر رسايله فورًا، ومهلة الإرسال أقصر (الفشل يظهر في حوالي 16 ثانية بدل 27)",
+   "en": "Chat opens with its last messages at once, and sending gives up sooner (about 16 s instead of 27)"
+  },
+  {
+   "ar": "خروج الأير هوكي بنفس حوار باقي الألعاب",
+   "en": "Air Hockey leave dialog now matches the other games"
+  },
+  {
+   "ar": "خط نوافذ الحوار أكبر بحوالي 15%",
+   "en": "Dialog text is about 15% larger"
   }
  ]
 }
