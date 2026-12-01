@@ -1,50 +1,30 @@
 {
- "code": 71,
- "ver": "0.71",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.71.apk",
- "sha256": "917ffb9ec2611cbb2214ba5db3328a4f38deb022c5be64efbf7eb9652af3c37e",
- "date": "2026-12-01",
- "size": 20098644,
+ "code": 72,
+ "ver": "0.72",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.72.apk",
+ "sha256": "bc328e339bcacffaff7e9c0212d794b3e6f356df66968e4e570d3453a8336b63",
+ "date": "2026-12-02",
+ "size": 20102809,
  "notes": [
   {
-   "ar": "عجلة الحظ: أول لفّة كل يوم مجانية، وبعدها 4 لفّات بـ 2000، مع أنيميشن وصوت",
-   "en": "Lucky wheel: the first spin each day is free, then 4 spins at 2000, with animation and sound"
+   "ar": "صفحة مكافآتي في الشريط اللي تحت: الهدية اليومية وعجلة الحظ والموسم وإحصائياتك ومهامك في مكان واحد",
+   "en": "A My Rewards tab: the daily gift, lucky wheel, season, your stats and tasks in one place"
   },
   {
-   "ar": "ترتيب جديد لصفحة التعبان الشقي، والاسم تحت صورتك",
-   "en": "A new layout for the Snakes page, with your name under your picture"
+   "ar": "عجلة الحظ: كل لفة بتوزّع 8 جوايز عشوائية من كل جوايز اللعبة",
+   "en": "Lucky wheel: every spin deals 8 random prizes from all the game's prizes"
   },
   {
-   "ar": "مود سريع في اللودو: عسكريين لكل لاعب، وأول عسكري يوصل البيت يكسب",
-   "en": "Quick mode in Ludo: 2 pawns each, the first pawn home wins"
+   "ar": "قسم الصوت في الإعدادات اتبسّط: سلايد للموسيقى وزرار الأغنية اللي بعدها، زرار واحد يقفل كل أصوات اللعبة، وسلايد للفويسات",
+   "en": "The Sound section in Settings is simpler: a music slider with a next-song button, one switch for all game sounds, and a voices slider"
   },
   {
-   "ar": "الموسم الشهري: كل فوز أونلاين يديك نقط، ٣٠ لفل بجوائز (من صفحة المتجر أو إحصائياتي)",
-   "en": "The monthly season: every online win gives points, 30 levels with rewards (from the Store or My stats)"
+   "ar": "قسم بيانات الحساب في الإعدادات: إيميلك وباسوردك (مخفي وبزرار عين يوريه) ورقم حسابك",
+   "en": "An Account data section in Settings: your email, your password (masked, with an eye to show it) and your account ID"
   },
   {
-   "ar": "أير هوكي بـ3 مستويات صعوبة ضد الكمبيوتر: سهل، متوسط، صعب",
-   "en": "Air Hockey now has 3 difficulty levels vs the computer: easy, medium, hard"
-  },
-  {
-   "ar": "زرار \"ابعت الكود تاني\" في شاشة كود الإيميل",
-   "en": "A \"Resend the code\" button on the email code screen"
-  },
-  {
-   "ar": "صفحة خطأ واضحة لو لينك الدعوة مش شغال",
-   "en": "A clear error page when an invite link does not work"
-  },
-  {
-   "ar": "صلحنا زرار الأوتو بعد إعادة الماتش",
-   "en": "Fixed the AUTO button after a rematch"
-  },
-  {
-   "ar": "رصيدك بيتحدث لما تفتح اللعبة أو المتجر",
-   "en": "Your balance refreshes when you open the game or the Store"
-  },
-  {
-   "ar": "رسالة أوضح لما الدنانير مش كفاية في المتجر",
-   "en": "A clearer message when you do not have enough coins in the Store"
+   "ar": "اسكرول أسرع في الصفحات، والمتجر والرئيسية اتظبطوا من غير فراغات",
+   "en": "Faster scrolling, and the Store and home pages no longer have empty gaps"
   }
  ]
 }
