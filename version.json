@@ -1,46 +1,38 @@
 {
- "code": 68,
- "ver": "0.68",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.68.apk",
- "sha256": "e2a8e66387658f2f7cf9502bea14ea35319eb0c83e12b3431cbc8428651dbdaf",
+ "code": 69,
+ "ver": "0.69",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.69.apk",
+ "sha256": "33e4f415e5b7b609557edd0fe14008e76b81cfa3f9af0709ab8a75a4ca2811a9",
  "date": "2026-12-01",
- "size": 15558126,
+ "size": 14275998,
  "notes": [
   {
-   "ar": "أيقونة طلبات الصداقة وأيقونة الرسايل جنب اللوجو، بعلامة حمرا تختفي لما تفتحهم",
-   "en": "Friend-request and messages icons beside the logo, with a red mark that clears when you open them"
+   "ar": "كارت الصاحب أحسن: شارة لأكتر لعبة بيكسب فيها، وأرقامه الحقيقية، و\"صحاب من N يوم\" للصحاب الجدد",
+   "en": "Better friend card: a badge for the game they win most, their real numbers, and \"friends for N days\" for new friends"
   },
   {
-   "ar": "طلبات الصداقة بقت قايمة بأسماء وصور وأزرار قبول ورفض",
-   "en": "Friend requests are a list with names, photos, Accept and Decline"
+   "ar": "صدارة الأسبوع (أفضل 10 بالفوز أونلاين بدنانير) من صفحة إحصائياتي، وكود دعوة للحسابات الجديدة",
+   "en": "Weekly top 10 (online coin wins) from My stats, and an invite code for new accounts"
   },
   {
-   "ar": "رقم الأصدقاء بقى تلقائي لكل حساب جديد",
-   "en": "Every new account gets a friend ID automatically"
+   "ar": "شكل أزرار جديد موحد في كل اللعبة",
+   "en": "A new, unified button look across the game"
   },
   {
-   "ar": "الشات بيفتح مع الكيبورد في التلات ألعاب من غير ما يغطي اللعبة",
-   "en": "Chat opens with the keyboard in all three games without covering the game"
+   "ar": "إعداد \"حركة أقل\" في الإعدادات",
+   "en": "A \"Less motion\" setting in Settings"
   },
   {
-   "ar": "الدومينو: أزرار فوق زي اللودو، وكارت النهاية بقى صح",
-   "en": "Dominoes: top buttons like Ludo, and the end card is fixed"
+   "ar": "تلج خفيف على الصفحة الرئيسية من 15 ديسمبر لـ5 يناير",
+   "en": "Light snow on the home page from 15 Dec to 5 Jan"
   },
   {
-   "ar": "موسيقى اللعبة: 6 مقاطع + My Samurai Girl - GEFO",
-   "en": "Game music: 6 tracks + My Samurai Girl by GEFO"
+   "ar": "لو قفلت اللعبة وانت في أوضة لودو أونلاين، بتسألك ترجع للمباراة",
+   "en": "If the app was closed during an online Ludo room, it asks whether to go back to the match"
   },
   {
-   "ar": "الشات بيفتح بآخر رسايله فورًا، ومهلة الإرسال أقصر (الفشل يظهر في حوالي 16 ثانية بدل 27)",
-   "en": "Chat opens with its last messages at once, and sending gives up sooner (about 16 s instead of 27)"
-  },
-  {
-   "ar": "خروج الأير هوكي بنفس حوار باقي الألعاب",
-   "en": "Air Hockey leave dialog now matches the other games"
-  },
-  {
-   "ar": "خط نوافذ الحوار أكبر بحوالي 15%",
-   "en": "Dialog text is about 15% larger"
+   "ar": "شلنا أغنية My Samurai Girl لحد ما الإذن يتأكد",
+   "en": "Removed the My Samurai Girl track until its permission is confirmed"
   }
  ]
 }
