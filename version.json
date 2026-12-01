@@ -1,38 +1,30 @@
 {
- "code": 69,
- "ver": "0.69",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.69.apk",
- "sha256": "33e4f415e5b7b609557edd0fe14008e76b81cfa3f9af0709ab8a75a4ca2811a9",
+ "code": 70,
+ "ver": "0.70",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.70.apk",
+ "sha256": "1ab61f63cd8a979100b001a498fa85ace8b6e6988c101891fb5547385611db0d",
  "date": "2026-12-01",
- "size": 14275998,
+ "size": 20016654,
  "notes": [
   {
-   "ar": "كارت الصاحب أحسن: شارة لأكتر لعبة بيكسب فيها، وأرقامه الحقيقية، و\"صحاب من N يوم\" للصحاب الجدد",
-   "en": "Better friend card: a badge for the game they win most, their real numbers, and \"friends for N days\" for new friends"
+   "ar": "صفحات الدعوة بقت بشكل اللعبة لكل الألعاب الأربع، مع زرار نسخ للكود واسم اللي بيدعوك",
+   "en": "Invite pages now match the game look for all four games, with a copy button and the inviter's name"
   },
   {
-   "ar": "صدارة الأسبوع (أفضل 10 بالفوز أونلاين بدنانير) من صفحة إحصائياتي، وكود دعوة للحسابات الجديدة",
-   "en": "Weekly top 10 (online coin wins) from My stats, and an invite code for new accounts"
+   "ar": "الدومينو: الصفحة بتتوزع صح على كل مقاسات الشاشات من غير فراغ تحت، وفي لعب الأربعة شريكك بيقعد قصدك",
+   "en": "Dominoes: the page fills every screen height with no dead gap, and in 4-player your partner sits opposite you"
   },
   {
-   "ar": "شكل أزرار جديد موحد في كل اللعبة",
-   "en": "A new, unified button look across the game"
+   "ar": "٦ سكنز جديدة للبيادق في المتجر",
+   "en": "6 new pawn skins in the shop"
   },
   {
-   "ar": "إعداد \"حركة أقل\" في الإعدادات",
-   "en": "A \"Less motion\" setting in Settings"
+   "ar": "زرار «اللي بعده» للأغاني، وخط الهدف أوضح",
+   "en": "A next-track music button and a clearer goal font"
   },
   {
-   "ar": "تلج خفيف على الصفحة الرئيسية من 15 ديسمبر لـ5 يناير",
-   "en": "Light snow on the home page from 15 Dec to 5 Jan"
-  },
-  {
-   "ar": "لو قفلت اللعبة وانت في أوضة لودو أونلاين، بتسألك ترجع للمباراة",
-   "en": "If the app was closed during an online Ludo room, it asks whether to go back to the match"
-  },
-  {
-   "ar": "شلنا أغنية My Samurai Girl لحد ما الإذن يتأكد",
-   "en": "Removed the My Samurai Girl track until its permission is confirmed"
+   "ar": "ابعت تقرير للمطور من جوه اللعبة (من الإعدادات)",
+   "en": "Send a report to the developer from inside the game (Settings)"
   }
  ]
 }
