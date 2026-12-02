@@ -1,30 +1,21 @@
 {
- "code": 72,
- "ver": "0.72",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.72.apk",
- "sha256": "bc328e339bcacffaff7e9c0212d794b3e6f356df66968e4e570d3453a8336b63",
- "date": "2026-12-02",
- "size": 20102809,
+ "code": 73,
+ "ver": "0.73",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.73.apk",
+ "sha256": "55b2df21d057808d63fe9f539d78d70d0a72564de7226c46911bd66428aed2ac",
+ "date": "2026-12-03",
+ "size": 29832653,
  "notes": [
-  {
-   "ar": "صفحة مكافآتي في الشريط اللي تحت: الهدية اليومية وعجلة الحظ والموسم وإحصائياتك ومهامك في مكان واحد",
-   "en": "A My Rewards tab: the daily gift, lucky wheel, season, your stats and tasks in one place"
-  },
-  {
-   "ar": "عجلة الحظ: كل لفة بتوزّع 8 جوايز عشوائية من كل جوايز اللعبة",
-   "en": "Lucky wheel: every spin deals 8 random prizes from all the game's prizes"
-  },
-  {
-   "ar": "قسم الصوت في الإعدادات اتبسّط: سلايد للموسيقى وزرار الأغنية اللي بعدها، زرار واحد يقفل كل أصوات اللعبة، وسلايد للفويسات",
-   "en": "The Sound section in Settings is simpler: a music slider with a next-song button, one switch for all game sounds, and a voices slider"
-  },
-  {
-   "ar": "قسم بيانات الحساب في الإعدادات: إيميلك وباسوردك (مخفي وبزرار عين يوريه) ورقم حسابك",
-   "en": "An Account data section in Settings: your email, your password (masked, with an eye to show it) and your account ID"
-  },
-  {
-   "ar": "اسكرول أسرع في الصفحات، والمتجر والرئيسية اتظبطوا من غير فراغات",
-   "en": "Faster scrolling, and the Store and home pages no longer have empty gaps"
+  "البلياردو بقت جزء من اللعبة الأساسية: أونلاين بفلوس أو ضد الكمبيوتر",
+  "دعوات الأصحاب بقت تشمل البلياردو: ابعت دعوة من شاشة الأصحاب وادخلوا نفس الأوضة",
+  "Pool joins the main game: online stakes or vs computer",
+  "Friend invites now include pool: invite from the Friends screen and land in the same room"
+ ],
+ "patches": {
+  "72": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-72-73.ldp",
+   "sha256": "38199263a5cdb8827c73270e6bcbbe564044543a808275cbb1962d64e1190c8c",
+   "size": 12413376
   }
- ]
+ }
 }
