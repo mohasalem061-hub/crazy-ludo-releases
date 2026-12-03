@@ -1,57 +1,57 @@
 {
- "code": 83,
- "ver": "0.83",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.83.apk",
- "sha256": "73653a16d90c3ad85297d630a7d32cdb1db9b6666b5875c8090c2addb58660ec",
+ "code": 84,
+ "ver": "0.84",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.84.apk",
+ "sha256": "35d23dd13795ce7af270b5ce9b3e79aec3b882861d33fc64a7b17266f356e20a",
  "date": "2026-12-03",
- "size": 29902285,
+ "size": 29906381,
  "notes": [
   {
-   "ar": "دعوة صاحبك من قايمة الأصدقاء بقت بكارت حلو، ولو رفض الدعوة هتعرف على طول",
-   "en": "Inviting a friend from the Friends screen now shows a proper card, and you hear at once when they decline"
+   "ar": "إصلاح كراش المتجر: الضغط على مكان فاضي في المتجر كان بيقفل اللعبة، وشكل الريترو كان بيتلخبط مع العصيان",
+   "en": "Store crash fixed: tapping an empty spot in the Store closed the game, and the Retro skin could get mixed up with a cue"
   },
   {
-   "ar": "ماتش الأصدقاء: اللي يخرج يخسر والتاني يكسب، والروم مش بتكمل بكمبيوتر مكان صاحبك. لو النت قطع بنستناك ٣٠ ثانية",
-   "en": "Friend matches: whoever leaves loses and the other wins; the room never carries on with a computer in your friend's place. A dropped connection gets 30 seconds"
+   "ar": "الألعاب النارية بتظهر صح عند الفوز",
+   "en": "Fireworks show correctly on a win"
   },
   {
-   "ar": "أير هوكي بقى موجود في قايمة العب مع من شاشة الأصدقاء",
-   "en": "Air Hockey is now in the Play with list on the Friends screen"
+   "ar": "البلياردو: لو النت قطع بنستناك ١٠ دقايق قبل ما الماتش يتلغي",
+   "en": "Pool: if the connection drops we wait 10 minutes before the match is cancelled"
   },
   {
-   "ar": "قفل تلقائي ساعة لأي ألفاظ مسيئة في كل شات اللعب (أونلاين وأوفلاين والبلياردو)، واللاعب المحظور بيتشال من الطاولة فورًا",
-   "en": "A one-hour automatic ban for offensive words in every game chat (online, offline and pool); a banned player is removed from the table at once"
+   "ar": "سطر الأرباح ظاهر على كروت النتيجة في السلم والثعبان والدومينو والبلياردو",
+   "en": "The winnings line shows on result cards in Snakes, Dominoes and Pool"
   },
   {
-   "ar": "الدومينو: اسم اللاعبين ظاهر تحت الصور، والاستيكر بقى واحد عند الكل، والشات مبقاش يغطي على العلامات",
-   "en": "Dominoes: player names show under the photos, everyone sees the same pass sticker, and chat no longer covers the badges"
+   "ar": "بعد الحظر بتتسجل خروج من الحساب ويرجع لشاشة الدخول",
+   "en": "After a ban you are signed out and returned to the sign-in screen"
   },
   {
-   "ar": "تغيير الاسم من الإدارة بيوصل للموبايل تلقائيًا",
-   "en": "A rename from the dashboard reaches the phone by itself"
+   "ar": "السلم والثعبان: صورتك وإطارك وترتيبك بيظهروا صح مهما كان مكانك على الطاولة",
+   "en": "Snakes: your photo, frame and position show correctly wherever you sit"
   },
   {
-   "ar": "كروت الألعاب بقت ببلور حقيقي والخلفية مش بتتلمس من وراها",
-   "en": "Game cards now blur what is behind them and the background cannot be tapped through"
+   "ar": "الدومينو: الإطارات الجديدة (٩ إلى ١٦) وإطارك الخاص بيظهروا صح",
+   "en": "Dominoes: the new frames (9 to 16) and your own frame show correctly"
   },
   {
-   "ar": "إشعار دعوة اللعب بيوصل والبرنامج مقفول",
-   "en": "A game invite arrives as a notification even when the app is closed"
+   "ar": "إعدادات السلم والثعبان بقت فوق باقي العناصر",
+   "en": "Snakes settings now sit above the other elements"
   },
   {
-   "ar": "أسماء عصيان البلياردو بقت إنجليزي في وضع الإنجليزي",
-   "en": "Pool cue names now read in English in English mode"
+   "ar": "الموسيقى بتشتغل من غير تقطيع عند فتح اللعبة",
+   "en": "Music starts without stalling when the game opens"
   },
   {
-   "ar": "شكل بورد جديد: ريترو — بورد لودو كلاسيكي مطبوع، مرسوم من عندنا (مجاني دلوقتي)",
-   "en": "A new board skin: Retro - the classic printed Ludo board, drawn by us (free for now)"
+   "ar": "تقرير المطور بيوصل معاه سبب آخر كراش عشان نصلحه أسرع",
+   "en": "The developer report now carries the last crash reason so we can fix it faster"
   }
  ],
  "patches": {
-  "82": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-82-83.ldp",
-   "sha256": "cc6bdb52d74256bc42632896d7d645ec7627bd9c24e7a2d73e4c6d27ab0b9175",
-   "size": 2535322
+  "83": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-83-84.ldp",
+   "sha256": "ee97672c8d1767a7e551b5d835a43c3abf87b3fad8c03ce0495120b8f5fe1666",
+   "size": 2524542
   }
  }
 }
