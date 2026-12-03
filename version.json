@@ -1,8 +1,8 @@
 {
- "code": 80,
- "ver": "0.80",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.80.apk",
- "sha256": "586761093eecdc0e9fa3767b5e782b1f650f394226c06572c87e09b27c55146d",
+ "code": 81,
+ "ver": "0.81",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.81.apk",
+ "sha256": "c2236cf67db7cfa7e22b0a92cc772b0002635b03142cdf57e9d4bea98ffa792a",
  "date": "2026-12-03",
  "size": 29898189,
  "notes": [
@@ -37,13 +37,17 @@
   {
    "ar": "إشعار دعوة اللعب بيوصل والبرنامج مقفول",
    "en": "A game invite arrives as a notification even when the app is closed"
+  },
+  {
+   "ar": "أسماء عصيان البلياردو بقت إنجليزي في وضع الإنجليزي",
+   "en": "Pool cue names now read in English in English mode"
   }
  ],
  "patches": {
-  "79": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-79-80.ldp",
-   "sha256": "1b71b4c45cb7dff931e81dc2192a3189e2ebd7e3e62d866b26c36ae54b79e4da",
-   "size": 2514091
+  "80": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-80-81.ldp",
+   "sha256": "14cc00971d6369afee3d434e4d01178a7353865fe9305f29cec471e014edd93a",
+   "size": 2463470
   }
  }
 }
