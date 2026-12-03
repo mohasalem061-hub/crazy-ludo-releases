@@ -1,54 +1,49 @@
 {
- "code": 79,
- "ver": "0.79",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.79.apk",
- "sha256": "ce4b04da8bd465c7cf687bc6c13bbf57dc1baaf36858a5e10b0cda39c7012043",
+ "code": 80,
+ "ver": "0.80",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.80.apk",
+ "sha256": "586761093eecdc0e9fa3767b5e782b1f650f394226c06572c87e09b27c55146d",
  "date": "2026-12-03",
  "size": 29898189,
  "notes": [
   {
-   "ar": "البلياردو بقت جزء من اللعبة: أونلاين بدينار أو ضد الكمبيوتر، وتقدر تدعو صاحبك للعبها من شاشة الأصحاب",
-   "en": "Pool is part of the game: online with coins or against the computer, and you can invite a friend to it from the Friends screen"
+   "ar": "دعوة صاحبك من قايمة الأصدقاء بقت بكارت حلو، ولو رفض الدعوة هتعرف على طول",
+   "en": "Inviting a friend from the Friends screen now shows a proper card, and you hear at once when they decline"
   },
   {
-   "ar": "كارت إعادة اللعب في السلم والتعبان والدومينو بقى زي لودو: بيوريك مستني الرد وبيجيلك كارت موافق ورفض",
-   "en": "The rematch card in Snakes & Ladders and Dominoes now works like Ludo's: it shows you are waiting, and the other player gets Accept and Decline"
+   "ar": "ماتش الأصدقاء: اللي يخرج يخسر والتاني يكسب، والروم مش بتكمل بكمبيوتر مكان صاحبك. لو النت قطع بنستناك ٣٠ ثانية",
+   "en": "Friend matches: whoever leaves loses and the other wins; the room never carries on with a computer in your friend's place. A dropped connection gets 30 seconds"
   },
   {
-   "ar": "كارت الفوز والخسارة بقى بنفس الصيغة في كل الألعاب زي البلياردو: مبروك! كسبت، أو الفايز: اسم اللاعب",
-   "en": "The win and lose cards now read the same in every game, like pool: Congrats! You won, or Winner: the player's name"
+   "ar": "أير هوكي بقى موجود في قايمة العب مع من شاشة الأصدقاء",
+   "en": "Air Hockey is now in the Play with list on the Friends screen"
   },
   {
-   "ar": "الهوكي ضد الكمبيوتر فيه زرار إعادة اللعب بعد الماتش",
-   "en": "Hockey against the computer has a Play again button after the match"
+   "ar": "قفل تلقائي ساعة لأي ألفاظ مسيئة في شات الروم، مع سبب ومدة واضحين لو حاولت تدخل تاني",
+   "en": "A one-hour automatic ban for offensive words in room chat, with a clear reason and remaining time if you try to come back"
   },
   {
-   "ar": "زهر السلم والتعبان بقى في نفس حجم زهر لودو، والزهر اللي بيتقلب بيظهر عند اللي بيلعب على الموبايلين",
-   "en": "The Snakes & Ladders die is the same size as Ludo's, and the tumbling die shows on the row of whoever is rolling, on both phones"
+   "ar": "الدومينو: اسم اللاعبين ظاهر تحت الصور، والاستيكر بقى واحد عند الكل، والشات مبقاش يغطي على العلامات",
+   "en": "Dominoes: player names show under the photos, everyone sees the same pass sticker, and chat no longer covers the badges"
   },
   {
-   "ar": "خرايط لودو: مركز الخريطة بقى بمقاس 3×3 من غير ما يغطي خانات الممر",
-   "en": "Ludo board skins: the centre is exactly 3x3 and no longer covers the lane tiles"
+   "ar": "تغيير الاسم من الإدارة بيوصل للموبايل تلقائيًا",
+   "en": "A rename from the dashboard reaches the phone by itself"
   },
   {
-   "ar": "رقم الصديق بيتحدّث لو اتغير من الإدارة",
-   "en": "Your friend number follows the one set by the admin"
+   "ar": "كروت الألعاب بقت ببلور حقيقي والخلفية مش بتتلمس من وراها",
+   "en": "Game cards now blur what is behind them and the background cannot be tapped through"
   },
   {
-   "ar": "كارت الخسارة في الأونلاين بالدينار بيقولك خسرت كام دينار",
-   "en": "The loss card in staked online games now shows how many coins you lost"
-  },
-  {
-   "ar": "أيقونة جديدة للعبة",
-   "en": "A new app icon"
-  },
-  {
-   "ar": "تحسينات في الشاشة الرئيسية: فاصل الآلاف في الرصيد، قلم تغيير الاسم، وزرار نسخ رقم الصديق في شاشة الأصدقاء",
-   "en": "Home screen polish: thousands separator in the balance, a pencil for changing your name, and a copy button for your friend ID in the Friends screen"
-  },
-  {
-   "ar": "كروت الألعاب بألوان مختلفة ونصوص جديدة، والخلفية أغمق شوية",
-   "en": "Game cards have their own colours and new texts, and the background is a little darker"
+   "ar": "إشعار دعوة اللعب بيوصل والبرنامج مقفول",
+   "en": "A game invite arrives as a notification even when the app is closed"
   }
- ]
+ ],
+ "patches": {
+  "79": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-79-80.ldp",
+   "sha256": "1b71b4c45cb7dff931e81dc2192a3189e2ebd7e3e62d866b26c36ae54b79e4da",
+   "size": 2514091
+  }
+ }
 }
