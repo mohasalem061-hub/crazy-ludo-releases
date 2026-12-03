@@ -1,21 +1,38 @@
 {
- "code": 73,
- "ver": "0.73",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.73.apk",
- "sha256": "55b2df21d057808d63fe9f539d78d70d0a72564de7226c46911bd66428aed2ac",
+ "code": 75,
+ "ver": "0.75",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.75.apk",
+ "sha256": "120047bad6b644b41378295a235be0247a1343c88e3def7e7c8ad2c42b5856aa",
  "date": "2026-12-03",
  "size": 29832653,
  "notes": [
-  "البلياردو بقت جزء من اللعبة الأساسية: أونلاين بفلوس أو ضد الكمبيوتر",
-  "دعوات الأصحاب بقت تشمل البلياردو: ابعت دعوة من شاشة الأصحاب وادخلوا نفس الأوضة",
-  "Pool joins the main game: online stakes or vs computer",
-  "Friend invites now include pool: invite from the Friends screen and land in the same room"
- ],
- "patches": {
-  "72": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-72-73.ldp",
-   "sha256": "38199263a5cdb8827c73270e6bcbbe564044543a808275cbb1962d64e1190c8c",
-   "size": 12413376
+  {
+   "ar": "البلياردو بقت جزء من اللعبة: أونلاين بدينار أو ضد الكمبيوتر، وتقدر تدعو صاحبك للعبها من شاشة الأصحاب",
+   "en": "Pool is part of the game: online with coins or against the computer, and you can invite a friend to it from the Friends screen"
+  },
+  {
+   "ar": "كارت إعادة اللعب في السلم والتعبان والدومينو بقى زي لودو: بيوريك مستني الرد وبيجيلك كارت موافق ورفض",
+   "en": "The rematch card in Snakes & Ladders and Dominoes now works like Ludo's: it shows you are waiting, and the other player gets Accept and Decline"
+  },
+  {
+   "ar": "كارت الفوز والخسارة بقى بنفس الصيغة في كل الألعاب زي البلياردو: مبروك! كسبت، أو الفايز: اسم اللاعب",
+   "en": "The win and lose cards now read the same in every game, like pool: Congrats! You won, or Winner: the player's name"
+  },
+  {
+   "ar": "الهوكي ضد الكمبيوتر فيه زرار إعادة اللعب بعد الماتش",
+   "en": "Hockey against the computer has a Play again button after the match"
+  },
+  {
+   "ar": "زهر السلم والتعبان بقى في نفس حجم زهر لودو، والزهر اللي بيتقلب بيظهر عند اللي بيلعب على الموبايلين",
+   "en": "The Snakes & Ladders die is the same size as Ludo's, and the tumbling die shows on the row of whoever is rolling, on both phones"
+  },
+  {
+   "ar": "خرايط لودو: مركز الخريطة بقى بمقاس 3×3 من غير ما يغطي خانات الممر",
+   "en": "Ludo board skins: the centre is exactly 3x3 and no longer covers the lane tiles"
+  },
+  {
+   "ar": "رقم الصديق بيتحدّث لو اتغير من الإدارة",
+   "en": "Your friend number follows the one set by the admin"
   }
- }
+ ]
 }
