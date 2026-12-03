@@ -1,8 +1,8 @@
 {
- "code": 75,
- "ver": "0.75",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.75.apk",
- "sha256": "120047bad6b644b41378295a235be0247a1343c88e3def7e7c8ad2c42b5856aa",
+ "code": 76,
+ "ver": "0.76",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.76.apk",
+ "sha256": "17033c6fa0b3b0d0827a9a295af64cbce636257c0f1c41f3b86405f1cfa447f3",
  "date": "2026-12-03",
  "size": 29832653,
  "notes": [
@@ -33,6 +33,17 @@
   {
    "ar": "رقم الصديق بيتحدّث لو اتغير من الإدارة",
    "en": "Your friend number follows the one set by the admin"
+  },
+  {
+   "ar": "كارت الخسارة في الأونلاين بالدينار بيقولك خسرت كام دينار",
+   "en": "The loss card in staked online games now shows how many coins you lost"
   }
- ]
+ ],
+ "patches": {
+  "75": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-75-76.ldp",
+   "sha256": "d1eff9ef7813c369797b16298b94b34f5aca4295c9a936d1bc766f764ec80365",
+   "size": 2499738
+  }
+ }
 }
