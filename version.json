@@ -1,10 +1,10 @@
 {
- "code": 81,
- "ver": "0.81",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.81.apk",
- "sha256": "c2236cf67db7cfa7e22b0a92cc772b0002635b03142cdf57e9d4bea98ffa792a",
+ "code": 82,
+ "ver": "0.82",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.82.apk",
+ "sha256": "b76e82cbb4bd02386785f213604163ad37556bdfed58d859da575c8e8b3a3ad3",
  "date": "2026-12-03",
- "size": 29898189,
+ "size": 29902285,
  "notes": [
   {
    "ar": "دعوة صاحبك من قايمة الأصدقاء بقت بكارت حلو، ولو رفض الدعوة هتعرف على طول",
@@ -41,13 +41,17 @@
   {
    "ar": "أسماء عصيان البلياردو بقت إنجليزي في وضع الإنجليزي",
    "en": "Pool cue names now read in English in English mode"
+  },
+  {
+   "ar": "شكل بورد جديد: ريترو — بورد لودو كلاسيكي مطبوع، مرسوم من عندنا (مجاني دلوقتي)",
+   "en": "A new board skin: Retro - the classic printed Ludo board, drawn by us (free for now)"
   }
  ],
  "patches": {
-  "80": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-80-81.ldp",
-   "sha256": "14cc00971d6369afee3d434e4d01178a7353865fe9305f29cec471e014edd93a",
-   "size": 2463470
+  "81": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-81-82.ldp",
+   "sha256": "8dcc2fea7909dcb933d1d854dab9bb3f846de66be814c385466a5c479e5c7d74",
+   "size": 2532751
   }
  }
 }
