@@ -50,12 +50,5 @@
    "ar": "كروت الألعاب بألوان مختلفة ونصوص جديدة، والخلفية أغمق شوية",
    "en": "Game cards have their own colours and new texts, and the background is a little darker"
   }
- ],
- "patches": {
-  "77": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-77-79.ldp",
-   "sha256": "b86c185b9dae4ddc7025dc7316cf714a0d32ca10743d7ee83491ef8da9474a27",
-   "size": 2526296
-  }
- }
+ ]
 }
