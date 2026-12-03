@@ -1,10 +1,10 @@
 {
- "code": 77,
- "ver": "0.77",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.77.apk",
- "sha256": "50549f9f31308d81eb1304ce6a19faa65a3f6223e6ca261b2b2a3db81be6052c",
+ "code": 79,
+ "ver": "0.79",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.79.apk",
+ "sha256": "ce4b04da8bd465c7cf687bc6c13bbf57dc1baaf36858a5e10b0cda39c7012043",
  "date": "2026-12-03",
- "size": 29894093,
+ "size": 29898189,
  "notes": [
   {
    "ar": "البلياردو بقت جزء من اللعبة: أونلاين بدينار أو ضد الكمبيوتر، وتقدر تدعو صاحبك للعبها من شاشة الأصحاب",
@@ -41,13 +41,21 @@
   {
    "ar": "أيقونة جديدة للعبة",
    "en": "A new app icon"
+  },
+  {
+   "ar": "تحسينات في الشاشة الرئيسية: فاصل الآلاف في الرصيد، قلم تغيير الاسم، وزرار نسخ رقم الصديق في شاشة الأصدقاء",
+   "en": "Home screen polish: thousands separator in the balance, a pencil for changing your name, and a copy button for your friend ID in the Friends screen"
+  },
+  {
+   "ar": "كروت الألعاب بألوان مختلفة ونصوص جديدة، والخلفية أغمق شوية",
+   "en": "Game cards have their own colours and new texts, and the background is a little darker"
   }
  ],
  "patches": {
-  "76": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-76-77.ldp",
-   "sha256": "8cdb3438bbfc108098fbf6448d9d12f1470f1a1e229ed34590402d406afeddc4",
-   "size": 2643634
+  "77": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-77-79.ldp",
+   "sha256": "b86c185b9dae4ddc7025dc7316cf714a0d32ca10743d7ee83491ef8da9474a27",
+   "size": 2526296
   }
  }
 }
