@@ -1,8 +1,8 @@
 {
- "code": 82,
- "ver": "0.82",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.82.apk",
- "sha256": "b76e82cbb4bd02386785f213604163ad37556bdfed58d859da575c8e8b3a3ad3",
+ "code": 83,
+ "ver": "0.83",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.83.apk",
+ "sha256": "73653a16d90c3ad85297d630a7d32cdb1db9b6666b5875c8090c2addb58660ec",
  "date": "2026-12-03",
  "size": 29902285,
  "notes": [
@@ -19,8 +19,8 @@
    "en": "Air Hockey is now in the Play with list on the Friends screen"
   },
   {
-   "ar": "قفل تلقائي ساعة لأي ألفاظ مسيئة في شات الروم، مع سبب ومدة واضحين لو حاولت تدخل تاني",
-   "en": "A one-hour automatic ban for offensive words in room chat, with a clear reason and remaining time if you try to come back"
+   "ar": "قفل تلقائي ساعة لأي ألفاظ مسيئة في كل شات اللعب (أونلاين وأوفلاين والبلياردو)، واللاعب المحظور بيتشال من الطاولة فورًا",
+   "en": "A one-hour automatic ban for offensive words in every game chat (online, offline and pool); a banned player is removed from the table at once"
   },
   {
    "ar": "الدومينو: اسم اللاعبين ظاهر تحت الصور، والاستيكر بقى واحد عند الكل، والشات مبقاش يغطي على العلامات",
@@ -48,10 +48,10 @@
   }
  ],
  "patches": {
-  "81": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-81-82.ldp",
-   "sha256": "8dcc2fea7909dcb933d1d854dab9bb3f846de66be814c385466a5c479e5c7d74",
-   "size": 2532751
+  "82": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-82-83.ldp",
+   "sha256": "cc6bdb52d74256bc42632896d7d645ec7627bd9c24e7a2d73e4c6d27ab0b9175",
+   "size": 2535322
   }
  }
 }
