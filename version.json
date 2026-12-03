@@ -1,10 +1,10 @@
 {
- "code": 76,
- "ver": "0.76",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.76.apk",
- "sha256": "17033c6fa0b3b0d0827a9a295af64cbce636257c0f1c41f3b86405f1cfa447f3",
+ "code": 77,
+ "ver": "0.77",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.77.apk",
+ "sha256": "50549f9f31308d81eb1304ce6a19faa65a3f6223e6ca261b2b2a3db81be6052c",
  "date": "2026-12-03",
- "size": 29832653,
+ "size": 29894093,
  "notes": [
   {
    "ar": "البلياردو بقت جزء من اللعبة: أونلاين بدينار أو ضد الكمبيوتر، وتقدر تدعو صاحبك للعبها من شاشة الأصحاب",
@@ -37,13 +37,17 @@
   {
    "ar": "كارت الخسارة في الأونلاين بالدينار بيقولك خسرت كام دينار",
    "en": "The loss card in staked online games now shows how many coins you lost"
+  },
+  {
+   "ar": "أيقونة جديدة للعبة",
+   "en": "A new app icon"
   }
  ],
  "patches": {
-  "75": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-75-76.ldp",
-   "sha256": "d1eff9ef7813c369797b16298b94b34f5aca4295c9a936d1bc766f764ec80365",
-   "size": 2499738
+  "76": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-76-77.ldp",
+   "sha256": "8cdb3438bbfc108098fbf6448d9d12f1470f1a1e229ed34590402d406afeddc4",
+   "size": 2643634
   }
  }
 }
