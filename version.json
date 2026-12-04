@@ -1,29 +1,25 @@
 {
- "code": 91,
- "ver": "0.91",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.91.apk",
- "sha256": "1569484fd46a86e902300c11cf234da5cd4f52d14b270bbacc404ac8655b8eec",
+ "code": 92,
+ "ver": "0.92",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.92.apk",
+ "sha256": "f9abff787a2f1876980c99221ff1bb09cb66271e24d5ecc2c18ce0c3716be979",
  "date": "2026-12-04",
- "size": 33654992,
+ "size": 33650896,
  "notes": [
   {
-   "ar": "البلياردو: البوكيت بقى فتحة بعمق وحرف جلد، والكورة بتنزل فيه وتصغر وتختفي تحت الحرف بدل ما تختفي فجأة",
-   "en": "Pool: the pocket is a proper well with depth and a leather lip now, and the ball sinks into it, shrinks and disappears under the rim instead of vanishing"
+   "ar": "البلياردو: صلحنا حالة كان فيها الكمبيوتر بيقف ومبيلعبش بعد ضربتك لما كورة تقف جنب حافة البوكيت",
+   "en": "Pool: fixed the computer opponent freezing after your shot when a ball came to rest near a pocket lip"
   },
   {
-   "ar": "البلياردو: الكورة اللي بتلمس جواز البوكيت بترتد بدل ما تتشفط، والبطيئة قرب الحرف بتتكوّر جوّه",
-   "en": "Pool: a ball that clips a pocket jaw bounces off instead of being pulled in, and a slow ball near the lip rolls in"
-  },
-  {
-   "ar": "شلت إعداد حركة أقل من كارت الإعدادات",
-   "en": "Removed the Less motion toggle from the settings card"
+   "ar": "البلياردو: شلنا خطوط الشبكة من البوكيت، بقى فتحة سودا بحرف جلد",
+   "en": "Pool: removed the net lines from the pockets, now a dark hole with a leather rim"
   }
  ],
  "patches": {
-  "90": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-90-91.ldp",
-   "sha256": "d53fb18382d4ba2961dcdc2cf466669cc4829889b614789d156fe56ff73469b0",
-   "size": 2543049
+  "91": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-92.ldp",
+   "sha256": "cf2d5049d9a403fb83b22b85a42d6615dd86aa69cdf065d1ed4bdba79ddfba5e",
+   "size": 2522517
   }
  }
 }
