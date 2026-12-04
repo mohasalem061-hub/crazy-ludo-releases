@@ -1,11 +1,15 @@
 {
- "code": 87,
- "ver": "0.87",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.87.apk",
- "sha256": "a96fe42e456c7e50cfeab4b252825f262b5dc9cf9a8a4bd97aff879a638ecb42",
+ "code": 88,
+ "ver": "0.88",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.88.apk",
+ "sha256": "7f8593c993fcb37bcde678e8fa0cf027861211b0f2f817f1128e65cf964c6024",
  "date": "2026-12-04",
- "size": 32854742,
+ "size": 32858838,
  "notes": [
+  {
+   "ar": "الدومينو: ترتيب جديد للتايلز في الشاشة، منطقة لعب أوسع، وسطر الدور فوق الشات",
+   "en": "Dominoes: new tile layout, a wider play area, and the turn line above the chat"
+  },
   {
    "ar": "المتجر: نافذة الشراء بقت بتعرض صورة العنصر واسمه وسعره صح للترابيزات والمضارب",
    "en": "Store: the purchase dialog now shows the right picture, name and price for tables and mallets"
@@ -24,10 +28,10 @@
   }
  ],
  "patches": {
-  "86": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-86-87.ldp",
-   "sha256": "a9817e701d6aea7a06c9fa32aade2fbf03675f3648e8883a9b4aa46cad8c5324",
-   "size": 2522137
+  "87": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-87-88.ldp",
+   "sha256": "278d000f5ba44a3a62f04a3cc43d77acdb58ccfd255fc80cd23ed74cb08e349b",
+   "size": 2571182
   }
  }
 }
