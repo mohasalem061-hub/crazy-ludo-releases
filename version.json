@@ -1,37 +1,25 @@
 {
- "code": 89,
- "ver": "0.89",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.89.apk",
- "sha256": "4cf7f4ce5589a6f8e8af08fe07846b7642c110744b86e09071beae0df22fa49f",
+ "code": 90,
+ "ver": "0.90",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.90.apk",
+ "sha256": "17a210f13b5727ba8c89078947ba3a91e9ebdbc46b35d676f87d82d693827d04",
  "date": "2026-12-04",
- "size": 32858838,
+ "size": 33650896,
  "notes": [
   {
-   "ar": "الدومينو: اللعب بيبدأ من فوق وينزل لتحت، التايلز في نص الشاشة ومبتتداخلش أبدًا، والدبل في الركن بيقف بالطول",
-   "en": "Dominoes: play starts at the top and runs downward, tiles stay centred and never overlap, and a double at a corner stands lengthwise"
+   "ar": "أيقونة جديدة: الأيقونة العربية للعبة، مربع بحواف مدورة واللوجو كامل باين في كل المقاسات",
+   "en": "New icon: the Arabic Crazy Ludo launcher icon, a rounded square with the logo fully visible at every size"
   },
   {
-   "ar": "المتجر: نافذة الشراء بقت بتعرض صورة العنصر واسمه وسعره صح للترابيزات والمضارب",
-   "en": "Store: the purchase dialog now shows the right picture, name and price for tables and mallets"
-  },
-  {
-   "ar": "ترابيزة البترولي وسايبربانك: نافذة الشراء كانت بتطلع فاضية من غير أزرار، بقت تفتح عادي",
-   "en": "Petrol Teal and Cyberpunk: their purchase dialog came up blank with no buttons, it opens normally now"
-  },
-  {
-   "ar": "الفلوس زي ما هي: الخصم والملكية كانوا صح من الأول، الغلط كان في الشكل بس",
-   "en": "Your gold was always safe: the charge and the ownership were correct, only the display was wrong"
-  },
-  {
-   "ar": "٧ طاولات بلياردو و٦ مضارب هوكي متاحين في المتجر",
-   "en": "7 pool tables and 6 hockey mallets are available in the Store"
+   "ar": "الأيقونة بقت واحدة على كل الموبايلات: الشكل الجديد بيشتغل مع أي لانشر (دايرة أو مربع)",
+   "en": "One icon on every phone: the new shape works with any launcher mask (circle or square)"
   }
  ],
  "patches": {
-  "88": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-88-89.ldp",
-   "sha256": "48ad076067d3eff74b5e2af71dd42710312712678b15aab6d5263549603b76a1",
-   "size": 2453005
+  "89": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-89-90.ldp",
+   "sha256": "d0d8ac01c98bbfa45911d593f2ba8f90389f17f05867a5348c6016fa80de2dea",
+   "size": 3492353
   }
  }
 }
