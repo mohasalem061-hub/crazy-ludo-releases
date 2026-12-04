@@ -1,25 +1,29 @@
 {
- "code": 90,
- "ver": "0.90",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.90.apk",
- "sha256": "17a210f13b5727ba8c89078947ba3a91e9ebdbc46b35d676f87d82d693827d04",
+ "code": 91,
+ "ver": "0.91",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.91.apk",
+ "sha256": "1569484fd46a86e902300c11cf234da5cd4f52d14b270bbacc404ac8655b8eec",
  "date": "2026-12-04",
- "size": 33650896,
+ "size": 33654992,
  "notes": [
   {
-   "ar": "أيقونة جديدة: الأيقونة العربية للعبة، مربع بحواف مدورة واللوجو كامل باين في كل المقاسات",
-   "en": "New icon: the Arabic Crazy Ludo launcher icon, a rounded square with the logo fully visible at every size"
+   "ar": "البلياردو: البوكيت بقى فتحة بعمق وحرف جلد، والكورة بتنزل فيه وتصغر وتختفي تحت الحرف بدل ما تختفي فجأة",
+   "en": "Pool: the pocket is a proper well with depth and a leather lip now, and the ball sinks into it, shrinks and disappears under the rim instead of vanishing"
   },
   {
-   "ar": "الأيقونة بقت واحدة على كل الموبايلات: الشكل الجديد بيشتغل مع أي لانشر (دايرة أو مربع)",
-   "en": "One icon on every phone: the new shape works with any launcher mask (circle or square)"
+   "ar": "البلياردو: الكورة اللي بتلمس جواز البوكيت بترتد بدل ما تتشفط، والبطيئة قرب الحرف بتتكوّر جوّه",
+   "en": "Pool: a ball that clips a pocket jaw bounces off instead of being pulled in, and a slow ball near the lip rolls in"
+  },
+  {
+   "ar": "شلت إعداد حركة أقل من كارت الإعدادات",
+   "en": "Removed the Less motion toggle from the settings card"
   }
  ],
  "patches": {
-  "89": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-89-90.ldp",
-   "sha256": "d0d8ac01c98bbfa45911d593f2ba8f90389f17f05867a5348c6016fa80de2dea",
-   "size": 3492353
+  "90": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-90-91.ldp",
+   "sha256": "d53fb18382d4ba2961dcdc2cf466669cc4829889b614789d156fe56ff73469b0",
+   "size": 2543049
   }
  }
 }
