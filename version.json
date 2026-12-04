@@ -1,26 +1,43 @@
 {
- "code": 93,
- "ver": "0.93",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.93.apk",
- "sha256": "2e6ba59e6d535db0b3cea5b8234172df48d804716061757d4fc0ee195e6f08b7",
+ "code": 94,
+ "ver": "0.94",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.94.apk",
+ "sha256": "ab03c7f0d4c3a82cd6dd37836462c02ea2b0d00e46eb5a381af4a75573aeb3f9",
  "date": "2026-12-04",
  "size": 33650896,
  "notes": [
   {
-   "ar": "صلحنا شاشة التسجيل: لو فيه تحديث جديد كان بيمنع اللمس ومحدش يقدر يسجل، دلوقتي كارت التحديث بيظهر الأول",
-   "en": "Fixed the sign-in screen: a pending update used to block every tap, now the update card shows first"
+   "ar": "الإشعارات مبقتش بتظهر فوق شاشات اللعبة، بتوصلك كإشعار على الموبايل بس",
+   "en": "Notices no longer appear over game screens, they arrive as a normal phone notification only"
+  },
+  {
+   "ar": "صلحنا أي نافذة مخفية كانت ممكن تمنع اللمس",
+   "en": "Fixed hidden windows that could block taps"
+  },
+  {
+   "ar": "صور اللاعبين بقت بتظهر عند كل اللي في الأوضة",
+   "en": "Player photos now show for everyone in the room"
+  },
+  {
+   "ar": "صلحنا وميض مؤشر الكتابة في شاشة التسجيل",
+   "en": "Fixed the text cursor blink on the sign-in screen"
   }
  ],
  "patches": {
+  "93": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-93-94.ldp",
+   "sha256": "4abb7ee8829ecefb8eac5f648d1dc493baa7a2bdd70cff5a7fe3cd84d79891e1",
+   "size": 2531500
+  },
   "92": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-93.ldp",
-   "sha256": "09fead387901e46c39242ebeaf8d6978f82e8b152bf9a703a737d3a4b1a7d67b",
-   "size": 2483716
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-94.ldp",
+   "sha256": "ecf7edacc1113209672495a3cff6db90897f9313ccd8168cd4dbe0028e575772",
+   "size": 2519419
   },
   "91": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-93.ldp",
-   "sha256": "37285d1be3c6d75251ea7d24ff1583ce45129b527417d6fed0017f0ffa59f000",
-   "size": 2541119
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-94.ldp",
+   "sha256": "4a663ec0852401ea2d4ac00baef6f0b7abda760c0785d2fda470caec8803b4da",
+   "size": 2537791
   }
  }
 }
