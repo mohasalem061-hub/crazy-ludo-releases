@@ -1,57 +1,62 @@
 {
- "code": 84,
- "ver": "0.84",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.84.apk",
- "sha256": "35d23dd13795ce7af270b5ce9b3e79aec3b882861d33fc64a7b17266f356e20a",
- "date": "2026-12-03",
- "size": 29906381,
+ "code": 85,
+ "ver": "0.85",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.85.apk",
+ "sha256": "474ac842fa283a8582e184f9df716737ff676c30b193be99ea00c9493353f958",
+ "date": "2026-12-04",
+ "size": 29918669,
  "notes": [
   {
-   "ar": "إصلاح كراش المتجر: الضغط على مكان فاضي في المتجر كان بيقفل اللعبة، وشكل الريترو كان بيتلخبط مع العصيان",
-   "en": "Store crash fixed: tapping an empty spot in the Store closed the game, and the Retro skin could get mixed up with a cue"
+   "ar": "صورتك وإطارك وزهرك بيظهروا صح في كل حتة: اللوبي وكروت الفوز وقايمة الأصحاب وعند الخصم",
+   "en": "Your photo, frame and dice now show correctly everywhere: lobby, win cards, friends list and for the opponent"
   },
   {
-   "ar": "الألعاب النارية بتظهر صح عند الفوز",
-   "en": "Fireworks show correctly on a win"
+   "ar": "شكل جديد لكروت الألعاب على الصفحة الرئيسية",
+   "en": "A fresh look for the game cards on the home page"
   },
   {
-   "ar": "البلياردو: لو النت قطع بنستناك ١٠ دقايق قبل ما الماتش يتلغي",
-   "en": "Pool: if the connection drops we wait 10 minutes before the match is cancelled"
+   "ar": "البلياردو: لو النت قطع في نص ضربة بنستنى ونكمل بدل ما الماتش يتلغي، وفيه زرار خروج واضح",
+   "en": "Pool: a dropped connection mid-shot now waits and resumes instead of cancelling the match, plus a clear exit button"
   },
   {
-   "ar": "سطر الأرباح ظاهر على كروت النتيجة في السلم والثعبان والدومينو والبلياردو",
-   "en": "The winnings line shows on result cards in Snakes, Dominoes and Pool"
+   "ar": "السلم والثعبان والدومينو والهوكي: كروت نهاية أشيك وألعاب نارية، ومضارب هوكي جديدة في المتجر",
+   "en": "Snakes, Dominoes and Hockey: nicer end cards and fireworks, plus new hockey mallets in the Store"
   },
   {
-   "ar": "بعد الحظر بتتسجل خروج من الحساب ويرجع لشاشة الدخول",
-   "en": "After a ban you are signed out and returned to the sign-in screen"
+   "ar": "تقدر تحتفظ بـ ٨ صور شخصية وتبدّل بينهم أو تمسح أي واحدة",
+   "en": "Keep up to 8 profile photos, switch between them or delete any"
   },
   {
-   "ar": "السلم والثعبان: صورتك وإطارك وترتيبك بيظهروا صح مهما كان مكانك على الطاولة",
-   "en": "Snakes: your photo, frame and position show correctly wherever you sit"
+   "ar": "تقدر تمسح حسابك نهائي من الإعدادات",
+   "en": "You can delete your account for good from Settings"
   },
   {
-   "ar": "الدومينو: الإطارات الجديدة (٩ إلى ١٦) وإطارك الخاص بيظهروا صح",
-   "en": "Dominoes: the new frames (9 to 16) and your own frame show correctly"
+   "ar": "السلم والثعبان: الزهر أصغر وجوا الحلقة المضيئة",
+   "en": "Snakes: smaller dice inside the glow ring"
   },
   {
-   "ar": "إعدادات السلم والثعبان بقت فوق باقي العناصر",
-   "en": "Snakes settings now sit above the other elements"
+   "ar": "+ و - الصوت في إعدادات الماتش بيتحركوا ١٪ زي الإعدادات الرئيسية",
+   "en": "In-match volume + and - now step 1% like the main Settings"
   },
   {
-   "ar": "الموسيقى بتشتغل من غير تقطيع عند فتح اللعبة",
-   "en": "Music starts without stalling when the game opens"
+   "ar": "صوت الرعد عند الخسارة اتهدى",
+   "en": "The thunder on a loss is quieter"
   },
   {
-   "ar": "تقرير المطور بيوصل معاه سبب آخر كراش عشان نصلحه أسرع",
-   "en": "The developer report now carries the last crash reason so we can fix it faster"
+   "ar": "إصلاحات ثبات: الوضع الليلي أو تغيير الخط مبيقفش الماتش، والإشعارات أوضح",
+   "en": "Stability fixes: dark mode or font changes no longer drop the match, and clearer notifications"
   }
  ],
  "patches": {
   "83": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-83-84.ldp",
-   "sha256": "ee97672c8d1767a7e551b5d835a43c3abf87b3fad8c03ce0495120b8f5fe1666",
-   "size": 2524542
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-83-85.ldp",
+   "sha256": "fdf01bb775ee52bb7460856f1674490492291c2f94608a160d50e3aca6514579",
+   "size": 2537750
+  },
+  "84": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-84-85.ldp",
+   "sha256": "dd923b84f6d01344b85eceff9dabd73b3a86b874e3bf6c97258f28563085a724",
+   "size": 2540834
   }
  }
 }
