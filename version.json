@@ -1,5 +1,5 @@
 {
- "code": 1,
+ "code": 93,
  "ver": "0.93",
  "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.93.apk",
  "sha256": "2e6ba59e6d535db0b3cea5b8234172df48d804716061757d4fc0ee195e6f08b7",
@@ -16,6 +16,11 @@
    "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-93.ldp",
    "sha256": "09fead387901e46c39242ebeaf8d6978f82e8b152bf9a703a737d3a4b1a7d67b",
    "size": 2483716
+  },
+  "91": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-93.ldp",
+   "sha256": "37285d1be3c6d75251ea7d24ff1583ce45129b527417d6fed0017f0ffa59f000",
+   "size": 2541119
   }
  }
 }
