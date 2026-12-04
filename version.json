@@ -1,25 +1,21 @@
 {
- "code": 92,
- "ver": "0.92",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.92.apk",
- "sha256": "f9abff787a2f1876980c99221ff1bb09cb66271e24d5ecc2c18ce0c3716be979",
+ "code": 93,
+ "ver": "0.93",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.93.apk",
+ "sha256": "2e6ba59e6d535db0b3cea5b8234172df48d804716061757d4fc0ee195e6f08b7",
  "date": "2026-12-04",
  "size": 33650896,
  "notes": [
   {
-   "ar": "البلياردو: صلحنا حالة كان فيها الكمبيوتر بيقف ومبيلعبش بعد ضربتك لما كورة تقف جنب حافة البوكيت",
-   "en": "Pool: fixed the computer opponent freezing after your shot when a ball came to rest near a pocket lip"
-  },
-  {
-   "ar": "البلياردو: شلنا خطوط الشبكة من البوكيت، بقى فتحة سودا بحرف جلد",
-   "en": "Pool: removed the net lines from the pockets, now a dark hole with a leather rim"
+   "ar": "صلحنا شاشة التسجيل: لو فيه تحديث جديد كان بيمنع اللمس ومحدش يقدر يسجل، دلوقتي كارت التحديث بيظهر الأول",
+   "en": "Fixed the sign-in screen: a pending update used to block every tap, now the update card shows first"
   }
  ],
  "patches": {
-  "91": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-92.ldp",
-   "sha256": "cf2d5049d9a403fb83b22b85a42d6615dd86aa69cdf065d1ed4bdba79ddfba5e",
-   "size": 2522517
+  "92": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-93.ldp",
+   "sha256": "09fead387901e46c39242ebeaf8d6978f82e8b152bf9a703a737d3a4b1a7d67b",
+   "size": 2483716
   }
  }
 }
