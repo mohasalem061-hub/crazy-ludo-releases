@@ -1,11 +1,19 @@
 {
- "code": 85,
- "ver": "0.85",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.85.apk",
- "sha256": "474ac842fa283a8582e184f9df716737ff676c30b193be99ea00c9493353f958",
+ "code": 86,
+ "ver": "0.86",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.86.apk",
+ "sha256": "f5196bedfe78c041ba59f58bc5b82bb6ee6b99d4e40ba510d4445e04d403933f",
  "date": "2026-12-04",
- "size": 29918669,
+ "size": 32854742,
  "notes": [
+  {
+   "ar": "٧ طاولات بلياردو جديدة في المتجر: اشتري واختار من لوحة العصيّ وخصمك يشوفها",
+   "en": "7 new pool tables in the Store: buy one, pick it from the cue panel and your opponent sees it"
+  },
+  {
+   "ar": "٦ مضارب هوكي جديدة في المتجر",
+   "en": "6 new hockey mallets in the Store"
+  },
   {
    "ar": "صورتك وإطارك وزهرك بيظهروا صح في كل حتة: اللوبي وكروت الفوز وقايمة الأصحاب وعند الخصم",
    "en": "Your photo, frame and dice now show correctly everywhere: lobby, win cards, friends list and for the opponent"
@@ -17,10 +25,6 @@
   {
    "ar": "البلياردو: لو النت قطع في نص ضربة بنستنى ونكمل بدل ما الماتش يتلغي، وفيه زرار خروج واضح",
    "en": "Pool: a dropped connection mid-shot now waits and resumes instead of cancelling the match, plus a clear exit button"
-  },
-  {
-   "ar": "السلم والثعبان والدومينو والهوكي: كروت نهاية أشيك وألعاب نارية، ومضارب هوكي جديدة في المتجر",
-   "en": "Snakes, Dominoes and Hockey: nicer end cards and fireworks, plus new hockey mallets in the Store"
   },
   {
    "ar": "تقدر تحتفظ بـ ٨ صور شخصية وتبدّل بينهم أو تمسح أي واحدة",
@@ -39,24 +43,20 @@
    "en": "In-match volume + and - now step 1% like the main Settings"
   },
   {
-   "ar": "صوت الرعد عند الخسارة اتهدى",
-   "en": "The thunder on a loss is quieter"
-  },
-  {
    "ar": "إصلاحات ثبات: الوضع الليلي أو تغيير الخط مبيقفش الماتش، والإشعارات أوضح",
    "en": "Stability fixes: dark mode or font changes no longer drop the match, and clearer notifications"
   }
  ],
  "patches": {
-  "83": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-83-85.ldp",
-   "sha256": "fdf01bb775ee52bb7460856f1674490492291c2f94608a160d50e3aca6514579",
-   "size": 2537750
+  "85": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-85-86.ldp",
+   "sha256": "2a1ddf99fe690557e984630ee9d9f6e84b5fda794f68096f46bd922b6e6ae610",
+   "size": 5182462
   },
   "84": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-84-85.ldp",
-   "sha256": "dd923b84f6d01344b85eceff9dabd73b3a86b874e3bf6c97258f28563085a724",
-   "size": 2540834
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-84-86.ldp",
+   "sha256": "d2f67229cbbfeb7f8d601c202c2afe45a22e29d6661eb2adbf54f8374ab3874d",
+   "size": 5188242
   }
  }
 }
