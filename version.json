@@ -1,14 +1,14 @@
 {
- "code": 88,
- "ver": "0.88",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.88.apk",
- "sha256": "7f8593c993fcb37bcde678e8fa0cf027861211b0f2f817f1128e65cf964c6024",
+ "code": 89,
+ "ver": "0.89",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.89.apk",
+ "sha256": "4cf7f4ce5589a6f8e8af08fe07846b7642c110744b86e09071beae0df22fa49f",
  "date": "2026-12-04",
  "size": 32858838,
  "notes": [
   {
-   "ar": "الدومينو: ترتيب جديد للتايلز في الشاشة، منطقة لعب أوسع، وسطر الدور فوق الشات",
-   "en": "Dominoes: new tile layout, a wider play area, and the turn line above the chat"
+   "ar": "الدومينو: اللعب بيبدأ من فوق وينزل لتحت، التايلز في نص الشاشة ومبتتداخلش أبدًا، والدبل في الركن بيقف بالطول",
+   "en": "Dominoes: play starts at the top and runs downward, tiles stay centred and never overlap, and a double at a corner stands lengthwise"
   },
   {
    "ar": "المتجر: نافذة الشراء بقت بتعرض صورة العنصر واسمه وسعره صح للترابيزات والمضارب",
@@ -28,10 +28,10 @@
   }
  ],
  "patches": {
-  "87": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-87-88.ldp",
-   "sha256": "278d000f5ba44a3a62f04a3cc43d77acdb58ccfd255fc80cd23ed74cb08e349b",
-   "size": 2571182
+  "88": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-88-89.ldp",
+   "sha256": "48ad076067d3eff74b5e2af71dd42710312712678b15aab6d5263549603b76a1",
+   "size": 2453005
   }
  }
 }
