@@ -1,62 +1,33 @@
 {
- "code": 86,
- "ver": "0.86",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.86.apk",
- "sha256": "f5196bedfe78c041ba59f58bc5b82bb6ee6b99d4e40ba510d4445e04d403933f",
+ "code": 87,
+ "ver": "0.87",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.87.apk",
+ "sha256": "a96fe42e456c7e50cfeab4b252825f262b5dc9cf9a8a4bd97aff879a638ecb42",
  "date": "2026-12-04",
  "size": 32854742,
  "notes": [
   {
-   "ar": "٧ طاولات بلياردو جديدة في المتجر: اشتري واختار من لوحة العصيّ وخصمك يشوفها",
-   "en": "7 new pool tables in the Store: buy one, pick it from the cue panel and your opponent sees it"
+   "ar": "المتجر: نافذة الشراء بقت بتعرض صورة العنصر واسمه وسعره صح للترابيزات والمضارب",
+   "en": "Store: the purchase dialog now shows the right picture, name and price for tables and mallets"
   },
   {
-   "ar": "٦ مضارب هوكي جديدة في المتجر",
-   "en": "6 new hockey mallets in the Store"
+   "ar": "ترابيزة البترولي وسايبربانك: نافذة الشراء كانت بتطلع فاضية من غير أزرار، بقت تفتح عادي",
+   "en": "Petrol Teal and Cyberpunk: their purchase dialog came up blank with no buttons, it opens normally now"
   },
   {
-   "ar": "صورتك وإطارك وزهرك بيظهروا صح في كل حتة: اللوبي وكروت الفوز وقايمة الأصحاب وعند الخصم",
-   "en": "Your photo, frame and dice now show correctly everywhere: lobby, win cards, friends list and for the opponent"
+   "ar": "الفلوس زي ما هي: الخصم والملكية كانوا صح من الأول، الغلط كان في الشكل بس",
+   "en": "Your gold was always safe: the charge and the ownership were correct, only the display was wrong"
   },
   {
-   "ar": "شكل جديد لكروت الألعاب على الصفحة الرئيسية",
-   "en": "A fresh look for the game cards on the home page"
-  },
-  {
-   "ar": "البلياردو: لو النت قطع في نص ضربة بنستنى ونكمل بدل ما الماتش يتلغي، وفيه زرار خروج واضح",
-   "en": "Pool: a dropped connection mid-shot now waits and resumes instead of cancelling the match, plus a clear exit button"
-  },
-  {
-   "ar": "تقدر تحتفظ بـ ٨ صور شخصية وتبدّل بينهم أو تمسح أي واحدة",
-   "en": "Keep up to 8 profile photos, switch between them or delete any"
-  },
-  {
-   "ar": "تقدر تمسح حسابك نهائي من الإعدادات",
-   "en": "You can delete your account for good from Settings"
-  },
-  {
-   "ar": "السلم والثعبان: الزهر أصغر وجوا الحلقة المضيئة",
-   "en": "Snakes: smaller dice inside the glow ring"
-  },
-  {
-   "ar": "+ و - الصوت في إعدادات الماتش بيتحركوا ١٪ زي الإعدادات الرئيسية",
-   "en": "In-match volume + and - now step 1% like the main Settings"
-  },
-  {
-   "ar": "إصلاحات ثبات: الوضع الليلي أو تغيير الخط مبيقفش الماتش، والإشعارات أوضح",
-   "en": "Stability fixes: dark mode or font changes no longer drop the match, and clearer notifications"
+   "ar": "٧ طاولات بلياردو و٦ مضارب هوكي متاحين في المتجر",
+   "en": "7 pool tables and 6 hockey mallets are available in the Store"
   }
  ],
  "patches": {
-  "85": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-85-86.ldp",
-   "sha256": "2a1ddf99fe690557e984630ee9d9f6e84b5fda794f68096f46bd922b6e6ae610",
-   "size": 5182462
-  },
-  "84": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-84-86.ldp",
-   "sha256": "d2f67229cbbfeb7f8d601c202c2afe45a22e29d6661eb2adbf54f8374ab3874d",
-   "size": 5188242
+  "86": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-86-87.ldp",
+   "sha256": "a9817e701d6aea7a06c9fa32aade2fbf03675f3648e8883a9b4aa46cad8c5324",
+   "size": 2522137
   }
  }
 }
