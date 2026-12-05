@@ -1,46 +1,71 @@
 {
- "code": 97,
- "ver": "0.97",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.97.apk",
- "sha256": "24988a866f633d1d82d80aed3bf27a7462bd9256e2adfdbd53a3d27c2d279f3f",
- "date": "2026-12-05",
- "size": 33692502,
+ "code": 98,
+ "ver": "0.98",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.98.apk",
+ "sha256": "48978d92fff7d77dd216b761279576a3e88f54927d8d26ea5671ffbf86759c32",
+ "date": "2026-12-06",
+ "size": 33700694,
  "notes": [
   {
-   "ar": "التحديث بقى أخف على السيرفر: اللعبة بتسأل كل 15 ثانية بدل 5، والدعوات بتوصل فورًا زي ما هي",
-   "en": "Lighter on the server: the app checks every 15 seconds instead of 5, and invites still arrive instantly"
+   "ar": "الطربيزات في البلياردو بقت بتظهر لصاحبك زي ما بتغيّرها",
+   "en": "Pool: a table you pick now shows on your friend's screen too"
+  },
+  {
+   "ar": "هوكي: الطربيزة في نص الشاشة، والخط بيقول بوضوح لما الخصم يكون مش متصل",
+   "en": "Hockey: the table is centred, and the line says clearly when your opponent is not connected"
+  },
+  {
+   "ar": "كارت اختيار الأفتار أوضح، وصورتك من الجهاز بتتغيّر وبتتشال",
+   "en": "A clearer avatar card, and your own photo can be replaced or removed"
+  },
+  {
+   "ar": "الموسم: استلام كل الجوايز الجاهزة بضغطة واحدة، وبادج «موسم مكتمل» في كارتك وكارت صاحبك",
+   "en": "Season: claim every ready reward in one tap, and a \\u00abseason done\\u00bb badge on your card and your friend's"
+  },
+  {
+   "ar": "كل الكروت العايمة بقى ليها نفس التقويس",
+   "en": "Every floating card now has the same rounded corners"
+  },
+  {
+   "ar": "كارت التحديث بيقول حجم التحميل وهل هو باتش ولا النسخة الكاملة",
+   "en": "The update card shows the download size and whether it is a patch or the full version"
   }
  ],
  "patches": {
   "91": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-97.ldp",
-   "sha256": "a5873fe1348df2ef06f11166227cca25ca8f70b40cd1f6cbb7974f632b529c29",
-   "size": 2611151
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-98.ldp",
+   "sha256": "ef01dd4dc2446a67276c9178a9f073819f6904fe7e2633c3984b2e64ccfe99b1",
+   "size": 2625503
   },
   "92": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-97.ldp",
-   "sha256": "3a061a8d70d54b576d1acb06a147cc0e6f4c8ee7710729709926e449ca6c7e29",
-   "size": 2610239
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-98.ldp",
+   "sha256": "fd51171f3cf45ebfbcc35df26aaefedbab1e41f02b7020e0a7a2a46369b65759",
+   "size": 2625001
   },
   "93": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-93-97.ldp",
-   "sha256": "61f903cce77d6c251b72326b5279c9afb0af6dec7e58027c02ca2c7b2b83bde5",
-   "size": 2611442
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-93-98.ldp",
+   "sha256": "d10ad41a7eaf29b79f43bfdbf4ef170dd30ae1c4a6bdc3ed87ac33e73c2ae24d",
+   "size": 2625571
   },
   "94": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-94-97.ldp",
-   "sha256": "c6bd5ed0f822a3728d3697359a839f26ff37232b31b4a1d0b21b26c5e4b8edec",
-   "size": 2610565
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-94-98.ldp",
+   "sha256": "c625509fb77a19342740eb8a836f968de6049eba45a3fb89d0540239e64b0864",
+   "size": 2626954
   },
   "95": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-95-97.ldp",
-   "sha256": "f2bcfad0a753496e6c3671f5428c7e0a2e00a30be11d86ddaeac0f1af5738d61",
-   "size": 2541543
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-95-98.ldp",
+   "sha256": "3b32db7aed22ddd51dfaaa6a4fe1415fe90d3d7e1c7ec52966086923ee16692e",
+   "size": 2569712
   },
   "96": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-96-97.ldp",
-   "sha256": "63c32a5b40d8dc635f02c20a461e4c48c097e8248b2bd70b9dbd110808f813c2",
-   "size": 2460071
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-96-98.ldp",
+   "sha256": "83defb557978055ecfb7e7277a3e3d2760978e2b0e4642822ac09cb63770a21c",
+   "size": 2583070
+  },
+  "97": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-97-98.ldp",
+   "sha256": "378789b95fe5b02879998c9d66cae250c515ecb230e0b64dcf690815030dcbc7",
+   "size": 2581950
   }
  }
 }
