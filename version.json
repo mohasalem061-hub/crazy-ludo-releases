@@ -1,56 +1,41 @@
 {
- "code": 95,
- "ver": "0.95",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.95.apk",
- "sha256": "8b46b572e74528b1a03a0c3caa1b3fc029df1b921163257749181ebdd5245b69",
- "date": "2026-12-04",
- "size": 33696598,
+ "code": 96,
+ "ver": "0.96",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.96.apk",
+ "sha256": "f2e2d0226a5ce908e97050d0f06164ecbb776fe0d5d3d2af9dabbc0cf3829316",
+ "date": "2026-12-05",
+ "size": 33692502,
  "notes": [
   {
-   "ar": "عداد الدور بقى دايرة حوالين صورتك في اللودو",
-   "en": "Turn timer is now a ring around your photo in Ludo"
-  },
-  {
-   "ar": "عداد الحظر بالدقايق والثواني، وتحت زر جوجل في صفحة الدخول",
-   "en": "Ban countdown in minutes and seconds, also under the Google button on sign-in"
-  },
-  {
-   "ar": "الحظر بقى على الجهاز كمان مش على الحساب بس",
-   "en": "Bans now apply to the device too, not only the account"
-  },
-  {
-   "ar": "حالة الأصحاب (أونلاين/بيلعب) بتتحدث كل ٥ ثواني",
-   "en": "Friends status (online/playing) refreshes every 5 seconds"
-  },
-  {
-   "ar": "إيموجي الشات بقت صور واضحة",
-   "en": "Chat emoji are now clear images"
-  },
-  {
-   "ar": "التعبان: النرد في نص الدايرة وجمل جديدة للّدغة والسلم، وبلياردو وهوكي: رسايل أوضح",
-   "en": "Snakes: die centered in its ring, new bite/ladder lines. Pool and Hockey: clearer messages"
+   "ar": "آخر ظهور اللاعب بقى جنب اسمه في قايمة الأصحاب (اليوم / أمس / التاريخ)",
+   "en": "Friends list now shows each friend\\'s last seen next to their name (today / yesterday / date)"
   }
  ],
  "patches": {
+  "95": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-95-96.ldp",
+   "sha256": "9fb23c613bb2342fa608ea899d1b6f33788540d76094d1b4f8397ce265458092",
+   "size": 2464144
+  },
   "94": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-94-95.ldp",
-   "sha256": "5f3eb35157fe5b4623505885a368d9d77f898b783eb36691af70ebc2be6d1469",
-   "size": 2609372
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-94-96.ldp",
+   "sha256": "2f1c8db84870f2a46205b1c06ab3791c9bce6daa7f6a0c555510433a0e2c0c75",
+   "size": 2608308
   },
   "93": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-93-95.ldp",
-   "sha256": "a760422a42f8257052149462d6091443a24ad1430f65da245ac05323f0666fe0",
-   "size": 2606305
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-93-96.ldp",
+   "sha256": "788940e4bd09dd876bab230bb6091b3c64bbd756e7750c85569e8a6a60f9918f",
+   "size": 2611146
   },
   "92": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-95.ldp",
-   "sha256": "3e4573fce25ed1de91c2d6d1394679f098177ec44c27acfcf6ee426dc1f0ac5c",
-   "size": 2605432
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-96.ldp",
+   "sha256": "cf05e9f4e2eff4db29a3c9eeac625e39e51d66adb1aea7f54a9506bc4996c72c",
+   "size": 2610305
   },
   "91": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-95.ldp",
-   "sha256": "8cdda0522d44f0a6a105d2ddab67851ccdf09e06dbc9783bb5bbe1734c9129f7",
-   "size": 2602794
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-96.ldp",
+   "sha256": "774f46390db54af823d59bc91844536e3662f571f398ddcfbdec0e95375b6d78",
+   "size": 2611688
   }
  }
 }
