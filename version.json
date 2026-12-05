@@ -1,41 +1,46 @@
 {
- "code": 96,
- "ver": "0.96",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.96.apk",
- "sha256": "f2e2d0226a5ce908e97050d0f06164ecbb776fe0d5d3d2af9dabbc0cf3829316",
+ "code": 97,
+ "ver": "0.97",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v0.97.apk",
+ "sha256": "24988a866f633d1d82d80aed3bf27a7462bd9256e2adfdbd53a3d27c2d279f3f",
  "date": "2026-12-05",
  "size": 33692502,
  "notes": [
   {
-   "ar": "آخر ظهور اللاعب بقى جنب اسمه في قايمة الأصحاب (اليوم / أمس / التاريخ)",
-   "en": "Friends list now shows each friend's last seen next to their name (today / yesterday / date)"
+   "ar": "التحديث بقى أخف على السيرفر: اللعبة بتسأل كل 15 ثانية بدل 5، والدعوات بتوصل فورًا زي ما هي",
+   "en": "Lighter on the server: the app checks every 15 seconds instead of 5, and invites still arrive instantly"
   }
  ],
  "patches": {
-  "95": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-95-96.ldp",
-   "sha256": "9fb23c613bb2342fa608ea899d1b6f33788540d76094d1b4f8397ce265458092",
-   "size": 2464144
-  },
-  "94": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-94-96.ldp",
-   "sha256": "2f1c8db84870f2a46205b1c06ab3791c9bce6daa7f6a0c555510433a0e2c0c75",
-   "size": 2608308
-  },
-  "93": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-93-96.ldp",
-   "sha256": "788940e4bd09dd876bab230bb6091b3c64bbd756e7750c85569e8a6a60f9918f",
-   "size": 2611146
+  "91": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-97.ldp",
+   "sha256": "a5873fe1348df2ef06f11166227cca25ca8f70b40cd1f6cbb7974f632b529c29",
+   "size": 2611151
   },
   "92": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-96.ldp",
-   "sha256": "cf05e9f4e2eff4db29a3c9eeac625e39e51d66adb1aea7f54a9506bc4996c72c",
-   "size": 2610305
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-92-97.ldp",
+   "sha256": "3a061a8d70d54b576d1acb06a147cc0e6f4c8ee7710729709926e449ca6c7e29",
+   "size": 2610239
   },
-  "91": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-91-96.ldp",
-   "sha256": "774f46390db54af823d59bc91844536e3662f571f398ddcfbdec0e95375b6d78",
-   "size": 2611688
+  "93": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-93-97.ldp",
+   "sha256": "61f903cce77d6c251b72326b5279c9afb0af6dec7e58027c02ca2c7b2b83bde5",
+   "size": 2611442
+  },
+  "94": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-94-97.ldp",
+   "sha256": "c6bd5ed0f822a3728d3697359a839f26ff37232b31b4a1d0b21b26c5e4b8edec",
+   "size": 2610565
+  },
+  "95": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-95-97.ldp",
+   "sha256": "f2bcfad0a753496e6c3671f5428c7e0a2e00a30be11d86ddaeac0f1af5738d61",
+   "size": 2541543
+  },
+  "96": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-96-97.ldp",
+   "sha256": "63c32a5b40d8dc635f02c20a461e4c48c097e8248b2bd70b9dbd110808f813c2",
+   "size": 2460071
   }
  }
 }
