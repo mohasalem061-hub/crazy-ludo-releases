@@ -1,26 +1,30 @@
 {
- "code": 119,
- "ver": "1.19",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/72f2a0a34c10f152f84bf84bdc163e8cda8e6c93/ludo-v1.19-119.apk",
- "sha256": "95ecf62809c957db99f7d693fb54a15dbdd8ead1aa3aa6b1d59ba7af60394175",
+ "code": 120,
+ "ver": "1.20",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/5a94a927515eddef9b2d2f75ac951c26a7ca7d95/ludo-v1.20-120.apk",
+ "sha256": "4442b325f5aed8b00cc42904da8ce1aee7633b94b5a48d71fd088af5d7e30e31",
  "date": "2026-12-06",
  "size": 34086813,
  "notes": [
   {
-   "ar": "إصلاح الإشعارات: التطبيق بقى يسجل توكن الإشعارات صح بعد التثبيت",
-   "en": "Notifications fixed: the app now registers its push token correctly after install"
+   "ar": "طربيزة البلياردو بقت بتوصل للخصم زي العصاية بالظبط: أي لاعب يغيّرها في أي وقت، وآخر تغيير هو اللي يسري، وطربيزة صاحب الغرفة هي اللي تبدأ الماتش",
+   "en": "The pool table now reaches the opponent exactly like the cue: either player changes it at any time, the last change wins, and the host's table starts the match"
   },
   {
-   "ar": "طربيزة البلياردو بتظهر عند الاتنين، وأي لاعب يغيّرها في أي وقت وآخر تغيير هو اللي يسري",
-   "en": "The pool table shows on both phones, either player can change it at any time and the last change wins"
+   "ar": "الصورة والإطار بيوصلوا للخصم في البلياردو والهوكي من أول الماتش، ومضرب الهوكي كمان",
+   "en": "Avatar and frame reach the opponent in pool and air hockey from the start of the match, and the hockey mallet too"
   },
   {
-   "ar": "لوبي الدومينو بقى بيعرض الأفتار والفريم الحقيقيين لكل اللاعبين",
-   "en": "The dominoes lobby now shows every player's real avatar and frame"
+   "ar": "لوحة اللودو: اللي بيغيّر اللوحة وسط الماتش بتظهر للطرف التاني فورًا وآخر تغيير بيكسب",
+   "en": "Ludo board: a board change mid-match shows on the other side at once and the last change wins"
   },
   {
-   "ar": "ملف push_log.txt بقى بيسجل سبب فشل تسجيل التوكن لو حصل",
-   "en": "push_log.txt now records why a token registration failed, if it does"
+   "ar": "فوز البلياردو بقى بيتأكد من الخصم قبل ما الفلوس تتحرك، ولو الاتنين اختلفوا الماتش بيتلغي والفلوس بترجع",
+   "en": "A pool win is confirmed by the other player before the coins move; if the two sides disagree the match is voided and both stakes come back"
+  },
+  {
+   "ar": "إصلاح: أي رسالة بتتبعت قبل ما الاتصال يفتح مبتضيعش تاني",
+   "en": "Fix: a message sent before the connection opens is no longer lost"
   }
  ],
  "patches": {
@@ -28,6 +32,11 @@
    "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/c856f7a420976a70856969ed1725b05bb7dfb03e/patch-118-119.ldp",
    "sha256": "2901d0dbdeef01abaaedfbc8df44e8c1d53c1fd5e03bd3b292fcf4a081b67a8c",
    "size": 2611060
+  },
+  "119": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/5a94a927515eddef9b2d2f75ac951c26a7ca7d95/patch-119-120.ldp",
+   "sha256": "a58fcf53e5c03ccedce40386a7d60cd7b2a920ecaa7bd0e2922dca9dac028ca7",
+   "size": 2610367
   }
  }
 }
