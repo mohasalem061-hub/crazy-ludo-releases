@@ -1,30 +1,30 @@
 {
- "code": 116,
- "ver": "1.16",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.16.apk",
- "sha256": "d6b1a9ee3dca4856567c604d27757b45161c9ec2c88057cc0d81296a81ed35bf",
+ "code": 117,
+ "ver": "1.17",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.17-117.apk",
+ "sha256": "2894cf41cd9f6fc0f72e475431a69023d4f8c6b85e4df227840cf0b82283cc0a",
  "date": "2026-12-06",
- "size": 34226662,
+ "size": 34230758,
  "notes": [
   {
-   "ar": "إصلاح: كاس كارت نهاية البلياردو رجع للأصلي",
-   "en": "Fix: the pool end card is back to the original cup"
+   "ar": "تسجيل توكن الإشعارات بقى بعد الدخول، وبعد ما توافق على الإشعارات، وعند كل تجديد للتوكن",
+   "en": "The push token is registered after sign-in, after you allow notifications, and on every token refresh"
   },
   {
-   "ar": "الفتح والنسخة بقوا بيتسجلوا أول ما تفتح اللعبة (كانوا بيتسجلوا بس من لوبي البلياردو)",
-   "en": "The last-open time and the build code are recorded as soon as the app opens (they used to be written only from the pool lobby)"
+   "ar": "إذن الإشعارات بقى بيتطلب بعد الدخول بدل أول فتح للتطبيق",
+   "en": "The notification permission is asked after sign-in instead of on the first launch"
   },
   {
-   "ar": "لو الجهاز مش مربوط بحسابك، اللعبة بتقولك «سجّل دخول تاني» بدل ما تفضل ساكتة",
-   "en": "If the device is no longer linked to your account, the app says \"sign in again\" instead of failing silently"
+   "ar": "الإشعارات اللي بتيجي من غير نص جاهز بقى التطبيق يعرضها بنفسه في شريط إشعارات الموبايل",
+   "en": "Notices that arrive without a ready-made notification are now shown by the app itself in the phone's notification tray"
   },
   {
-   "ar": "تقرير كراش تلقائي: أي كراش بيتبعت للسيرفر لوحده أول ما تفتح اللعبة",
-   "en": "Automatic crash report: the reason the app last died is sent by itself on the next open"
+   "ar": "ملف push_log.txt على الموبايل بيسجل كل محاولة تسجيل توكن وكل إشعار وصله",
+   "en": "A local push_log.txt on the phone records every token registration attempt and every notice that arrived"
   },
   {
-   "ar": "ترتيب الأصدقاء: اللي أونلاين الأول، وبعدين الأحدث ظهورًا، والمخفي آخر القايمة",
-   "en": "Friends order: online first, then most recently seen, hidden friends at the bottom"
+   "ar": "التطبيق بيعيد تسجيل التوكن كل مرة يفتح لحد ما السيرفر يأكد إنه اتسجل",
+   "en": "The app retries the token registration on every open until the server confirms it was stored"
   }
  ],
  "patches": {
@@ -32,6 +32,11 @@
    "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-114-116.ldp",
    "sha256": "a8c405e1058f3494c435411871473f4f4cb8831084e0fd9300f9c37678d1dc38",
    "size": 2767094
+  },
+  "116": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-116-117.ldp",
+   "sha256": "d428f1e383f7b4e5c8c05a40f10dbaa9938c17093fde8d764b753d111c462dc9",
+   "size": 2747072
   }
  }
 }
