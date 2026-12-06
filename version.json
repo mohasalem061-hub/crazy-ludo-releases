@@ -1,25 +1,25 @@
 {
- "code": 120,
- "ver": "1.20",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/5a94a927515eddef9b2d2f75ac951c26a7ca7d95/ludo-v1.20-120.apk",
- "sha256": "4442b325f5aed8b00cc42904da8ce1aee7633b94b5a48d71fd088af5d7e30e31",
+ "code": 121,
+ "ver": "1.21",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/321e8637889c52dd865eadc7d8350662fe58a285/ludo-v1.21-121.apk",
+ "sha256": "2102c8d48d6d733996a41de608f1f1eca96b8b668bf3845845e358c1cda4ae2e",
  "date": "2026-12-06",
  "size": 34086813,
  "notes": [
   {
-   "ar": "مزامنة طربيزة البلياردو بين اللاعبين: أي لاعب يغيّرها بتظهر عند الطرف التاني، واللي يدخل الروم بعد التغيير بيشوف الطربيزة المختارة",
-   "en": "Pool table sync between players: a change shows on the other side, and anyone joining the room after the change sees the chosen table"
+   "ar": "إصلاح: الطربيزة بقت بتتغير كل مرة. قبل كده أول تغيير كان بيظهر والباقي كان بيرجع للطربيزة القديمة لأن صور الطربيزات كانت بتاكل الرام كلها",
+   "en": "Fix: the pool table now changes every time. Before, the first change showed and every later one fell back to the old table because the table art filled the heap"
   },
   {
-   "ar": "إصلاح: أي رسالة بتتبعت قبل ما الاتصال يفتح مبتضيعش تاني",
-   "en": "Fix: a message sent before the connection opens is no longer lost"
+   "ar": "استهلاك الذاكرة في البلياردو قل كتير: صور الطربيزة بتتحمّل بحجم الشاشة وبتتحرر بعد الرسم بدل ما تفضل محفوظة",
+   "en": "Much lower memory use in the pool: table art is decoded at screen size and freed after drawing instead of staying cached"
   }
  ],
  "patches": {
-  "119": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/5a94a927515eddef9b2d2f75ac951c26a7ca7d95/patch-119-120.ldp",
-   "sha256": "a58fcf53e5c03ccedce40386a7d60cd7b2a920ecaa7bd0e2922dca9dac028ca7",
-   "size": 2610367
+  "120": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/321e8637889c52dd865eadc7d8350662fe58a285/patch-120-121.ldp",
+   "sha256": "a15f16de57c1003f87a187d1d9db748574d474c06f4a5201535e226a1845cffa",
+   "size": 2621657
   }
  }
 }
