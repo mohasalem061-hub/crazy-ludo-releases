@@ -1,1 +1,14 @@
-{"code":105,"ver":"1.05","url":"https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.05.apk","sha256":"eb615b0164ed9e9dd5dae190eca7cebf93cb773a588f0dbf6fce0422b11cd9d4","size":34042268,"date":"2026-12-06","notes":[{"ar":"كارت النهاية الجديد في لودو وسنيكس ودومينو وهوكي","en":"The new end card in Ludo, Snakes, Dominoes and Hockey"},{"ar":"إصلاح كارت الخسارة: سطر سبب الخسارة والأزرار","en":"Fixed the loss card: the reason line and the buttons"},{"ar":"الألعاب النارية بقت 3 ثواني للفايز","en":"Fireworks are now 3 seconds for the winner"},{"ar":"زهر السلم والتعبان: الحلقة الذهبية اتشالت، والمتيم والأبيض نفس الحجم","en":"Snakes dice: the gold ring is gone and both dice are the same size"}]}
+{
+  "code": 106,
+  "ver": "1.00",
+  "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.00.apk",
+  "sha256": "73dddde085426640b225fda4ac5ce3ea7bd67a88db09774ae1c046605fe66a41",
+  "size": 34013524,
+  "date": "2026-12-06",
+  "notes": [
+    {
+      "ar": "رجوع لنسخة 1.00",
+      "en": "Rolled back to 1.00"
+    }
+  ]
+}
