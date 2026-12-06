@@ -1,14 +1,14 @@
 {
-  "code": 106,
+  "code": 107,
   "ver": "1.00",
   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.00.apk",
-  "sha256": "73dddde085426640b225fda4ac5ce3ea7bd67a88db09774ae1c046605fe66a41",
+  "sha256": "fbd3767b2d0a07e5dcafd036bf47433494011b7eb569c20fa8f047378854347e",
   "size": 34013524,
   "date": "2026-12-06",
   "notes": [
     {
-      "ar": "رجوع لنسخة 1.00",
-      "en": "Rolled back to 1.00"
+      "ar": "رجوع لنسخة 1.00: ترتيب التابات وكارت البروفايل والأزرار رجعوا زي 1.00",
+      "en": "Back to 1.00: tab order, profile card and buttons are back to the 1.00 layout"
     }
   ]
 }
