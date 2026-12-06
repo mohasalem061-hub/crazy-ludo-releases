@@ -1,14 +1,14 @@
 {
-  "code": 108,
+  "code": 109,
   "ver": "1.00",
   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.00.apk",
-  "sha256": "99db1fc4b418397d45e682c375b8d9941fb00997d81d2c2fa377688620f796c3",
-  "size": 34009428,
+  "sha256": "9372b2e58bf7432f02559341f07341f7294e7548f7823cc3ac6cd5c9c6b72bbb",
+  "size": 34013524,
   "date": "2026-12-06",
   "notes": [
     {
-      "ar": "شيل شارة الرتبة وسطر نسبة الفوز من كارت البروفايل وكارت اللاعب وشاشة الإحصائيات، ورجوع منطق الإحصائيات زي 1.00",
-      "en": "Rank badge and win-rate line removed from the profile card, player card and stats screen; stats logic back to 1.00"
+      "ar": "الشريط السفلي رجع زي الأصل: ليبل التاب النشط بحجمه ومحاذاته ولونه الصح. وكروت الشاشة الرئيسية رجعت من الشمال زي 1.00: صورة اللعبة شمال، النص شمال، والشيفرون يمين",
+      "en": "Bottom tab bar back to the 1.00 look (active label size/alignment/colour fixed) and the home cards back to the 1.00 left-to-right layout: artwork left, text left, chevron right"
     }
   ]
 }
