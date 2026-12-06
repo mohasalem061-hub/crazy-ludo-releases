@@ -1,14 +1,14 @@
 {
   "code": 110,
   "ver": "1.00",
-  "url": "https://github.com/mohasalem061-hub/crazy-ludo-releases/raw/main/ludo-v1.00.apk",
-  "sha256": "27cb0cc90614085a31a357d6ff119b9854b09ced82f9a1b858d8a286fa175759",
+  "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.00.apk",
+  "sha256": "4f44d2da9b28366b9fae42f46b89ddb6e8459f5587a0778d388abfe219f4b407",
   "size": 34013524,
   "date": "2026-12-06",
   "notes": [
     {
-      "ar": "شاشة المكافآت رجعت زي r23: مركز المكافآت، هدية اليومية ثم الموسم ثم عجلة الحظ ثم كارت الصدارة ثم الإحصائيات ثم مكاسب النهاردة ثم السجل",
-      "en": "Rewards page back to r23: Rewards Center, daily gift, season, lucky wheel, leaderboard card, stats rows, today's gains, activity"
+      "ar": "شاشة المكافآت رجعت زي r23: مركز المكافآت، هدية اليومية ثم الموسم ثم عجلة الحظ ثم كارت الصدارة ثم الإحصائيات ثم مكاسب النهاردة ثم السجل. والفاير وركس بقت ٣ ثواني",
+      "en": "Rewards page back to r23 (Rewards Center, daily gift, season, wheel, leaderboard card, stats, today's gains, activity) and the winner's fireworks now run three seconds"
     }
   ]
 }
