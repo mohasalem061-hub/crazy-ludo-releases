@@ -1,14 +1,14 @@
 {
-  "code": 111,
+  "code": 112,
   "ver": "1.00",
   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.00.apk",
-  "sha256": "a0615fa650603e3502d2f8a64a300e466b2d8c73bb664d591c7a99b22e7e7817",
-  "size": 34042268,
+  "sha256": "054a81f2a4b3c7c8200e1950af23fe31328d5370061e499f57171a945f0ba47a",
+  "size": 34046364,
   "date": "2026-12-06",
   "notes": [
     {
-      "ar": "مراجعة كل الشاشات: عنوان الموسم بقى جوه الكبسولة من غير أثر رمادي، اللوبي بيرسم 4 كراسي و«0 / 4»، كارت الموسم في سجل النشاط اتظبط، بوب أب الشراء مقلوب صح في العربي ومسافاته اتظبطت، خانة الاسم بقت بحجم مقروء، و«آخر نسخة» اتقصّر.",
-      "en": "Full screen review: the season title fits its capsule with no grey ghost, the lobby draws four seats and 0 / 4, the activity season card is fixed, the buy popup mirrors in Arabic with correct spacing, the name field is readable, and the latest-version dialog is tightened."
+      "ar": "سوسو بقى اسم الكمبيوتر في البلياردو، والبوتات في كل الألعاب بتاخد أفتار وإطار عشوائي، وكارت الخسارة بقى أحمر بعبارة «خسرت». في البلياردو أونلاين: كل دور ٦٠ ثانية، ولو الخصم خرج أو النت فصل بتكسب وتشوف السبب بلغتك.",
+      "en": "SoSo is now the computer's name in pool, bots in every game get a random avatar and frame, and the loss card is red. Online pool: 60 seconds per turn, and if your opponent leaves or loses connection you win and see why in your language."
     }
   ]
 }
