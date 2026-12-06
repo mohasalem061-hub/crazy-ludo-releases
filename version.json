@@ -1,14 +1,14 @@
 {
-  "code": 112,
+  "code": 113,
   "ver": "1.00",
   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.00.apk",
-  "sha256": "054a81f2a4b3c7c8200e1950af23fe31328d5370061e499f57171a945f0ba47a",
-  "size": 34046364,
+  "sha256": "7a9ee74a92479e7c30c60b52baa4952b6f24f0f0c16904f04d0a5398867901e7",
+  "size": 34050532,
   "date": "2026-12-06",
   "notes": [
     {
-      "ar": "سوسو بقى اسم الكمبيوتر في البلياردو، والبوتات في كل الألعاب بتاخد أفتار وإطار عشوائي، وكارت الخسارة بقى أحمر بعبارة «خسرت». في البلياردو أونلاين: كل دور ٦٠ ثانية، ولو الخصم خرج أو النت فصل بتكسب وتشوف السبب بلغتك.",
-      "en": "SoSo is now the computer's name in pool, bots in every game get a random avatar and frame, and the loss card is red. Online pool: 60 seconds per turn, and if your opponent leaves or loses connection you win and see why in your language."
+      "ar": "العسكري في التعبان أونلاين بقى يمشي بلاطة بلاطة بدل ما ينط على آخر بلاطة. الفريمات بقت مظبوطة على الأفاتار في كل الشاشات. إعادة المباراة في البلياردو شغالة. تغيير طربيزة البلياردو بيظهر عند الخصم فورًا.",
+      "en": "Snakes online: the pawn now walks cell by cell instead of jumping to the final cell. Frames are centred on the avatar everywhere. Pool rematch works. A pool table change shows on the opponent right away."
     }
   ]
 }
