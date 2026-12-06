@@ -1,11 +1,15 @@
 {
- "code": 114,
- "ver": "1.14",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.14.apk",
- "sha256": "d110bed96d085863115e870e92b108f0b2a569de1b6553d106f19812d217e988",
+ "code": 115,
+ "ver": "1.15",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.15.apk",
+ "sha256": "ce0394ce3dfb001f833b0c123cc8e9524dc6c5bc85d07198b5c8b457b95d6b8a",
  "date": "2026-12-06",
- "size": 34239022,
+ "size": 34226662,
  "notes": [
+  {
+   "ar": "إصلاح: كاس كارت نهاية البلياردو رجع للأصلي",
+   "en": "Fix: the pool end card is back to the original cup"
+  },
   {
    "ar": "الطربيزة واحدة للاتنين والاستيك لكل لاعب، وأي تغيير من أي طرف بيظهر عند التاني",
    "en": "One shared table and a cue per player - either side's change shows on both"
@@ -39,12 +43,15 @@
    "en": "The pool rematch card reaches the opponent even after they leave"
   },
   {
-   "ar": "كارت نهاية البلياردو: كاس واحد، سطر واحد للفوز، والأفتار مش بيقطع الخط",
-   "en": "Pool end card: one cup, one winning line, the avatar no longer cuts the rule"
-  },
-  {
-   "ar": "اسم النسخة بقى 1.14",
-   "en": "The version name now reads 1.14"
+   "ar": "اسم النسخة بقى 1.15",
+   "en": "The version name now reads 1.15"
   }
- ]
+ ],
+ "patches": {
+  "114": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-114-115.ldp",
+   "sha256": "31be6e01fad4c1757cb53c34c9a5543aee48e52da3dae0296f5b800aabf966e4",
+   "size": 2766116
+  }
+ }
 }
