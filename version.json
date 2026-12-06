@@ -7,20 +7,8 @@
  "size": 34086813,
  "notes": [
   {
-   "ar": "طربيزة البلياردو بقت بتوصل للخصم زي العصاية بالظبط: أي لاعب يغيّرها في أي وقت، وآخر تغيير هو اللي يسري، وطربيزة صاحب الغرفة هي اللي تبدأ الماتش",
-   "en": "The pool table now reaches the opponent exactly like the cue: either player changes it at any time, the last change wins, and the host's table starts the match"
-  },
-  {
-   "ar": "الصورة والإطار بيوصلوا للخصم في البلياردو والهوكي من أول الماتش، ومضرب الهوكي كمان",
-   "en": "Avatar and frame reach the opponent in pool and air hockey from the start of the match, and the hockey mallet too"
-  },
-  {
-   "ar": "لوحة اللودو: اللي بيغيّر اللوحة وسط الماتش بتظهر للطرف التاني فورًا وآخر تغيير بيكسب",
-   "en": "Ludo board: a board change mid-match shows on the other side at once and the last change wins"
-  },
-  {
-   "ar": "فوز البلياردو بقى بيتأكد من الخصم قبل ما الفلوس تتحرك، ولو الاتنين اختلفوا الماتش بيتلغي والفلوس بترجع",
-   "en": "A pool win is confirmed by the other player before the coins move; if the two sides disagree the match is voided and both stakes come back"
+   "ar": "مزامنة طربيزة البلياردو بين اللاعبين: أي لاعب يغيّرها بتظهر عند الطرف التاني، واللي يدخل الروم بعد التغيير بيشوف الطربيزة المختارة",
+   "en": "Pool table sync between players: a change shows on the other side, and anyone joining the room after the change sees the chosen table"
   },
   {
    "ar": "إصلاح: أي رسالة بتتبعت قبل ما الاتصال يفتح مبتضيعش تاني",
