@@ -1,42 +1,26 @@
 {
- "code": 117,
- "ver": "1.17",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.17-117.apk",
- "sha256": "2894cf41cd9f6fc0f72e475431a69023d4f8c6b85e4df227840cf0b82283cc0a",
+ "code": 119,
+ "ver": "1.19",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/72f2a0a34c10f152f84bf84bdc163e8cda8e6c93/ludo-v1.19-119.apk",
+ "sha256": "95ecf62809c957db99f7d693fb54a15dbdd8ead1aa3aa6b1d59ba7af60394175",
  "date": "2026-12-06",
- "size": 34230758,
+ "size": 34086813,
  "notes": [
   {
-   "ar": "تسجيل توكن الإشعارات بقى بعد الدخول، وبعد ما توافق على الإشعارات، وعند كل تجديد للتوكن",
-   "en": "The push token is registered after sign-in, after you allow notifications, and on every token refresh"
+   "ar": "إصلاح الإشعارات: التطبيق بقى يسجل توكن الإشعارات صح بعد التثبيت",
+   "en": "Notifications fixed: the app now registers its push token correctly after install"
   },
   {
-   "ar": "إذن الإشعارات بقى بيتطلب بعد الدخول بدل أول فتح للتطبيق",
-   "en": "The notification permission is asked after sign-in instead of on the first launch"
+   "ar": "طربيزة البلياردو بتظهر عند الاتنين، وأي لاعب يغيّرها في أي وقت وآخر تغيير هو اللي يسري",
+   "en": "The pool table shows on both phones, either player can change it at any time and the last change wins"
   },
   {
-   "ar": "الإشعارات اللي بتيجي من غير نص جاهز بقى التطبيق يعرضها بنفسه في شريط إشعارات الموبايل",
-   "en": "Notices that arrive without a ready-made notification are now shown by the app itself in the phone's notification tray"
+   "ar": "لوبي الدومينو بقى بيعرض الأفتار والفريم الحقيقيين لكل اللاعبين",
+   "en": "The dominoes lobby now shows every player's real avatar and frame"
   },
   {
-   "ar": "ملف push_log.txt على الموبايل بيسجل كل محاولة تسجيل توكن وكل إشعار وصله",
-   "en": "A local push_log.txt on the phone records every token registration attempt and every notice that arrived"
-  },
-  {
-   "ar": "التطبيق بيعيد تسجيل التوكن كل مرة يفتح لحد ما السيرفر يأكد إنه اتسجل",
-   "en": "The app retries the token registration on every open until the server confirms it was stored"
+   "ar": "ملف push_log.txt بقى بيسجل سبب فشل تسجيل التوكن لو حصل",
+   "en": "push_log.txt now records why a token registration failed, if it does"
   }
- ],
- "patches": {
-  "114": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-114-116.ldp",
-   "sha256": "a8c405e1058f3494c435411871473f4f4cb8831084e0fd9300f9c37678d1dc38",
-   "size": 2767094
-  },
-  "116": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-116-117.ldp",
-   "sha256": "d428f1e383f7b4e5c8c05a40f10dbaa9938c17093fde8d764b753d111c462dc9",
-   "size": 2747072
-  }
- }
+ ]
 }
