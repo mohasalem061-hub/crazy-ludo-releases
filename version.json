@@ -1,14 +1,14 @@
 {
-  "code": 109,
+  "code": 110,
   "ver": "1.00",
-  "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.00.apk",
-  "sha256": "9372b2e58bf7432f02559341f07341f7294e7548f7823cc3ac6cd5c9c6b72bbb",
+  "url": "https://github.com/mohasalem061-hub/crazy-ludo-releases/raw/main/ludo-v1.00.apk",
+  "sha256": "27cb0cc90614085a31a357d6ff119b9854b09ced82f9a1b858d8a286fa175759",
   "size": 34013524,
   "date": "2026-12-06",
   "notes": [
     {
-      "ar": "الشريط السفلي رجع زي الأصل: ليبل التاب النشط بحجمه ومحاذاته ولونه الصح. وكروت الشاشة الرئيسية رجعت من الشمال زي 1.00: صورة اللعبة شمال، النص شمال، والشيفرون يمين",
-      "en": "Bottom tab bar back to the 1.00 look (active label size/alignment/colour fixed) and the home cards back to the 1.00 left-to-right layout: artwork left, text left, chevron right"
+      "ar": "شاشة المكافآت رجعت زي r23: مركز المكافآت، هدية اليومية ثم الموسم ثم عجلة الحظ ثم كارت الصدارة ثم الإحصائيات ثم مكاسب النهاردة ثم السجل",
+      "en": "Rewards page back to r23: Rewards Center, daily gift, season, lucky wheel, leaderboard card, stats rows, today's gains, activity"
     }
   ]
 }
