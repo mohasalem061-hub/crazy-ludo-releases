@@ -1,14 +1,14 @@
 {
-  "code": 110,
+  "code": 111,
   "ver": "1.00",
   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.00.apk",
-  "sha256": "4f44d2da9b28366b9fae42f46b89ddb6e8459f5587a0778d388abfe219f4b407",
-  "size": 34013524,
+  "sha256": "a0615fa650603e3502d2f8a64a300e466b2d8c73bb664d591c7a99b22e7e7817",
+  "size": 34042268,
   "date": "2026-12-06",
   "notes": [
     {
-      "ar": "شاشة المكافآت رجعت زي r23: مركز المكافآت، هدية اليومية ثم الموسم ثم عجلة الحظ ثم كارت الصدارة ثم الإحصائيات ثم مكاسب النهاردة ثم السجل. والفاير وركس بقت ٣ ثواني",
-      "en": "Rewards page back to r23 (Rewards Center, daily gift, season, wheel, leaderboard card, stats, today's gains, activity) and the winner's fireworks now run three seconds"
+      "ar": "مراجعة كل الشاشات: عنوان الموسم بقى جوه الكبسولة من غير أثر رمادي، اللوبي بيرسم 4 كراسي و«0 / 4»، كارت الموسم في سجل النشاط اتظبط، بوب أب الشراء مقلوب صح في العربي ومسافاته اتظبطت، خانة الاسم بقت بحجم مقروء، و«آخر نسخة» اتقصّر.",
+      "en": "Full screen review: the season title fits its capsule with no grey ghost, the lobby draws four seats and 0 / 4, the activity season card is fixed, the buy popup mirrors in Arabic with correct spacing, the name field is readable, and the latest-version dialog is tightened."
     }
   ]
 }
