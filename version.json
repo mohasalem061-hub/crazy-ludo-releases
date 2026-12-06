@@ -28,11 +28,6 @@
   }
  ],
  "patches": {
-  "118": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/c856f7a420976a70856969ed1725b05bb7dfb03e/patch-118-119.ldp",
-   "sha256": "2901d0dbdeef01abaaedfbc8df44e8c1d53c1fd5e03bd3b292fcf4a081b67a8c",
-   "size": 2611060
-  },
   "119": {
    "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/5a94a927515eddef9b2d2f75ac951c26a7ca7d95/patch-119-120.ldp",
    "sha256": "a58fcf53e5c03ccedce40386a7d60cd7b2a920ecaa7bd0e2922dca9dac028ca7",
