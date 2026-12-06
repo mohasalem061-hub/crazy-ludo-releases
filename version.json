@@ -22,5 +22,12 @@
    "ar": "ملف push_log.txt بقى بيسجل سبب فشل تسجيل التوكن لو حصل",
    "en": "push_log.txt now records why a token registration failed, if it does"
   }
- ]
+ ],
+ "patches": {
+  "118": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/c856f7a420976a70856969ed1725b05bb7dfb03e/patch-118-119.ldp",
+   "sha256": "2901d0dbdeef01abaaedfbc8df44e8c1d53c1fd5e03bd3b292fcf4a081b67a8c",
+   "size": 2611060
+  }
+ }
 }
