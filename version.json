@@ -1,14 +1,14 @@
 {
- "code": 127,
- "ver": "1.27",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/29476df70cf8993b916dc6e23da1926676e7bf19/ludo-v1.27.apk",
- "sha256": "a03355bc5982c0557cc60443338e79a2d3764c559de1877cefbf27fdede457de",
+ "code": 128,
+ "ver": "1.28",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/9f745e10cdee4fb8ad2731108f572dc307ee1964/ludo-v1.28.apk",
+ "sha256": "2375969bae6b7b8a420d06d1eca8f1f56395be0a3f6f20ea4a6bbd356332715e",
  "date": "2026-12-07",
  "size": 34111389,
  "notes": [
   {
-   "ar": "كارت اللوحة في المتجر بقى بيوري اللوحة بنفس ترتيب البيوت اللي بتشوفه في اللعب (كان الترتيب مقلوب).",
-   "en": "The board card in the store now shows the board in the same yard order you see in play (it was mirrored)."
+   "ar": "كارت اللوحة في المتجر بقى بنفس ترتيب البيوت اللي بتشوفه في اللعب، وكلمة HOME في المثلثات بقت كاملة ومقروءة.",
+   "en": "The board card in the store now shows the board in the same yard order as in play, and HOME reads upright and complete in the centre triangles."
   }
  ]
 }
