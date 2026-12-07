@@ -1,14 +1,14 @@
 {
- "code": 126,
- "ver": "1.26",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/8190eec3b7ef7c80aa49067031e073b43e802f08/ludo-v1.26.apk",
- "sha256": "afa1f8aa90a088365be860bd7a827361c3b993a402ca7443c4179e84b3f23ab1",
+ "code": 127,
+ "ver": "1.27",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/29476df70cf8993b916dc6e23da1926676e7bf19/ludo-v1.27.apk",
+ "sha256": "a03355bc5982c0557cc60443338e79a2d3764c559de1877cefbf27fdede457de",
  "date": "2026-12-07",
  "size": 34111389,
  "notes": [
   {
-   "ar": "اللوحة الجديدة: اللوحة المطبوعة (ورق كريمي، شبكة حبر، بيوت لون مسطح بدواير للعساكر، إطار لامع بألوان البيوت، وHOME في المثلثات). بقت مكان الريترو في المتجر، وصورة اللوحة نفسها ظاهرة في كارت المتجر.",
-   "en": "The new board: the printed board (cream paper, ink grid, flat colour yards with round pawn sockets, a glossy frame in the yard colours, HOME in the centre triangles). It takes the Retro slot in the store, and the store card now shows the board itself."
+   "ar": "كارت اللوحة في المتجر بقى بيوري اللوحة بنفس ترتيب البيوت اللي بتشوفه في اللعب (كان الترتيب مقلوب).",
+   "en": "The board card in the store now shows the board in the same yard order you see in play (it was mirrored)."
   }
  ]
 }
