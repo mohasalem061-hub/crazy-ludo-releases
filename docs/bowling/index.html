@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#120c08">
+<title>بولينج · تجربة</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #0b0705; color: #f3e7d3;
+    font-family: "SF Arabic", "Geeza Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+    user-select: none; -webkit-user-select: none;
+    touch-action: none;
+  }
+  #app { position: fixed; inset: 0; display: flex; flex-direction: column; }
+
+  #hud {
+    padding: calc(env(safe-area-inset-top, 0px) + 8px) 8px 6px;
+    background: linear-gradient(#241812, #1a110d 70%, rgba(26,17,13,0));
+    flex: 0 0 auto;
+  }
+  #toprow {
+    display: flex; align-items: baseline; justify-content: space-between;
+    padding: 0 4px 6px;
+  }
+  #brand { font-size: 13px; letter-spacing: .5px; color: #d9b46a; font-weight: 700; }
+  #status { font-size: 12px; color: #cbb79b; }
+
+  #frames {
+    display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px;
+    direction: rtl;
+  }
+  .f {
+    background: #2b1c14; border: 1px solid #3d281b; border-radius: 5px;
+    padding: 2px 1px 3px; text-align: center; min-width: 0;
+    transition: background .2s, border-color .2s;
+  }
+  .f.now { background: #4a2f1c; border-color: #d9b46a; box-shadow: 0 0 0 1px rgba(217,180,106,.35) inset; }
+  .f.last { border-color: #6b4a2a; }
+  .f .mk { display: flex; justify-content: center; gap: 2px; height: 13px; align-items: center; }
+  .f .mk span { font-size: 10px; font-weight: 700; color: #f0d49a; line-height: 1; }
+  .f .sc { font-size: 11px; font-weight: 700; color: #fff; line-height: 1.25; min-height: 14px; }
+
+  #lane { flex: 1 1 0; min-height: 0; width: 100%; display: block; }
+
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom, 0px) + 10px);
+    text-align: center; font-size: 12px; color: rgba(243,231,211,.55); pointer-events: none;
+  }
+
+  #flash {
+    position: absolute; left: 50%; top: 38%; transform: translate(-50%, -50%) scale(.8);
+    font-size: 40px; font-weight: 800; opacity: 0; pointer-events: none;
+    text-shadow: 0 4px 18px rgba(0,0,0,.7); letter-spacing: 1px;
+    transition: opacity .18s, transform .25s cubic-bezier(.2,1.6,.4,1);
+  }
+  #flash.show { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  #flash.gold { color: #ffd75e; }
+  #flash.green { color: #6ee07a; }
+  #flash.red { color: #ff8a70; font-size: 30px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div id="toprow">
+      <div id="brand">بولينج</div>
+      <div id="status"></div>
+    </div>
+    <div id="frames"></div>
+  </header>
+  <canvas id="lane"></canvas>
+  <div id="flash"></div>
+  <div id="hint"></div>
+</div>
+<script>
+  window.addEventListener('error', (e) => {
+    document.title = 'ERR ' + e.message + ' @ ' + (e.filename || '').split('/').pop() + ':' + e.lineno;
+    const d = document.getElementById('hint');
+    if (d) { d.textContent = 'ERR ' + e.message; d.style.color = '#ff8a70'; }
+  });
+</script>
+<script type="module">
+// Bowling physics core. Plain JS, no DOM: the same file runs in the browser and in node tests.
+// Units are metres and seconds, in lane space: x = across the lane (0 is the centre),
+// y = down the lane (0 at the foul line, LANE.headY at the head pin).
+
+const LANE = {
+  halfW: 0.525,      // real lane is 1.05 m wide
+  headY: 18.29,      // foul line to head pin
+  backY: 19.45,      // where the ball leaves play
+  pinR: 0.0605,      // 12.1 cm pin
+  ballR: 0.1085,     // 21.7 cm ball
+  pinSpacing: 0.3048 // 12 in between pin centres
+};
+
+const BALL_MASS = 6.8;
+const PIN_MASS = 1.55;
+
+const ROW_DY = LANE.pinSpacing * Math.cos(Math.PI / 6); // 0.264 m between rows
+
+function pinSpots() {
+  const out = [];
+  const rows = [1, 2, 3, 4];
+  for (let r = 0; r < rows.length; r++) {
+    for (let i = 0; i < rows[r]; i++) {
+      out.push({
+        x: (i - (rows[r] - 1) / 2) * LANE.pinSpacing,
+        y: LANE.headY + r * ROW_DY
+      });
+    }
+  }
+  return out;
+}
+
+function createRack() {
+  return pinSpots().map((s, i) => ({
+    id: i, hx: s.x, hy: s.y, x: s.x, y: s.y,
+    vx: 0, vy: 0, up: true, fallT: 0, fallDir: 1, angle: 0
+  }));
+}
+
+// power 0..1 -> release speed; spin -1..1 -> how hard the ball hooks
+function releaseSpeed(power) {
+  return 5.6 + 4.4 * Math.min(1, Math.max(0, power));
+}
+
+function createBall(startX, power, spin) {
+  return {
+    x: startX, y: 0,
+    vx: 0, vy: releaseSpeed(power),
+    spin: Math.min(1, Math.max(-1, spin)),
+    live: true, gutter: false
+  };
+}
+
+function pairImpulse(a, b, ma, mb, e) {
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const d = Math.hypot(dx, dy);
+  if (d === 0) return 0;
+  const nx = dx / d, ny = dy / d;
+  const rvx = b.vx - a.vx, rvy = b.vy - a.vy;
+  const vn = rvx * nx + rvy * ny;
+  if (vn > 0) return 0; // already separating
+  const j = -(1 + e) * vn / (1 / ma + 1 / mb);
+  a.vx -= (j / ma) * nx; a.vy -= (j / ma) * ny;
+  b.vx += (j / mb) * nx; b.vy += (j / mb) * ny;
+  return j;
+}
+
+function separate(a, b, minD, ma, mb) {
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const d = Math.hypot(dx, dy);
+  if (d === 0 || d >= minD) return;
+  const nx = dx / d, ny = dy / d;
+  const push = (minD - d) + 1e-5;
+  const ta = 1 / ma, tb = 1 / mb, tot = ta + tb;
+  a.x -= nx * push * (ta / tot); a.y -= ny * push * (ta / tot);
+  b.x += nx * push * (tb / tot); b.y += ny * push * (tb / tot);
+}
+
+// Feel knobs, in one place so they can be swept and tuned.
+const TUNE = {
+  ballPinRest: 0.42,   // how bouncy the ball is off a pin
+  pinPinRest: 0.50,    // pin to pin
+  pinDamp: 6.5,        // rolling friction while a pin is still up
+  downDamp: 9.5,       // a pin on its way over slides worse
+  knockSpeed: 0.52,    // a pin this fast after a hit is going over
+  knockTravel: 0.055,  // ...or one shoved this far from where it stood
+  ballFriction: 0.62,  // oiled lane, so barely
+  hook: 0.60,          // how hard spin bends the ball
+  chainWindow: 0.34,   // how long a falling pin still shoves its neighbours
+  pinMix: 0.45,        // no two racks fall the same way: a little scatter on every knock
+  fallRadius: 0.105,   // a toppling pin sweeps a wider swath than its standing body
+  ballMass: 12,       // the ball is far heavier than a pin: it ploughs through, barely deflecting
+};
+
+function step(st, dt, events) {
+  const b = st.ball;
+  if (b && b.live) {
+    const sp = Math.hypot(b.vx, b.vy);
+    if (sp > 0) {
+      // lane friction (oiled: it barely slows)
+      const k = Math.max(0, sp - TUNE.ballFriction * dt) / sp;
+      b.vx *= k; b.vy *= k;
+    }
+    if (!b.gutter) {
+      // hook: the curve bites in the back half of the lane
+      const t = Math.min(1, Math.max(0, b.y / LANE.headY));
+      b.vx += TUNE.hook * b.spin * Math.pow(t, 1.7) * dt;
+    }
+    b.x += b.vx * dt;
+    b.y += b.vy * dt;
+    if (!b.gutter && Math.abs(b.x) > LANE.halfW - 0.035) {
+      b.gutter = true;
+      b.vx = Math.sign(b.x) * Math.min(0.4, Math.abs(b.vx));
+      if (events) events.push({ type: 'gutter' });
+    }
+    if (b.y > LANE.backY) {
+      b.live = false;
+      if (events) events.push({ type: 'ballEnd' });
+    }
+  }
+
+  for (const p of st.pins) {
+    if (!p.up) p.fallT += dt;
+    if (p.vx !== 0 || p.vy !== 0) {
+      // a pin that is going over keeps travelling: that is what chains the rack
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
+      const damp = Math.exp(-(p.up ? TUNE.pinDamp : TUNE.downDamp) * dt);
+      p.vx *= damp; p.vy *= damp;
+      if (Math.hypot(p.vx, p.vy) < 0.035) { p.vx = 0; p.vy = 0; }
+      if (p.up && Math.hypot(p.x - p.hx, p.y - p.hy) > TUNE.knockTravel) knock(p, events);
+    }
+  }
+
+  // ball against the pins that are still standing
+  if (b && b.live && !b.gutter) {
+    for (const p of st.pins) {
+      if (!p.up) continue;
+      const minD = LANE.ballR + LANE.pinR;
+      const d = Math.hypot(p.x - b.x, p.y - b.y);
+      if (d >= minD) continue;
+      const j = pairImpulse(b, p, TUNE.ballMass, PIN_MASS, TUNE.ballPinRest);
+      separate(b, p, minD, TUNE.ballMass, PIN_MASS);
+      if (j > 0) {
+        if (events) events.push({ type: 'hit', x: p.x, y: p.y, j });
+        if (Math.hypot(p.vx, p.vy) > TUNE.knockSpeed) knock(p, events);
+      }
+    }
+  }
+
+  // pin against pin. A pin that is already going over still carries its momentum
+  // into its neighbours for a moment, which is the whole reason racks chain-react.
+  for (let i = 0; i < st.pins.length; i++) {
+    const a = st.pins[i];
+    if (!a.up && a.fallT > TUNE.chainWindow) continue;
+    for (let k = i + 1; k < st.pins.length; k++) {
+      const c = st.pins[k];
+      if (!c.up && c.fallT > TUNE.chainWindow) continue;
+      const minD = pinRadius(a) + pinRadius(c);
+      const d = Math.hypot(c.x - a.x, c.y - a.y);
+      if (d >= minD) continue;
+      const j = pairImpulse(a, c, PIN_MASS, PIN_MASS, TUNE.pinPinRest);
+      separate(a, c, minD, PIN_MASS, PIN_MASS);
+      if (j > 0) {
+        if (events) events.push({ type: 'clack', x: c.x, y: c.y, j });
+        if (Math.hypot(a.vx, a.vy) > TUNE.knockSpeed) knock(a, events);
+        if (Math.hypot(c.vx, c.vy) > TUNE.knockSpeed) knock(c, events);
+      }
+    }
+  }
+}
+
+// A standing pin is a slim cylinder. Once it tips it sweeps the deck with its
+// whole length, so it grabs neighbours its standing body could never reach.
+function pinRadius(p) {
+  if (p.up) return LANE.pinR;
+  const t = Math.min(1, p.fallT / 0.18);
+  return LANE.pinR + (TUNE.fallRadius - LANE.pinR) * t;
+}
+
+function knock(p, events) {
+  if (!p.up) return;
+  p.up = false;
+  p.fallT = 0;
+  p.fallDir = Math.sign(p.vx) || (Math.random() < 0.5 ? 1 : -1);
+  // the scatter that makes one rack explode and the next one leave a 10 pin
+  p.vx += (Math.random() - 0.5) * TUNE.pinMix;
+  p.vy += (Math.random() - 0.5) * TUNE.pinMix * 0.6;
+  if (events) events.push({ type: 'fall', x: p.x, y: p.y });
+}
+
+function standing(st) {
+  return st.pins.filter(p => p.up).length;
+}
+
+function settled(st) {
+  if (st.ball && st.ball.live) return false;
+  for (const p of st.pins) {
+    if (p.up && (p.vx !== 0 || p.vy !== 0)) return false;
+    if (!p.up && p.fallT < 0.45) return false;
+  }
+  return true;
+}
+
+// Run one throw to rest. Used by the tests and by the on-screen aim preview.
+function simulateRoll(pins, opts) {
+  const st = {
+    pins: pins.map(p => ({ ...p })),
+    ball: createBall(opts.startX, opts.power, opts.spin)
+  };
+  const events = [];
+  const dt = 1 / 480;
+  let t = 0;
+  while (t < 14) {
+    step(st, dt, events);
+    t += dt;
+    if (t > 0.6 && settled(st)) break;
+  }
+  return { pins: st.pins, ball: st.ball, events, knocked: pins.filter((p, i) => p.up && !st.pins[i].up).length };
+}
+
+function previewPath(startX, power, spin) {
+  const ball = createBall(startX, power, spin);
+  const st = { pins: [], ball };
+  const pts = [{ x: ball.x, y: ball.y }];
+  const dt = 1 / 240;
+  let i = 0;
+  while (ball.live && i < 1200) {
+    step(st, dt);
+    i++;
+    if (i % 6 === 0) pts.push({ x: ball.x, y: ball.y });
+  }
+  return { pts, gutter: ball.gutter };
+}
+
+// Ten-pin scoring. `frames` is an array of 10 arrays of pin counts.
+function flatRolls(frames) {
+  const out = [];
+  for (const f of frames) for (const r of f) out.push(r);
+  return out;
+}
+
+function frameMarks(fr, index) {
+  const tenth = index === 9;
+  const marks = [];
+  let pairStart = true;
+  let base = 0;
+  for (let j = 0; j < fr.length; j++) {
+    const v = fr[j];
+    if (v === 10 && (j === 0 || tenth)) { marks.push('X'); base = 0; pairStart = true; continue; }
+    if (!pairStart && base + v === 10) { marks.push('/'); base = 0; pairStart = true; continue; }
+    marks.push(v === 0 ? '-' : String(v));
+    base = pairStart ? v : 0;
+    pairStart = false;
+  }
+  return marks;
+}
+
+function scoreFrames(frames) {
+  const flat = flatRolls(frames);
+  const out = [];
+  let i = 0, total = 0;
+  for (let f = 0; f < 10; f++) {
+    const fr = frames[f] || [];
+    if (!fr.length) { out.push(null); continue; }
+    if (f < 9) {
+      if (fr[0] === 10) {
+        const b1 = flat[i + 1], b2 = flat[i + 2];
+        if (b1 === undefined || b2 === undefined) { out.push(null); continue; }
+        total += 10 + b1 + b2; out.push(total); i += 1;
+      } else if (fr.length < 2) { out.push(null); i += 1; }
+      else if (fr[0] + fr[1] === 10) {
+        const b1 = flat[i + 2];
+        if (b1 === undefined) { out.push(null); continue; }
+        total += 10 + b1; out.push(total); i += 2;
+      } else { total += fr[0] + fr[1]; out.push(total); i += 2; }
+    } else {
+      if (fr.length < 2) { out.push(null); continue; }
+      const sum = fr.reduce((a, b) => a + b, 0);
+      const bonus = fr[0] === 10 || fr[0] + fr[1] === 10;
+      if (bonus && fr.length < 3) { out.push(null); continue; }
+      total += sum; out.push(total);
+    }
+  }
+  return out;
+}
+
+function totalScore(frames) {
+  const s = scoreFrames(frames);
+  for (let f = 9; f >= 0; f--) if (s[f] !== null) return s[f];
+  return 0;
+}
+
+
+
+const DEBUG = new URLSearchParams(location.search).has('debug');
+const cv = document.getElementById('lane');
+const ctx = cv.getContext('2d');
+const framesEl = document.getElementById('frames');
+const statusEl = document.getElementById('status');
+const flashEl = document.getElementById('flash');
+const hintEl = document.getElementById('hint');
+
+let W = 0, H = 0, DPR = 1;
+const L = { cx: 0, nearY: 0, farY: 0, nearW: 0, laneLen: 19.6 };
+
+function resize() {
+  const r = cv.getBoundingClientRect();
+  W = Math.max(240, r.width);
+  H = Math.max(320, r.height);
+  DPR = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(W * DPR);
+  cv.height = Math.round(H * DPR);
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  L.cx = W / 2;
+  L.nearW = Math.min(W * 0.94, 560);
+  L.nearY = H - Math.max(96, H * 0.15);
+  L.farY = Math.max(84, H * 0.115);
+}
+window.addEventListener('resize', resize);
+window.addEventListener('orientationchange', () => setTimeout(resize, 120));
+
+// --- the fake perspective: far things shrink and bunch up, but never vanish ---
+const DECK_START = 17.0;  // the pin deck gets its own, roomier band of the screen
+const DECK_FRAC = 0.34;
+function proj(x, y) {
+  const yc = Math.max(0, Math.min(L.laneLen, y));
+  let g;
+  if (yc <= DECK_START) {
+    g = (1 - DECK_FRAC) * Math.pow(yc / DECK_START, 0.72);
+  } else {
+    g = (1 - DECK_FRAC) + DECK_FRAC * ((yc - DECK_START) / (L.laneLen - DECK_START));
+  }
+  const sy = L.nearY - (L.nearY - L.farY) * g;
+  const w = L.nearW * (1 - 0.45 * Math.pow(Math.min(1, yc / L.laneLen), 0.75));
+  return { x: L.cx + (x / 1.05) * w, y: sy, w };
+}
+function laneXFromScreen(sx) {
+  return ((sx - L.cx) * 1.05) / L.nearW;
+}
+
+// --- state ---
+const S = {
+  frames: Array.from({ length: 10 }, () => []),
+  fi: 0,
+  pins: createRack(),
+  ball: null,
+  phase: 'aim',       // aim | roll | settle | over
+  settleT: 0,
+  standingAtStart: 10,
+  drag: null,
+  events: [],
+  flash: null,
+  flashT: 0,
+  aimX: 0,
+  history: []
+};
+
+let audio = null, noiseBuf = null;
+function initAudio() {
+  if (audio) return;
+  try {
+    audio = new (window.AudioContext || window.webkitAudioContext)();
+    const n = audio.sampleRate * 0.25;
+    noiseBuf = audio.createBuffer(1, n, audio.sampleRate);
+    const d = noiseBuf.getChannelData(0);
+    for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 2.5);
+  } catch (e) { audio = null; }
+}
+function pinSound(strength) {
+  if (!audio || !noiseBuf) return;
+  const src = audio.createBufferSource();
+  src.buffer = noiseBuf;
+  const bp = audio.createBiquadFilter();
+  bp.type = 'bandpass';
+  bp.frequency.value = 1400 + Math.random() * 1600;
+  bp.Q.value = 1.2;
+  const g = audio.createGain();
+  const v = Math.min(0.35, 0.06 + strength * 0.05);
+  g.gain.setValueAtTime(v, audio.currentTime);
+  g.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.18);
+  src.connect(bp).connect(g).connect(audio.destination);
+  src.start();
+}
+function thud() {
+  if (!audio) return;
+  const o = audio.createOscillator(), g = audio.createGain();
+  o.type = 'sine'; o.frequency.setValueAtTime(90, audio.currentTime);
+  o.frequency.exponentialRampToValueAtTime(45, audio.currentTime + 0.22);
+  g.gain.setValueAtTime(0.25, audio.currentTime);
+  g.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.3);
+  o.connect(g).connect(audio.destination);
+  o.start(); o.stop(audio.currentTime + 0.32);
+}
+
+// --- drawing ---
+function drawBackground() {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#120c08');
+  g.addColorStop(0.45, '#1c1310');
+  g.addColorStop(1, '#2a1b13');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, W, H);
+
+  // back wall band
+  const wall = ctx.createLinearGradient(0, 0, 0, L.farY);
+  wall.addColorStop(0, '#0d0906');
+  wall.addColorStop(1, '#241812');
+  ctx.fillStyle = wall;
+  ctx.fillRect(0, 0, W, L.farY + 6);
+
+  // a soft spotlight over the pin deck
+  const rg = ctx.createRadialGradient(L.cx, L.farY + 30, 10, L.cx, L.farY + 30, L.nearW * 0.75);
+  rg.addColorStop(0, 'rgba(255,226,168,0.18)');
+  rg.addColorStop(1, 'rgba(255,226,168,0)');
+  ctx.fillStyle = rg;
+  ctx.fillRect(0, 0, W, H);
+}
+
+function laneQuad(a, b) {
+  const p1 = proj(-LANE.halfW, a), p2 = proj(LANE.halfW, a);
+  const p3 = proj(LANE.halfW, b), p4 = proj(-LANE.halfW, b);
+  ctx.beginPath();
+  ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y);
+  ctx.lineTo(p3.x, p3.y); ctx.lineTo(p4.x, p4.y);
+  ctx.closePath();
+  return [p1, p2, p3, p4];
+}
+
+function drawLane() {
+  // gutters
+  const gn = proj(-LANE.halfW - 0.30, 0), gnf = proj(-LANE.halfW, 0);
+  const gf = proj(-LANE.halfW - 0.30, L.laneLen), gff = proj(-LANE.halfW, L.laneLen);
+  ctx.fillStyle = '#0b0806';
+  ctx.beginPath();
+  ctx.moveTo(gn.x, gn.y); ctx.lineTo(gnf.x, gnf.y); ctx.lineTo(gff.x, gff.y); ctx.lineTo(gf.x, gf.y);
+  ctx.closePath(); ctx.fill();
+  const hn = proj(LANE.halfW + 0.30, 0), hnf = proj(LANE.halfW, 0);
+  const hf = proj(LANE.halfW + 0.30, L.laneLen), hff = proj(LANE.halfW, L.laneLen);
+  ctx.beginPath();
+  ctx.moveTo(hn.x, hn.y); ctx.lineTo(hnf.x, hnf.y); ctx.lineTo(hff.x, hff.y); ctx.lineTo(hf.x, hf.y);
+  ctx.closePath(); ctx.fill();
+
+  // lane surface
+  const [p1, p2, p3, p4] = laneQuad(0, L.laneLen);
+  const lg = ctx.createLinearGradient(0, L.farY, 0, L.nearY);
+  lg.addColorStop(0, '#c9a468');
+  lg.addColorStop(0.55, '#e0bd7f');
+  lg.addColorStop(1, '#f0d49a');
+  ctx.fillStyle = lg;
+  ctx.beginPath();
+  ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.lineTo(p3.x, p3.y); ctx.lineTo(p4.x, p4.y);
+  ctx.closePath(); ctx.fill();
+
+  // boards
+  ctx.save();
+  ctx.clip();
+  ctx.lineWidth = 1;
+  for (let i = 1; i < 39; i++) {
+    const x = -LANE.halfW + (i / 39) * 1.05;
+    const a = proj(x, 0), b = proj(x, L.laneLen);
+    ctx.strokeStyle = i % 5 === 0 ? 'rgba(120,80,40,0.30)' : 'rgba(150,105,55,0.16)';
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+  }
+  // oil shine down the middle
+  const oil = ctx.createLinearGradient(L.cx - L.nearW * 0.3, 0, L.cx + L.nearW * 0.3, 0);
+  oil.addColorStop(0, 'rgba(255,255,255,0)');
+  oil.addColorStop(0.5, 'rgba(255,248,225,0.16)');
+  oil.addColorStop(1, 'rgba(255,255,255,0)');
+  ctx.fillStyle = oil;
+  ctx.fillRect(0, L.farY, W, L.nearY - L.farY);
+
+  // targeting arrows at 4.57 m
+  for (let i = -3; i <= 3; i++) {
+    const x = i * 0.127;
+    const a = proj(x, 4.57), b = proj(x, 5.35);
+    ctx.fillStyle = 'rgba(120,70,25,0.55)';
+    ctx.beginPath();
+    ctx.moveTo(a.x, a.y);
+    ctx.lineTo(b.x - a.w * 0.007, b.y);
+    ctx.lineTo(b.x + a.w * 0.007, b.y);
+    ctx.closePath(); ctx.fill();
+  }
+  // dots at the foul end
+  for (let i = -3; i <= 3; i++) {
+    const x = i * 0.127;
+    const d = proj(x, 2.13);
+    ctx.fillStyle = 'rgba(120,70,25,0.45)';
+    ctx.beginPath(); ctx.arc(d.x, d.y, Math.max(1, d.w * 0.006), 0, 7); ctx.fill();
+  }
+
+  // pin deck
+  const deck = laneQuad(LANE.headY - 0.30, L.laneLen);
+  ctx.fillStyle = 'rgba(255,255,255,0.07)';
+  ctx.beginPath();
+  ctx.moveTo(deck[0].x, deck[0].y); ctx.lineTo(deck[1].x, deck[1].y);
+  ctx.lineTo(deck[2].x, deck[2].y); ctx.lineTo(deck[3].x, deck[3].y);
+  ctx.closePath(); ctx.fill();
+  ctx.restore();
+
+  // the approach floor the bowler stands on
+  const ap = ctx.createLinearGradient(0, L.nearY, 0, H);
+  ap.addColorStop(0, '#3a2418');
+  ap.addColorStop(1, '#20140e');
+  ctx.fillStyle = ap;
+  ctx.fillRect(0, L.nearY, W, H - L.nearY);
+
+  // foul line
+  const f1 = proj(-LANE.halfW, 0), f2 = proj(LANE.halfW, 0);
+  ctx.strokeStyle = 'rgba(90,40,20,0.8)';
+  ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(f1.x, f1.y); ctx.lineTo(f2.x, f2.y); ctx.stroke();
+
+  // cushion at the back
+  const c1 = proj(-LANE.halfW, L.laneLen), c2 = proj(LANE.halfW, L.laneLen);
+  ctx.strokeStyle = '#4a1f14';
+  ctx.lineWidth = Math.max(4, L.nearW * 0.02);
+  ctx.beginPath(); ctx.moveTo(c1.x, c1.y); ctx.lineTo(c2.x, c2.y); ctx.stroke();
+}
+
+function drawPin(p) {
+  const s = proj(p.x, p.y);
+  const pr = (LANE.pinR / 1.05) * s.w;
+  const h = pr * 6.2;
+  const w = pr * 1.95;
+
+  ctx.save();
+  ctx.translate(s.x, s.y);
+
+  // shadow on the deck
+  ctx.save();
+  ctx.scale(1, 0.32);
+  ctx.beginPath(); ctx.arc(0, 0, pr * 1.5, 0, 7);
+  ctx.fillStyle = 'rgba(40,20,5,0.34)';
+  ctx.fill();
+  ctx.restore();
+
+  if (!p.up) {
+    const t = Math.min(1, p.fallT / 0.45);
+    const ang = t * 1.42 * p.fallDir;
+    ctx.rotate(ang);
+    ctx.globalAlpha = 0.85;
+  }
+
+  // body
+  ctx.beginPath();
+  ctx.moveTo(-w / 2, 0);
+  ctx.bezierCurveTo(-w / 2, -h * 0.30, -w * 0.30, -h * 0.50, -w * 0.26, -h * 0.70);
+  ctx.bezierCurveTo(-w * 0.24, -h * 0.82, -w * 0.30, -h * 0.94, 0, -h * 0.97);
+  ctx.bezierCurveTo(w * 0.30, -h * 0.94, w * 0.24, -h * 0.82, w * 0.26, -h * 0.70);
+  ctx.bezierCurveTo(w * 0.30, -h * 0.50, w / 2, -h * 0.30, w / 2, 0);
+  ctx.closePath();
+  const pg = ctx.createLinearGradient(-w / 2, 0, w / 2, 0);
+  pg.addColorStop(0, '#f6f2e8');
+  pg.addColorStop(0.35, '#ffffff');
+  pg.addColorStop(1, '#cbc6b8');
+  ctx.fillStyle = pg;
+  ctx.fill();
+
+  // neck stripes
+  ctx.save();
+  ctx.clip();
+  ctx.fillStyle = '#c62828';
+  ctx.fillRect(-w, -h * 0.66, w * 2, h * 0.055);
+  ctx.fillRect(-w, -h * 0.76, w * 2, h * 0.055);
+  ctx.restore();
+
+  ctx.restore();
+}
+
+function drawBall(b) {
+  const s = proj(b.x, b.y);
+  const r = (LANE.ballR / 1.05) * s.w;
+  ctx.save();
+  ctx.save();
+  ctx.translate(s.x, s.y);
+  ctx.scale(1, 0.34);
+  ctx.beginPath(); ctx.arc(0, 0, r * 1.15, 0, 7);
+  ctx.fillStyle = 'rgba(30,15,5,0.4)';
+  ctx.fill();
+  ctx.restore();
+
+  const g = ctx.createRadialGradient(s.x - r * 0.35, s.y - r * 0.4, r * 0.1, s.x, s.y, r);
+  g.addColorStop(0, '#6f8dd6');
+  g.addColorStop(0.45, '#2b4a9e');
+  g.addColorStop(1, '#101a3a');
+  ctx.beginPath(); ctx.arc(s.x, s.y, r, 0, 7);
+  ctx.fillStyle = g; ctx.fill();
+
+  // finger holes
+  ctx.fillStyle = 'rgba(6,10,25,0.9)';
+  const holes = [[-0.30, -0.22], [0.05, -0.36], [0.30, -0.10]];
+  for (const [hx, hy] of holes) {
+    ctx.beginPath();
+    ctx.arc(s.x + hx * r, s.y + hy * r, r * 0.17, 0, 7);
+    ctx.fill();
+  }
+  ctx.beginPath();
+  ctx.arc(s.x - r * 0.32, s.y - r * 0.38, r * 0.26, 0, 7);
+  ctx.fillStyle = 'rgba(255,255,255,0.22)';
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawGuide() {
+  if (S.phase !== 'aim') return;
+  const d = S.drag;
+  const startX = d ? d.startLaneX : S.aimX;
+  const power = d ? d.power : 0.55;
+  const spin = d ? d.spin : 0;
+  const { pts, gutter } = previewPath(startX, Math.max(0.2, power), spin);
+  if (pts.length < 2) return;
+
+  ctx.save();
+  ctx.setLineDash([6, 7]);
+  ctx.lineWidth = 2;
+  ctx.strokeStyle = gutter ? 'rgba(255,120,90,0.5)' : 'rgba(255,255,255,0.45)';
+  ctx.beginPath();
+  const a = proj(pts[0].x, pts[0].y);
+  ctx.moveTo(a.x, a.y);
+  for (let i = 1; i < pts.length; i++) {
+    const p = proj(pts[i].x, pts[i].y);
+    ctx.lineTo(p.x, p.y);
+  }
+  ctx.stroke();
+  ctx.restore();
+
+  // ghost ball at the start
+  const gb = proj(startX, 0);
+  const gr = (LANE.ballR / 1.05) * gb.w;
+  ctx.beginPath();
+  ctx.arc(gb.x, gb.y, gr * 0.9, 0, 7);
+  ctx.strokeStyle = 'rgba(255,255,255,0.5)';
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // power bar beside the ghost
+  const bh = Math.min(150, H * 0.20), bw = 10;
+  const bx = gb.x + gr + 18, by = gb.y - bh;
+  ctx.fillStyle = 'rgba(0,0,0,0.45)';
+  ctx.fillRect(bx, by, bw, bh);
+  const pw = Math.min(1, Math.max(0, power));
+  const grad = ctx.createLinearGradient(0, by + bh, 0, by);
+  grad.addColorStop(0, '#43a047');
+  grad.addColorStop(0.6, '#fdd835');
+  grad.addColorStop(1, '#e53935');
+  ctx.fillStyle = grad;
+  ctx.fillRect(bx + 1, by + bh - (bh - 2) * pw, bw - 2, (bh - 2) * pw);
+  ctx.strokeStyle = 'rgba(255,255,255,0.6)';
+  ctx.lineWidth = 1;
+  ctx.strokeRect(bx, by, bw, bh);
+
+  // spin readout
+  if (d && Math.abs(spin) > 0.05) {
+    ctx.fillStyle = 'rgba(255,255,255,0.8)';
+    ctx.font = '600 12px system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(spin > 0 ? 'لفّة يمين ←' : 'لفّة شمال →', gb.x, by - 10);
+  }
+}
+
+function draw() {
+  drawBackground();
+  drawLane();
+
+  const ents = [];
+  for (const p of S.pins) ents.push({ y: p.y, kind: 'pin', p });
+  if (S.ball && (S.phase === 'roll' || S.phase === 'settle')) ents.push({ y: S.ball.y, kind: 'ball', b: S.ball });
+  ents.sort((a, b) => b.y - a.y);
+  for (const e of ents) {
+    if (e.kind === 'pin') drawPin(e.p);
+    else drawBall(e.b);
+  }
+
+  drawGuide();
+  if (DEBUG) {
+    const { pts } = previewPath(S.aimX, 0.55, 0);
+    ctx.fillStyle = '#0f0';
+    ctx.font = '12px monospace';
+    ctx.textAlign = 'left';
+    ctx.fillText(`W=${W.toFixed(0)} H=${H.toFixed(0)} nearY=${L.nearY.toFixed(0)} farY=${L.farY.toFixed(0)} aimX=${S.aimX} pts=${pts.length} phase=${S.phase}`, 8, 16);
+    const g = proj(0, 0);
+    ctx.beginPath(); ctx.arc(g.x, g.y, 20, 0, 7); ctx.strokeStyle = '#f0f'; ctx.lineWidth = 3; ctx.stroke();
+  }
+}
+
+// --- game flow ---
+function flash(text, cls) {
+  S.flash = { text, cls: cls || '' };
+  S.flashT = 1.5;
+  flashEl.textContent = text;
+  flashEl.className = 'show ' + (cls || '');
+}
+
+function updateHud() {
+  const scores = scoreFrames(S.frames);
+  framesEl.innerHTML = '';
+  for (let i = 9; i >= 0; i--) {
+    const cell = document.createElement('div');
+    cell.className = 'f' + (i === S.fi && S.phase !== 'over' ? ' now' : '') + (i === 9 ? ' last' : '');
+    const marks = frameMarks(S.frames[i], i);
+    const markRow = document.createElement('div');
+    markRow.className = 'mk';
+    for (let k = 0; k < (i === 9 ? 3 : 2); k++) {
+      const m = document.createElement('span');
+      m.textContent = marks[k] !== undefined ? marks[k] : '';
+      markRow.appendChild(m);
+    }
+    const sc = document.createElement('div');
+    sc.className = 'sc';
+    sc.textContent = scores[i] !== null ? String(scores[i]) : '';
+    cell.appendChild(markRow);
+    cell.appendChild(sc);
+    framesEl.appendChild(cell);
+  }
+  const total = (() => { for (let i = 9; i >= 0; i--) if (scores[i] !== null) return scores[i]; return 0; })();
+  if (S.phase === 'over') {
+    statusEl.textContent = `المجموع ${total}`;
+  } else {
+    const ballNo = S.frames[S.fi].length + 1;
+    statusEl.textContent = `الإطار ${S.fi + 1} · الرمية ${ballNo}`;
+  }
+}
+
+function throwBall(startX, power, spin) {
+  S.ball = createBall(startX, power, spin);
+  S.standingAtStart = standing(S);
+  S.phase = 'roll';
+  S.settleT = 0;
+  S.events = [];
+  hintEl.textContent = '';
+  thud();
+}
+
+function freshRack() {
+  S.pins = createRack();
+  S.ball = null;
+}
+
+function resolveRoll() {
+  const knocked = S.standingAtStart - standing(S);
+  const fr = S.frames[S.fi];
+  fr.push(knocked);
+  S.history.push(knocked);
+
+  const tenth = S.fi === 9;
+  let done;
+  if (!tenth) done = fr.length === 2 || fr[0] === 10;
+  else if (fr.length === 1) done = false;
+  else if (fr.length === 2) done = fr[0] !== 10 && fr[0] + fr[1] < 10;
+  else done = true;
+
+  // messages
+  if (knocked === 10 && fr.length === 1) flash('سترايك!', 'gold');
+  else if (!tenth && fr.length === 2 && fr[0] + fr[1] === 10) flash('سبير!', 'green');
+  else if (tenth && fr.length >= 2 && fr[fr.length - 1] === 10) flash('سترايك!', 'gold');
+  else if (tenth && fr.length >= 2 && fr[fr.length - 2] !== 10 && fr[fr.length - 2] + fr[fr.length - 1] === 10) flash('سبير!', 'green');
+  else if (knocked === 0) flash('ولا حاجة', 'red');
+
+  S.ball = null;
+
+  if (done) {
+    if (S.fi === 9) {
+      S.phase = 'over';
+      updateHud();
+      return;
+    }
+    S.fi += 1;
+    freshRack();
+  } else {
+    // tenth frame keeps the same frame; a strike or a spare re-racks
+    if (tenth && (fr[fr.length - 1] === 10 || (fr.length === 2 && fr[0] + fr[1] === 10))) freshRack();
+  }
+  S.phase = 'aim';
+  S.drag = null;
+  updateHud();
+}
+
+function update(dt) {
+  if (S.phase === 'roll') {
+    const sub = 1 / 300;
+    let acc = dt;
+    while (acc > 0) {
+      const d = Math.min(sub, acc);
+      step(S, d, S.events);
+      acc -= d;
+    }
+    for (const ev of S.events) {
+      if (ev.type === 'hit') pinSound(ev.j / 6);
+      else if (ev.type === 'clack') pinSound(ev.j / 9);
+      else if (ev.type === 'gutter') flash('الجَتر', 'red');
+    }
+    S.events.length = 0;
+    if (settled(S)) { S.phase = 'settle'; S.settleT = 0; }
+  } else if (S.phase === 'settle') {
+    S.settleT += dt;
+    if (S.settleT > 0.85) resolveRoll();
+  }
+  if (S.flashT > 0) {
+    S.flashT -= dt;
+    if (S.flashT <= 0) flashEl.className = '';
+  }
+}
+
+let last = performance.now();
+function loop(now) {
+  const dt = Math.min(0.05, (now - last) / 1000);
+  last = now;
+  update(dt);
+  draw();
+  requestAnimationFrame(loop);
+}
+
+// --- input ---
+function pointerPos(e) {
+  const r = cv.getBoundingClientRect();
+  return { x: e.clientX - r.left, y: e.clientY - r.top };
+}
+
+cv.addEventListener('pointerdown', (e) => {
+  initAudio();
+  if (audio && audio.state === 'suspended') audio.resume();
+  if (S.phase !== 'aim') return;
+  const p = pointerPos(e);
+  const x = Math.max(-0.36, Math.min(0.36, laneXFromScreen(p.x)));
+  S.drag = { startY: p.y, startX: p.x, startLaneX: x, power: 0, spin: 0, moved: false };
+  cv.setPointerCapture(e.pointerId);
+  e.preventDefault();
+});
+
+cv.addEventListener('pointermove', (e) => {
+  if (!S.drag) return;
+  const p = pointerPos(e);
+  const up = S.drag.startY - p.y;
+  const side = p.x - S.drag.startX;
+  S.drag.power = Math.max(0, Math.min(1, up / (H * 0.38)));
+  S.drag.spin = Math.max(-1, Math.min(1, side / (W * 0.30)));
+  S.drag.moved = up > 8 || Math.abs(side) > 8;
+  S.aimX = S.drag.startLaneX;
+  e.preventDefault();
+});
+
+function endDrag(e) {
+  if (!S.drag) return;
+  const d = S.drag;
+  S.drag = null;
+  if (d.power > 0.08) {
+    S.aimX = d.startLaneX;
+    throwBall(d.startLaneX, d.power, d.spin);
+  }
+  if (e) e.preventDefault();
+}
+cv.addEventListener('pointerup', endDrag);
+cv.addEventListener('pointercancel', endDrag);
+
+window.addEventListener('keydown', (e) => {
+  if (e.code === 'Space' && S.phase === 'aim') { initAudio(); throwBall(S.aimX, 0.6, 0); e.preventDefault(); }
+});
+
+// debug hook for automated checks
+window.__bowl = {
+  state: S,
+  throwBall, resolveRoll,, opts))
+};
+
+resize();
+updateHud();
+const auto = new URLSearchParams(location.search).get('auto');
+if (auto !== null) setTimeout(() => throwBall(parseFloat(auto) || 0, 0.9, 0), 400);
+hintEl.textContent = 'اسحب لفوق وارمي · حرّك صباعك لجنب تعمل لفّة';
+requestAnimationFrame(loop);
+
+</script>
+</body>
+</html>
