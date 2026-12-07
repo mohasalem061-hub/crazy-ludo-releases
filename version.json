@@ -1,14 +1,14 @@
 {
- "code": 128,
- "ver": "1.28",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/9f745e10cdee4fb8ad2731108f572dc307ee1964/ludo-v1.28.apk",
- "sha256": "2375969bae6b7b8a420d06d1eca8f1f56395be0a3f6f20ea4a6bbd356332715e",
+ "code": 129,
+ "ver": "1.29",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/e9ba045bfbd81d53cf5576d31d7d6b7341006257/ludo-v1.29.apk",
+ "sha256": "d4091e9b2c4206b38de7b3856cd6abb61677d3a4285122a9580e017d3157f640",
  "date": "2026-12-07",
  "size": 34111389,
  "notes": [
   {
-   "ar": "كارت اللوحة في المتجر بقى بنفس ترتيب البيوت اللي بتشوفه في اللعب، وكلمة HOME في المثلثات بقت كاملة ومقروءة.",
-   "en": "The board card in the store now shows the board in the same yard order as in play, and HOME reads upright and complete in the centre triangles."
+   "ar": "كروت اللعبة كلها بقت بنفس تصميم كارت المكسب: صفوف مكافآتي والموسم والعجلة والصدارة والإعدادات والتحديث والدعوة، والزرار في الديالوجات بقى كحلي بحد دهبي. وكلمة «دينار» اتشالت من سطور الجوايز والأيقونة بقت هي الوحدة. والدومينو بقت بتقسم زي اللودو: 3 لاعبين وأكتر 50/30/20.",
+   "en": "Every card now wears the win card's design - rewards, season, wheel, leaderboard, settings, update, invite - and the dialog buttons are navy with a thin gold edge. The word for the coin is gone from the prize lines; the coin icon carries the unit. Dominoes now splits like ludo: 50/30/20 for three or more humans."
   }
  ]
 }
