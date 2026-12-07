@@ -1,30 +1,30 @@
 {
- "code": 130,
- "ver": "1.30",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.30.apk",
- "sha256": "27d39a27ba464b212079868aad98ee04208814140a897b5489a085bee0ce0894",
+ "code": 132,
+ "ver": "1.32",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.32.apk",
+ "sha256": "99c32288f7d4e4c11c46e4800cb52756d80dd4ef50ec8283793dbb688be7c63a",
  "date": "2026-12-07",
  "size": 34115485,
  "notes": [
   {
-   "ar": "كارت الدعوة: الفريم الذهبي كامل، عدّاد ١٠ ثواني، ويقفل لوحده",
-   "en": "Invite card: the gold frame is complete, a ten-second countdown, closes itself"
+   "ar": "إصلاح أزرار تاب المكافآت: كارت الموسم والصدارة والعجلة والمكاسب ومسح السجل كلها بترد على اللمس في مكانها الصح",
+   "en": "Rewards tab: every card now answers where you tap it - season, leaderboard, wheel, tasks and the clear-log button"
   },
   {
-   "ar": "كارت اللاعب بيفتح من صورة اللاعب وفي رسالة وإبلاغ",
-   "en": "The player card opens from the player's photo, with Message and Report"
-  },
-  {
-   "ar": "كارت الخسارة بيقول مين كسب",
-   "en": "The loss card names the winner"
-  },
-  {
-   "ar": "ديالوجات الخروج بثيم اللعبة وكل زر نصه مقروء",
-   "en": "Exit dialogs wear the game's theme, every button label reads"
-  },
-  {
-   "ar": "إشعار «فتح اللعبة» مرة واحدة لكل صاحب بدل ما يتكرر",
-   "en": "The friend-open notice lands once per friend instead of repeating"
+   "ar": "كارت الموسم بقى بتصميم تاج، والتاج على الجنب الشمال، وبار التقدّم بقى حفرة فاتحة مش بلوك غامق",
+   "en": "The season card has a crown design on its left side, and the progress bar is a soft groove instead of a dark block"
   }
- ]
+ ],
+ "patches": {
+  "130": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-130-132.ldp",
+   "sha256": "5416039f95d96f387cec56257ccf4e67f29258c4ea8975ad9617021b9d27effc",
+   "size": 2558424
+  },
+  "131": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-131-132.ldp",
+   "sha256": "2e8deeb73555cae257261f2593c4177e1436536e1cef72d2829d479362a5ef87",
+   "size": 2468320
+  }
+ }
 }
