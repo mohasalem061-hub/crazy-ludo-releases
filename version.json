@@ -1,41 +1,22 @@
 {
- "code": 122,
- "ver": "1.22",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/e4d3f9d13140d648ea5d4ca0e6c956406dea8c2d/ludo-v1.22-122.apk",
- "sha256": "1a508823b1746ca0923466bca3de37aa419fb73c806ffa5846ebaa5591ea741b",
- "date": "2026-12-06",
- "size": 34099101,
+ "code": 125,
+ "ver": "1.25",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/659f617f7a3da5978e62bc9a79708e76d957c00d/ludo-v1.25.apk",
+ "sha256": "0cc8b34e9dfd12845ac26f9a9403ed61c3759cbcd06b4ae93f9e01a23b3abb0f",
+ "date": "2026-12-07",
+ "size": 34107293,
  "notes": [
   {
-   "ar": "البلياردو مبقاش يعلّق وانت داخل: تجهيز الطربيزة بقى في الخلفية وشاشة «بنجهز الطاولة…» بتظهر مكان التجميد، والطربيزة بتتخزن بعد أول فتح",
-   "en": "Pool no longer freezes on entry: table prep runs in the background behind a preparing screen, and the table is cached after the first open"
+   "ar": "الهوكي: الغرفة بقت بتخصم رهانها هي مش 400 ثابتة، والفايز بياخد اللي اتدفع بالظبط، ومفيش عملة بتتولد من الهوا. والهوست يقدر يغيّر رهان الغرفة من اللوبي (200 لـ 50000).",
+   "en": "Hockey: a room is charged its own entry instead of a fixed 400, and the winner takes exactly what was paid in, so no coins are created. The host can set the room entry in the lobby (200 to 50000)."
   },
   {
-   "ar": "البلياردو: خصمك بيلمع بلون عصايته لما يسدد، ومن غير لمعة مكررة في الإعادة",
-   "en": "Pool: your opponent glows in his cue colour when he shoots, with no double spark on the replay"
+   "ar": "المتجر: السعر والخصم والملكية بقوا على السيرفر، والموبايل مبقاش يقدر يشتري بسعر من عنده ولا يمنح نفسه حاجة.",
+   "en": "Store: the price, the charge and ownership are decided by the server; the phone can no longer set its own price or grant itself an item."
   },
   {
-   "ar": "الرهان لكل لاعب بقى صاحب الطاولة اللي بيحدده من اللوبي (200 / 500 / 1000 / 2000 / 5000) وبعد ما الماتش يبدأ ميتغيرش، والفايز بياخد مجموع اللي اتدفع بالظبط",
-   "en": "The entry per player is the host's choice in the lobby (200 / 500 / 1000 / 2000 / 5000), locked once the match starts, and the winner takes exactly the total paid"
-  },
-  {
-   "ar": "الدومينو: زهر كل لاعب بقى على ناحيته وزهرك في النص، وشريط AUTO لما اللعب بيمشي لوحده",
-   "en": "Dominoes: each player's die sits on his own side with yours in the middle, and an AUTO banner shows when moves play themselves"
-  },
-  {
-   "ar": "كارت الدعوة بقى في كل الأوض الخمسة، وبيفضل مفتوح وبيوريك حالة كل صاحب (اتبعتت / بيتبعت / مش صحاب / مش موجود)",
-   "en": "The invite card is in all five rooms, stays open, and shows each friend's state (sent / sending / not friends / offline)"
-  },
-  {
-   "ar": "إشعار واحد بس لما صاحبك يفتح اللعبة بدل ما يتكرر كل شوية",
-   "en": "One notification when a friend comes online instead of repeats"
+   "ar": "جايزة عجلة الحظ بقت محفوظة على حسابك، ومش بتضيع لو سطّبت اللعبة من جديد.",
+   "en": "A wheel prize is saved on your account, so a reinstall does not lose it."
   }
- ],
- "patches": {
-  "121": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/e4d3f9d13140d648ea5d4ca0e6c956406dea8c2d/patch-121-122.ldp",
-   "sha256": "b994d63dfe8c723de50a98399a129ff26e6223b47781c28d380a525f0dd22598",
-   "size": 2626704
-  }
- }
+ ]
 }
