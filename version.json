@@ -1,30 +1,37 @@
 {
- "code": 132,
- "ver": "1.32",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.32.apk",
- "sha256": "99c32288f7d4e4c11c46e4800cb52756d80dd4ef50ec8283793dbb688be7c63a",
+ "code": 133,
+ "ver": "1.33",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.33.apk",
+ "sha256": "66c210c19eb43e930af776df2317c53353c7468d16328fd09785f95bbecc8822",
  "date": "2026-12-07",
  "size": 34115485,
  "notes": [
   {
-   "ar": "إصلاح أزرار تاب المكافآت: كارت الموسم والصدارة والعجلة والمكاسب ومسح السجل كلها بترد على اللمس في مكانها الصح",
-   "en": "Rewards tab: every card now answers where you tap it - season, leaderboard, wheel, tasks and the clear-log button"
+   "ar": "عدّاد كارت الدعوة بقى بينزل بالثانية (كان واقف على ١٠)",
+   "en": "The invite card clock counts down again (it used to freeze at 10)"
   },
   {
-   "ar": "كارت الموسم بقى بتصميم تاج، والتاج على الجنب الشمال، وبار التقدّم بقى حفرة فاتحة مش بلوك غامق",
-   "en": "The season card has a crown design on its left side, and the progress bar is a soft groove instead of a dark block"
+   "ar": "كارت «ادعي صديق»: زر ✕ مدوّر + الضغط بره الكارت بيقفله",
+   "en": "Invite-a-friend card: a round close button, and tapping outside the card closes it"
+  },
+  {
+   "ar": "أعلام البلاد على كروت اللوبي في لودو ودومينو، واللي مفيش عنده بلد من غير بادج",
+   "en": "Country flags on the lobby cards in ludo and dominoes; no badge when the country is unknown"
+  },
+  {
+   "ar": "فريم صورة اللاعب بقى على مقاس الحلقة مش متمطّط",
+   "en": "The avatar frame now fits its ring instead of being stretched"
+  },
+  {
+   "ar": "تاب بار صفحة مكافآتي شغال والصفحة مفتوحة: أي تاب تاني يقفلها، وزرار الرجوع شغال",
+   "en": "The tab bar is live above the rewards page: another tab closes it, and Back still works"
   }
  ],
  "patches": {
-  "130": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-130-132.ldp",
-   "sha256": "5416039f95d96f387cec56257ccf4e67f29258c4ea8975ad9617021b9d27effc",
-   "size": 2558424
-  },
-  "131": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-131-132.ldp",
-   "sha256": "2e8deeb73555cae257261f2593c4177e1436536e1cef72d2829d479362a5ef87",
-   "size": 2468320
+  "132": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-132-133.ldp",
+   "sha256": "5e620c2f5f2f4bd244528b1413e42363afa7360380b3a410e195f49e3bbbc2cd",
+   "size": 2647030
   }
  }
 }
