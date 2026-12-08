@@ -1,25 +1,21 @@
 {
- "code": 134,
- "ver": "1.34",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.34.apk",
- "sha256": "209629e07789aa64e2ad0badd1e929c11f44ba9380f80c1ddc319da051d4171c",
+ "code": 135,
+ "ver": "1.35",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.35.apk",
+ "sha256": "f2e8b3642a8d30a660624c976dfc60d51b401435ff8333479733589c0f951f5e",
  "date": "2026-12-08",
- "size": 34115485,
+ "size": 34119581,
  "notes": [
   {
-   "ar": "قفل الألعاب بقى واصل للبلياردو: لما تقفلها من الداشبورد، اللاعب بيشوف كارت «مقفولة» بالرسالة والعداد بدل ما اللعبة تفتح",
-   "en": "The game lock now reaches pool: when it is closed from the dashboard the player sees a closed card with the message and countdown instead of the game opening"
-  },
-  {
-   "ar": "ولو حاول يدخل أوضة بلياردو وهي مقفولة، بيعرف على طول بدل ما يستنى ١٠ دقايق وبعدها يقولوا أوفلاين",
-   "en": "And if they try to open a pool room while it is closed, they are told right away instead of waiting ten minutes and then seeing offline"
+   "ar": "التطبيق بقى يقرا أسعار المتجر ومؤقتات الدور من السيرفر: أي تغيير من الداشبورد بيوصل للاعب في ٥ دقايق بالكتير، من غير تحديث",
+   "en": "The app now reads shop prices and turn timers from the server: a dashboard change reaches players within five minutes, no update needed"
   }
  ],
  "patches": {
-  "133": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-133-134.ldp",
-   "sha256": "93970d6cdc09d72f1532364d7eac846dc8a0ece5aba9003783d67174ede0f1c3",
-   "size": 2645089
+  "134": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-134-135.ldp",
+   "sha256": "330e8b769b22efa25098284735a3d6187d00d70a0d70b317efd62aacf499df98",
+   "size": 2646261
   }
  }
 }
