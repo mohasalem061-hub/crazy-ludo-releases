@@ -1,33 +1,29 @@
 {
- "code": 137,
- "ver": "1.37",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.37.apk",
- "sha256": "0a5e97c2bc542e2e05f365c48d85dbe055e6fd5a90b83d05233a9a69ce9fdd50",
+ "code": 138,
+ "ver": "1.38",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.38.apk",
+ "sha256": "0037c5f2076c56049926660623dee5d62c106fc01cd0939dfb762b91815754d6",
  "date": "2026-12-08",
  "size": 34119581,
  "notes": [
   {
-   "ar": "شريط التابات معزول: أي ضغطة جواه تخصه هو، ومفيش عنصر تحته بيتضغط",
-   "en": "tab bar isolated: every tap inside it is the bar's, nothing underneath reacts"
+   "ar": "زر «ترجع للمباراة؟» بقى مايظهرش غير لو الأوضة فعلاً شغالة والخصم موجود فيها",
+   "en": "the \"go back to the match?\" offer now only appears while the room is really playing and the other player is there"
   },
   {
-   "ar": "تاب مكافآتي: زر «استلم الهدية» وكارت الترحيب بقوا بياخدوا ضغطتهم",
-   "en": "rewards tab: the claim button and the welcome card take their own taps"
+   "ar": "لو الخصم قطع، الماتش بيتحسم لك بعد 60 ثانية بدل ما تفضل تلعب مع كرسي فاضي",
+   "en": "if the other player drops, the match is decided in your favour after 60 seconds instead of leaving you playing an empty seat"
   },
   {
-   "ar": "غرف اللعب: مقعد ناقص بقى رسالة واضحة بدل ما الشاشة تقع",
-   "en": "rooms: a missing seat shows a clear message instead of killing the table"
-  },
-  {
-   "ar": "ديالوج الدعوة: النص جوّه الكبسولة بحجم أكبر وبفراغ من الجنبين، ومفيش علامة زيادة جنب العنوان",
-   "en": "invite dialog: the labels sit inside the capsule at a bigger size, with no stray mark beside the title"
+   "ar": "ولو الكل قطع في أوضة مدفوعة، الفلوس بترجع للاتنين ومحدش بيخسر",
+   "en": "and if everyone drops in a paid room, both entries are refunded and nobody loses"
   }
  ],
  "patches": {
-  "136": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-136-137.ldp",
-   "sha256": "cb428a3406b0d6832671f763830709878be0df074d092ff462c976d5683b426b",
-   "size": 2632091
+  "137": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-137-138.ldp",
+   "sha256": "94dc9f551e95e40689d30438c39a1fdd9dfab2df9acd426c5e280fdc7917bbe1",
+   "size": 2640135
   }
  }
 }
