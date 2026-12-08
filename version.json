@@ -1,25 +1,33 @@
 {
- "code": 136,
- "ver": "1.36",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.36.apk",
- "sha256": "7e6c84256b3f48cd6c2cad4a769a60edeed5aec03721a78b0d0f117b4b0b753e",
+ "code": 137,
+ "ver": "1.37",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.37.apk",
+ "sha256": "0a5e97c2bc542e2e05f365c48d85dbe055e6fd5a90b83d05233a9a69ce9fdd50",
  "date": "2026-12-08",
  "size": 34119581,
  "notes": [
   {
-   "ar": "كارت الدعوة: الإطار والصورة بيظهروا فوراً من غير تأخير",
-   "en": "invite card: frame and photo appear at once, no delay"
+   "ar": "شريط التابات معزول: أي ضغطة جواه تخصه هو، ومفيش عنصر تحته بيتضغط",
+   "en": "tab bar isolated: every tap inside it is the bar's, nothing underneath reacts"
   },
   {
-   "ar": "هيدر البلياردو: عدد الكور جنب الاسم على صف الكور",
-   "en": "pool HUD: the ball count sits on the ball row next to the name"
+   "ar": "تاب مكافآتي: زر «استلم الهدية» وكارت الترحيب بقوا بياخدوا ضغطتهم",
+   "en": "rewards tab: the claim button and the welcome card take their own taps"
+  },
+  {
+   "ar": "غرف اللعب: مقعد ناقص بقى رسالة واضحة بدل ما الشاشة تقع",
+   "en": "rooms: a missing seat shows a clear message instead of killing the table"
+  },
+  {
+   "ar": "ديالوج الدعوة: النص جوّه الكبسولة بحجم أكبر وبفراغ من الجنبين، ومفيش علامة زيادة جنب العنوان",
+   "en": "invite dialog: the labels sit inside the capsule at a bigger size, with no stray mark beside the title"
   }
  ],
  "patches": {
-  "135": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-135-136.ldp",
-   "sha256": "33ee7eb4685caf859ea8b2015c3dc60df5bfa600821961767f9d854986fc65e9",
-   "size": 2608156
+  "136": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-136-137.ldp",
+   "sha256": "cb428a3406b0d6832671f763830709878be0df074d092ff462c976d5683b426b",
+   "size": 2632091
   }
  }
 }
