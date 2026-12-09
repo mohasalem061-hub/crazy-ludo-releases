@@ -1,29 +1,35 @@
 {
- "code": 138,
- "ver": "1.38",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.38.apk",
- "sha256": "0037c5f2076c56049926660623dee5d62c106fc01cd0939dfb762b91815754d6",
- "date": "2026-12-08",
- "size": 34119581,
+ "code": 139,
+ "ver": "1.39",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.39.apk",
+ "sha256": "3a591d3814201181f4030bb5f0efebaa427569d7cb1b3e2edaaea7f13c9858ca",
+ "date": "2026-12-10",
+ "size": 34123677,
  "notes": [
   {
-   "ar": "زر «ترجع للمباراة؟» بقى مايظهرش غير لو الأوضة فعلاً شغالة والخصم موجود فيها",
-   "en": "the \"go back to the match?\" offer now only appears while the room is really playing and the other player is there"
+   "ar": "كارت اللاعب بيفتح في الخمس ألعاب: اضغط على صورة أي لاعب تظهرلك بياناته — لودو، سلم وتعبان، دومينو، هوكي، بلياردو",
+   "en": "The player card opens in all five games: tap any player's photo to see his profile - ludo, snakes, dominoes, hockey, pool"
   },
   {
-   "ar": "لو الخصم قطع، الماتش بيتحسم لك بعد 60 ثانية بدل ما تفضل تلعب مع كرسي فاضي",
-   "en": "if the other player drops, the match is decided in your favour after 60 seconds instead of leaving you playing an empty seat"
+   "ar": "في لودو الكارت بيفتح ضد الكمبيوتر كمان، وفي ٢ ضد ٢ اضغط ضغطة طويلة على كارت المقعد",
+   "en": "In ludo the card opens against the computer too, and in 2v2 a long press on a seat card opens it"
   },
   {
-   "ar": "ولو الكل قطع في أوضة مدفوعة، الفلوس بترجع للاتنين ومحدش بيخسر",
-   "en": "and if everyone drops in a paid room, both entries are refunded and nobody loses"
+   "ar": "تاب المكافآت بشكل جديد: حلقة تقدم وعداد الأيام بدل الشريط القديم",
+   "en": "A new rewards tab: a progress ring and the day counter instead of the old strip"
+  },
+  {
+   "ar": "اللي اتبعتله دعوة لعب بيشوف رد صاحبه حتى لو كان قافل التطبيق",
+   "en": "If you sent a game invite, you now see your friend's answer even with the app closed"
+  },
+  {
+   "ar": "إشعارات الداشبورت بتوصل والتطبيق مقفول",
+   "en": "Dashboard notifications now arrive while the app is closed"
+  },
+  {
+   "ar": "الأفاتار والإطار اللي بتستعمله في الأوضة لازم تكون شاريته فعلاً",
+   "en": "The avatar and frame you wear in a room must be ones you actually own"
   }
  ],
- "patches": {
-  "137": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-137-138.ldp",
-   "sha256": "94dc9f551e95e40689d30438c39a1fdd9dfab2df9acd426c5e280fdc7917bbe1",
-   "size": 2640135
-  }
- }
+ "patches": {}
 }
