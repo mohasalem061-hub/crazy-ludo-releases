@@ -1,31 +1,29 @@
 {
- "code": 145,
- "ver": "1.45",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.45.apk",
- "sha256": "7fc48b4849078bab8ef20ad4387f23798ea9ca87b1f4b350784f42adb6a674dc",
+ "code": 146,
+ "ver": "1.46",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.46.apk",
+ "sha256": "19e3505c61d851988fdab24a7b20fa796e4280aa5116e5640cf453d67bdaf757",
  "date": "2026-12-10",
- "size": 34181402,
+ "size": 34185498,
  "notes": [
   {
-   "ar": "صورتك وإطارك بيوصلوا لكل اللاعبين في كل حالة، مش رسالة مرة واحدة بتضيع",
-   "en": "Your photo and frame reach every player in every state, not a one-shot message that can be lost"
+   "ar": "شارة الموافقة على الدخول بتعتمد على حالة الغرفة، وتقدر تفتح السؤال تاني من الشارة",
+   "en": "The entry badge follows room readiness and lets you reopen the confirmation"
   },
   {
-   "ar": "الخروج من الأوقة بيشيلك من القايمة والمقعد يفضى في نفس اللحظة",
-   "en": "Leaving a room drops you from the list and frees the seat at once"
+   "ar": "ترتيب بلاطات الدومينو جوه اللوحة اتظبط في الشاشات القصيرة وعند الأركان",
+   "en": "Dominoes layout adjustments for short screens and corners"
   },
   {
-   "ar": "تقدر تغيّر مبلغ الرهان والضيف موجود، واللعبة ما بتبدأش غير لما يوافق على الرقم",
-   "en": "The stake can change while a guest is in, and the game starts only when he agrees to the amount"
-  },
-  {
-   "ar": "الهوست لما يغيّر ترابيزة البلياردو، الطرف التاني يشوفها في نفس اللحظة",
-   "en": "When the host changes the pool table, the other player sees it at once"
-  },
-  {
-   "ar": "سكن اللوحة السادس «مطبوعة» رجع للمتجر بـ20,000 دهب",
-   "en": "The sixth board skin, Printed, is back in the shop at 20,000 gold"
+   "ar": "رسالة توضح لو بدء الماتش واقف عشان لاعب لسه ما وافقش",
+   "en": "A clearer message when a match is waiting on entry confirmation"
   }
  ],
- "patches": {}
+ "patches": {
+  "145": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-145-146.ldp",
+   "sha256": "7665379f74f062c8c8e3f239e94fe26c7056832a93d210e6be63d846515ebc90",
+   "size": 2679501
+  }
+ }
 }
