@@ -1,29 +1,33 @@
 {
- "code": 147,
- "ver": "1.47",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.47.apk",
- "sha256": "871826fdd5cbc3e48b580fd36688e582550fb0231ebac9f816cdb756ea6f7722",
- "date": "2026-12-10",
- "size": 34185498,
+ "code": 148,
+ "ver": "1.48",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.48.apk",
+ "sha256": "4abb4ef5491eb5c11d7f77f3386f82981f7240a1f4df9b1d9fd514be8d9691cd",
+ "date": "2026-12-11",
+ "size": 34189594,
  "notes": [
   {
-   "ar": "عدد الطوب اللي فاضل عند كل لاعب بقى مكتوب جنب طوبه على كارته، وشريكك في الفريق كمان",
-   "en": "Every seat shows its remaining tile count as a number, partner included"
+   "ar": "علم البلد اللي على الكارت بقى هو اللي صاحبه اختاره بنفسه، مش علم طالع من لغة الجهاز",
+   "en": "The flag on a card is the one its owner picked, not one guessed from the device language"
   },
   {
-   "ar": "اللي يخرج من الأوضة كارته بتتعلّم على طول بلون أحمر بدل ما يفضل شكله عادي",
-   "en": "A seat that drops is marked at once instead of still looking present"
+   "ar": "الطوبة المقلوبة بقت بلبس الطوب بتاع صاحبها، مش اللبس الافتراضي",
+   "en": "A face-down tile now wears its owner's tile skin instead of the default"
   },
   {
-   "ar": "لون الزهر ولبس الطوب بقوا بيوصلوا مع كل تحديث للحالة، مش رسالة مرة واحدة",
-   "en": "Dice skin and tile skin ride every room state, not one-shot messages"
+   "ar": "كل حاجة على الكارت (الصورة، البرواز، العلم، لبس الطوب) بتتقري من صاحب المقعد، مسار واحد لكل المقاعد",
+   "en": "Every cosmetic on a card reads from that seat's owner, one path for all seats"
+  },
+  {
+   "ar": "نفس التصحيح في اللودو والسنيكس: علمك وعلم خصمك، ولبس الزهر، بقوا من صاحب المقعد مش من إعدادات الجهاز",
+   "en": "Same fix in Ludo and Snakes: your flag and his, and the dice skin, come from the seat's owner, not from this device"
   }
  ],
  "patches": {
-  "146": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-146-147.ldp",
-   "sha256": "ef8191e020a6af196e724dd775d65d7a86bc22873671315b2be140ce707de38b",
-   "size": 2653077
+  "147": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-147-148.ldp",
+   "sha256": "b591092c0fb8367eaaac44c5cdea11dacadc767df114359357c097d542723aa4",
+   "size": 2671457
   }
  }
 }
