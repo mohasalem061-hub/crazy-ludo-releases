@@ -1,8 +1,8 @@
 {
- "code": 143,
- "ver": "1.43",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.43.apk",
- "sha256": "91b1dd57b01dc507374ea69b051b8f27e41becf07698623ca885ebb7b88236f6",
+ "code": 144,
+ "ver": "1.44",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.44.apk",
+ "sha256": "24af37ff580f9025c611c634fdc28654d4bb6993f509ec7e38acb443644aeae9",
  "date": "2026-12-10",
  "size": 34181402,
  "notes": [
@@ -19,8 +19,8 @@
    "en": "The stake can change while a guest is in, and the game starts only when he agrees to the amount"
   },
   {
-   "ar": "الترابيزة مش بتتغير لوحدها في البلياردو بعد اليوم",
-   "en": "The pool table no longer changes by itself"
+   "ar": "الترابيزة مش بتتغير لوحدها في البلياردو: اختيارك بيتطبق من الماتش الجاي",
+   "en": "The pool table no longer changes by itself: your pick applies from the next match"
   },
   {
    "ar": "سكن اللوحة السادس «مطبوعة» رجع للمتجر بـ20,000 دهب",
