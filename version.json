@@ -1,22 +1,26 @@
 {
- "code": 141,
- "ver": "1.41",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.41.apk",
- "sha256": "f27bec0db23327b511aef0ef88051f5b24f1ad825ad36d23531639f7a86ace84",
+ "code": 142,
+ "ver": "1.42",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.42.apk",
+ "sha256": "b6680eefa3d120c8b92f6ddcae6207bafd14cb39db959b7c5980a0c2bae08c86",
  "date": "2026-12-10",
- "size": 34177306,
+ "size": 34181402,
  "notes": [
   {
-   "ar": "سكينين جداد في المتجر بـ25,000 دهب: «كلاسيك» لطاولة الدومينو و«الدرع» للعساكر",
-   "en": "Two new shop skins at 25,000 gold: Classic for the domino tiles and Armor for the pawns"
+   "ar": "سكن لوحة سادس «مطبوعة» رجع للمتجر بـ20,000 دهب",
+   "en": "The sixth board skin, Printed, is back in the store at 20,000 gold"
   },
   {
-   "ar": "سكينات الدومينو بقت كلاسيك: طاولة بيضا ونقط سودا، والوش المقلوب أبيض بنقطة سودا",
-   "en": "Domino tiles are classic now: a white tile with black pips, and a white face-down tile with a black dot"
+   "ar": "في ٢ ضد ٢ الهوست بيشوف بادج «وافق / لسه» لكل ضيف من غير ما يغطي سطر الفريق",
+   "en": "In 2v2 the host sees an agreed/pending badge on each guest without it covering the team line"
   },
   {
-   "ar": "إصلاح: السكين اللي بتشتريه بقى بيتلبس فعلًا جوه الغرف — عساكر، دومينو، ترابيزة، كيو، زهر، برواز، مطرقة",
-   "en": "Fix: a skin you buy now really shows up in the rooms - pawns, dominoes, table, cue, dice, frame, mallet"
+   "ar": "كارت فصل جوجل بقى من غير الإيميل، وصف الحساب في الإعدادات بيقول مربوط بجوجل",
+   "en": "The Google unlink card no longer shows the email, and Settings says the account is linked with Google"
+  },
+  {
+   "ar": "إصلاحات السيرفر: ربط جوجل مش بيتخطف، والاسترجاع بيكتب المحفظة الأول، والدخول المقفول بيتفك لما الغرفة تفضى",
+   "en": "Server fixes: a Google link can't be hijacked, restore writes the wallet first, and a locked entry clears when the room empties"
   }
  ],
  "patches": {}
