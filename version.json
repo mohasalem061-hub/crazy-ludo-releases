@@ -1,34 +1,22 @@
 {
- "code": 140,
- "ver": "1.40",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.40.apk",
- "sha256": "f08c2da2d7d544490c0bfbdefe806ce3e769d2d6a2f88e5c76a95ea0222289e8",
+ "code": 141,
+ "ver": "1.41",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.41.apk",
+ "sha256": "f27bec0db23327b511aef0ef88051f5b24f1ad825ad36d23531639f7a86ace84",
  "date": "2026-12-10",
- "size": 34123677,
+ "size": 34177306,
  "notes": [
   {
-   "ar": "كارت اللاعب بيفتح في الخمس ألعاب: اضغط على صورة أي لاعب تظهرلك بياناته — لودو، سلم وتعبان، دومينو، هوكي، بلياردو",
-   "en": "The player card opens in all five games: tap any player's photo to see his profile - ludo, snakes, dominoes, hockey, pool"
+   "ar": "سكينين جداد في المتجر بـ25,000 دهب: «كلاسيك» لطاولة الدومينو و«الدرع» للعساكر",
+   "en": "Two new shop skins at 25,000 gold: Classic for the domino tiles and Armor for the pawns"
   },
   {
-   "ar": "في لودو الكارت بيفتح ضد الكمبيوتر كمان، وفي ٢ ضد ٢ اضغط ضغطة طويلة على كارت المقعد",
-   "en": "In ludo the card opens against the computer too, and in 2v2 a long press on a seat card opens it"
+   "ar": "سكينات الدومينو بقت كلاسيك: طاولة بيضا ونقط سودا، والوش المقلوب أبيض بنقطة سودا",
+   "en": "Domino tiles are classic now: a white tile with black pips, and a white face-down tile with a black dot"
   },
   {
-   "ar": "تاب المكافآت بشكل جديد: حلقة تقدم وعداد الأيام بدل الشريط القديم",
-   "en": "A new rewards tab: a progress ring and the day counter instead of the old strip"
-  },
-  {
-   "ar": "اللي اتبعتله دعوة لعب بيشوف رد صاحبه حتى لو كان قافل التطبيق",
-   "en": "If you sent a game invite, you now see your friend's answer even with the app closed"
-  },
-  {
-   "ar": "إشعارات الداشبورت بتوصل والتطبيق مقفول",
-   "en": "Dashboard notifications now arrive while the app is closed"
-  },
-  {
-   "ar": "الأفاتار والإطار اللي بتستعمله في الأوضة لازم تكون شاريته فعلاً",
-   "en": "The avatar and frame you wear in a room must be ones you actually own"
+   "ar": "إصلاح: السكين اللي بتشتريه بقى بيتلبس فعلًا جوه الغرف — عساكر، دومينو، ترابيزة، كيو، زهر، برواز، مطرقة",
+   "en": "Fix: a skin you buy now really shows up in the rooms - pawns, dominoes, table, cue, dice, frame, mallet"
   }
  ],
  "patches": {}
