@@ -1,29 +1,29 @@
 {
- "code": 146,
- "ver": "1.46",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.46.apk",
- "sha256": "19e3505c61d851988fdab24a7b20fa796e4280aa5116e5640cf453d67bdaf757",
+ "code": 147,
+ "ver": "1.47",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.47.apk",
+ "sha256": "871826fdd5cbc3e48b580fd36688e582550fb0231ebac9f816cdb756ea6f7722",
  "date": "2026-12-10",
  "size": 34185498,
  "notes": [
   {
-   "ar": "شارة الموافقة على الدخول بتعتمد على حالة الغرفة، وتقدر تفتح السؤال تاني من الشارة",
-   "en": "The entry badge follows room readiness and lets you reopen the confirmation"
+   "ar": "عدد الطوب اللي فاضل عند كل لاعب بقى مكتوب جنب طوبه على كارته، وشريكك في الفريق كمان",
+   "en": "Every seat shows its remaining tile count as a number, partner included"
   },
   {
-   "ar": "ترتيب بلاطات الدومينو جوه اللوحة اتظبط في الشاشات القصيرة وعند الأركان",
-   "en": "Dominoes layout adjustments for short screens and corners"
+   "ar": "اللي يخرج من الأوضة كارته بتتعلّم على طول بلون أحمر بدل ما يفضل شكله عادي",
+   "en": "A seat that drops is marked at once instead of still looking present"
   },
   {
-   "ar": "رسالة توضح لو بدء الماتش واقف عشان لاعب لسه ما وافقش",
-   "en": "A clearer message when a match is waiting on entry confirmation"
+   "ar": "لون الزهر ولبس الطوب بقوا بيوصلوا مع كل تحديث للحالة، مش رسالة مرة واحدة",
+   "en": "Dice skin and tile skin ride every room state, not one-shot messages"
   }
  ],
  "patches": {
-  "145": {
-   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-145-146.ldp",
-   "sha256": "7665379f74f062c8c8e3f239e94fe26c7056832a93d210e6be63d846515ebc90",
-   "size": 2679501
+  "146": {
+   "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/patch-146-147.ldp",
+   "sha256": "ef8191e020a6af196e724dd775d65d7a86bc22873671315b2be140ce707de38b",
+   "size": 2653077
   }
  }
 }
