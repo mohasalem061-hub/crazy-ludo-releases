@@ -1,26 +1,30 @@
 {
- "code": 142,
- "ver": "1.42",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.42.apk",
- "sha256": "b6680eefa3d120c8b92f6ddcae6207bafd14cb39db959b7c5980a0c2bae08c86",
+ "code": 143,
+ "ver": "1.43",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.43.apk",
+ "sha256": "91b1dd57b01dc507374ea69b051b8f27e41becf07698623ca885ebb7b88236f6",
  "date": "2026-12-10",
  "size": 34181402,
  "notes": [
   {
-   "ar": "سكن لوحة سادس «مطبوعة» رجع للمتجر بـ20,000 دهب",
-   "en": "The sixth board skin, Printed, is back in the store at 20,000 gold"
+   "ar": "صورتك وإطارك بيوصلوا لكل اللاعبين في كل حالة، مش رسالة مرة واحدة بتضيع",
+   "en": "Your photo and frame reach every player in every state, not a one-shot message that can be lost"
   },
   {
-   "ar": "في ٢ ضد ٢ الهوست بيشوف بادج «وافق / لسه» لكل ضيف من غير ما يغطي سطر الفريق",
-   "en": "In 2v2 the host sees an agreed/pending badge on each guest without it covering the team line"
+   "ar": "الخروج من الأوقة بيشيلك من القايمة والمقعد يفضى في نفس اللحظة",
+   "en": "Leaving a room drops you from the list and frees the seat at once"
   },
   {
-   "ar": "كارت فصل جوجل بقى من غير الإيميل، وصف الحساب في الإعدادات بيقول مربوط بجوجل",
-   "en": "The Google unlink card no longer shows the email, and Settings says the account is linked with Google"
+   "ar": "تقدر تغيّر مبلغ الرهان والضيف موجود، واللعبة ما بتبدأش غير لما يوافق على الرقم",
+   "en": "The stake can change while a guest is in, and the game starts only when he agrees to the amount"
   },
   {
-   "ar": "إصلاحات السيرفر: ربط جوجل مش بيتخطف، والاسترجاع بيكتب المحفظة الأول، والدخول المقفول بيتفك لما الغرفة تفضى",
-   "en": "Server fixes: a Google link can't be hijacked, restore writes the wallet first, and a locked entry clears when the room empties"
+   "ar": "الترابيزة مش بتتغير لوحدها في البلياردو بعد اليوم",
+   "en": "The pool table no longer changes by itself"
+  },
+  {
+   "ar": "سكن اللوحة السادس «مطبوعة» رجع للمتجر بـ20,000 دهب",
+   "en": "The sixth board skin, Printed, is back in the shop at 20,000 gold"
   }
  ],
  "patches": {}
