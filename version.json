@@ -1,22 +1,22 @@
 {
- "code": 149,
- "ver": "1.49",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.49.apk",
- "sha256": "a9951709e0d8a50b0aeeb183bf3e97eac918be9b79807f78a5ceb36abba5aeb6",
+ "code": 150,
+ "ver": "1.50",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.50.apk",
+ "sha256": "b03cd22e82cd6baf251864451bd0d7c787ee047f56105a598988637a2d349f73",
  "date": "2026-12-11",
- "size": 34193690,
+ "size": 34214170,
  "notes": [
   {
-   "ar": "الحركة اللي السيرفر يرفضها مبقاش دورك بيقف بعدها، الأحجار بتفضل تتنقر عادي",
-   "en": "A move the server refuses no longer leaves your turn stuck: the pawns stay tappable"
+   "ar": "خريطة اللودو بقت بشكل جديد: شبكة 15×15 بألوان المرجع، وكل بيت بقى بلوك كبير فيه مربع أبيض وأربع بيادق",
+   "en": "The Ludo board has a new look: a 15x15 grid in the reference palette, and each home is one large block with a white inlay and four pawns"
   },
   {
-   "ar": "سكين حجر الخصم وبروازه بقوا جايين من صاحب المقعد نفسه مش من إعدادات جهازك",
-   "en": "The opponent's pawn skin and frame now come from the seat's owner, not from your device settings"
+   "ar": "نجوم البداية بقت بيضا والنجوم الوسطى فاتحة، ونجمة السنتر اتشالت",
+   "en": "Start stars are white and the middle stars are light; the centre star is gone"
   },
   {
-   "ar": "لو التطبيق قفل من نفسه، بقينا نعرف السبب بتفاصيل أكتر",
-   "en": "When the app closes itself, the reason now reaches the developer with more detail"
+   "ar": "البورد لسه لامع زي ما هو، بس البيت والنجوم والحدود بقوا بنفس شكل المرجع",
+   "en": "The board keeps its gloss, but the home blocks, stars and frame now match the reference"
   }
  ]
 }
