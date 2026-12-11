@@ -1,18 +1,18 @@
 {
- "code": 151,
- "ver": "1.51",
+ "code": 152,
+ "ver": "1.52",
  "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.51.apk",
- "sha256": "499af638e3e049ab766f899d62341a744f2ff9d39993a34a3b27d54fd20a405e",
+ "sha256": "d9404373d9d605d792b4d0d6a0cb1719c55c8230124e6e6b325a1878b5847280",
  "date": "2026-12-11",
  "size": 34210074,
  "notes": [
   {
-   "ar": "خريطة اللودو رجعت زي ما كانت بالظبط: البيت بالقرص اللميع والنجوم البرتقالية ونجمة السنتر",
-   "en": "The Ludo board is back exactly as it was: glossy disc homes, orange stars and the centre star"
+   "ar": "لوحة جديدة في المتجر: «كلاسيك» — خريطة 1.50 بجريد 15×15 والبيت بلوك ملوّن من غير المربع الأبيض",
+   "en": "New board skin in the store: Classic — the 1.50 board with the 15x15 grid and block homes, without the white inlay"
   },
   {
-   "ar": "الباقي كله زي 1.50، ومفيش أي تغيير تاني",
-   "en": "Everything else is unchanged from 1.50"
+   "ar": "سعرها 20000 زي باقي اللوحات، وخريطة اللعب الأساسية زي 1.51 بالظبط",
+   "en": "20000 like every other board; the default board stays exactly as it is in 1.51"
   }
  ]
 }
