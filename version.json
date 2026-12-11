@@ -1,22 +1,18 @@
 {
- "code": 150,
- "ver": "1.50",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.50.apk",
- "sha256": "b03cd22e82cd6baf251864451bd0d7c787ee047f56105a598988637a2d349f73",
+ "code": 151,
+ "ver": "1.51",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.51.apk",
+ "sha256": "499af638e3e049ab766f899d62341a744f2ff9d39993a34a3b27d54fd20a405e",
  "date": "2026-12-11",
- "size": 34214170,
+ "size": 34210074,
  "notes": [
   {
-   "ar": "خريطة اللودو بقت بشكل جديد: شبكة 15×15 بألوان المرجع، وكل بيت بقى بلوك كبير فيه مربع أبيض وأربع بيادق",
-   "en": "The Ludo board has a new look: a 15x15 grid in the reference palette, and each home is one large block with a white inlay and four pawns"
+   "ar": "خريطة اللودو رجعت زي ما كانت بالظبط: البيت بالقرص اللميع والنجوم البرتقالية ونجمة السنتر",
+   "en": "The Ludo board is back exactly as it was: glossy disc homes, orange stars and the centre star"
   },
   {
-   "ar": "نجوم البداية بقت بيضا والنجوم الوسطى فاتحة، ونجمة السنتر اتشالت",
-   "en": "Start stars are white and the middle stars are light; the centre star is gone"
-  },
-  {
-   "ar": "البورد لسه لامع زي ما هو، بس البيت والنجوم والحدود بقوا بنفس شكل المرجع",
-   "en": "The board keeps its gloss, but the home blocks, stars and frame now match the reference"
+   "ar": "الباقي كله زي 1.50، ومفيش أي تغيير تاني",
+   "en": "Everything else is unchanged from 1.50"
   }
  ]
 }
