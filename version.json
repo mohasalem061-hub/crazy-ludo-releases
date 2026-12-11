@@ -1,26 +1,18 @@
 {
- "code": 153,
- "ver": "1.53",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.53.apk",
- "sha256": "db84056cb2474e54c2f52a9ecb9f2b4fbc57ecfe86a29f8afa5ce14872e56f0b",
+ "code": 154,
+ "ver": "1.54",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.54.apk",
+ "sha256": "2b4e8a063e98462985f845dc3b4b79f2a2cc39dba819714649cfa5c15be2b2d8",
  "date": "2026-12-11",
  "size": 35975796,
  "notes": [
   {
-   "ar": "أربع ترابيزات جديدة في المتجر: t8 وt9 وt10 وt11 — كل واحدة شكل جوخ وإطار مختلف",
-   "en": "Four new tables in the store: t8, t9, t10 and t11 — each with its own felt and frame"
+   "ar": "البلياردو بقى بيعرض اسمك وأفاتارك وفريمك في الشريط العلوي زي باقي اللعبة",
+   "en": "The pool bar now shows your name, avatar and frame like the rest of the game"
   },
   {
-   "ar": "أربع عصي أسطورية جديدة للبلياردو",
-   "en": "Four new legendary pool cues"
-  },
-  {
-   "ar": "اختيار الترابيزة والعصاية بقى بأنيميشن: الجوخ بيتنضف والضوء بيلف، والعصاية بتدخل بلمعة",
-   "en": "Picking a table or a cue is now animated: the felt wipes with a frame glow and the cue slides in with a shaft shine"
-  },
-  {
-   "ar": "سكين العسكري بقى بيبان لخصمك في الغرفة",
-   "en": "Your pawn skin is now visible to the opponent in the room"
+   "ar": "البلياردو بقى يتبع لغة اللعبة: كل النصوص والإشعارات تتحول إنجليزي لما تحول اللعبة",
+   "en": "Pool now follows the app language: every string and message switches to English with the game"
   }
  ]
 }
