@@ -1,14 +1,14 @@
 {
- "code": 155,
- "ver": "1.55",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.55.apk",
- "sha256": "33f7976174ab6839343c5507bef360a7e774c004b43d63bf9919d020c55be65c",
+ "code": 156,
+ "ver": "1.56",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.56.apk",
+ "sha256": "4f609a2a71ba75ad594f4d5593c3cf7afb5a9369d58d100bdf17ad063fb5c26f",
  "date": "2026-12-12",
- "size": 35975796,
+ "size": 35979892,
  "notes": [
   {
-   "ar": "عدّاد أحجار يد الخصم في الدومينو بقى يظهر صح",
-   "en": "Dominoes: the opponent hand counter now shows the right number"
+   "ar": "كارت النهاية بيقول مين كسب من ترتيب السيرفر، وعلم كل لاعب بيظهر للخصم في البلياردو والهوكي",
+   "en": "The end card names the winner from the server's own finish order, and pool + hockey seats carry their owner's flag"
   }
  ]
 }
