@@ -1,18 +1,14 @@
 {
- "code": 154,
- "ver": "1.54",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.54.apk",
- "sha256": "2b4e8a063e98462985f845dc3b4b79f2a2cc39dba819714649cfa5c15be2b2d8",
- "date": "2026-12-11",
+ "code": 155,
+ "ver": "1.55",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.55.apk",
+ "sha256": "33f7976174ab6839343c5507bef360a7e774c004b43d63bf9919d020c55be65c",
+ "date": "2026-12-12",
  "size": 35975796,
  "notes": [
   {
-   "ar": "البلياردو بقى بيعرض اسمك وأفاتارك وفريمك في الشريط العلوي زي باقي اللعبة",
-   "en": "The pool bar now shows your name, avatar and frame like the rest of the game"
-  },
-  {
-   "ar": "البلياردو بقى يتبع لغة اللعبة: كل النصوص والإشعارات تتحول إنجليزي لما تحول اللعبة",
-   "en": "Pool now follows the app language: every string and message switches to English with the game"
+   "ar": "عدّاد أحجار يد الخصم في الدومينو بقى يظهر صح",
+   "en": "Dominoes: the opponent hand counter now shows the right number"
   }
  ]
 }
