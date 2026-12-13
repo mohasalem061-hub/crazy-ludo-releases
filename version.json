@@ -1,14 +1,14 @@
 {
- "code": 156,
- "ver": "1.56",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.56.apk",
- "sha256": "4f609a2a71ba75ad594f4d5593c3cf7afb5a9369d58d100bdf17ad063fb5c26f",
- "date": "2026-12-12",
+ "code": 157,
+ "ver": "1.57",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.57.apk",
+ "sha256": "5531fa04dbf9afd91c3bea909164407d284e94ef3ef62c2db3741b4665a724dc",
+ "date": "2026-12-13",
  "size": 35979892,
  "notes": [
   {
-   "ar": "كارت النهاية بيقول مين كسب من ترتيب السيرفر، وعلم كل لاعب بيظهر للخصم في البلياردو والهوكي",
-   "en": "The end card names the winner from the server's own finish order, and pool + hockey seats carry their owner's flag"
+   "ar": "بادج الرتبة بقى بيظهر للخصم في البلياردو والهوكي زي اللودو والدومينو، وصورة الهوكي بقت صورتك الحقيقية من الأفاتار",
+   "en": "The rank badge now shows for the opponent in pool and hockey like ludo, and the hockey card shows your real avatar photo"
   }
  ]
 }
