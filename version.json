@@ -1,14 +1,14 @@
 {
- "code": 201,
+ "code": 202,
  "ver": "2.1",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v2.1.apk",
- "sha256": "eea1137a4ecc44e0ff6a8c05ea181a925814cd6d70cdce443d37189da7fd8e28",
- "date": "2026-12-18",
- "size": 37456149,
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b202.apk",
+ "sha256": "90cb36be91a55a03e8100c1f90f6df6b04db842da23e9765fcda75a552759efd",
+ "date": "2026-12-19",
+ "size": 37460245,
  "notes": [
   {
-   "ar": "لعب أوفلاين على نفس الشبكة (LAN) وإصلاحات في الثعبان",
-   "en": "LAN offline play and snakes fixes"
+   "ar": "كارت البينج في الرئيسية تحت الدهب، تحسينات سرعة الاستجابة، وإصلاحات التحديث",
+   "en": "Ping card under the gold card, faster responses, update fixes"
   }
  ]
 }
