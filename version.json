@@ -1,14 +1,14 @@
 {
- "code": 157,
- "ver": "1.57",
- "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v1.57.apk",
- "sha256": "5531fa04dbf9afd91c3bea909164407d284e94ef3ef62c2db3741b4665a724dc",
- "date": "2026-12-13",
- "size": 35979892,
+ "code": 201,
+ "ver": "2.1",
+ "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/ludo-v2.1.apk",
+ "sha256": "eea1137a4ecc44e0ff6a8c05ea181a925814cd6d70cdce443d37189da7fd8e28",
+ "date": "2026-12-18",
+ "size": 37456149,
  "notes": [
   {
-   "ar": "بادج الرتبة بقى بيظهر للخصم في البلياردو والهوكي زي اللودو والدومينو، وصورة الهوكي بقت صورتك الحقيقية من الأفاتار",
-   "en": "The rank badge now shows for the opponent in pool and hockey like ludo, and the hockey card shows your real avatar photo"
+   "ar": "لعب أوفلاين على نفس الشبكة (LAN) وإصلاحات في الثعبان",
+   "en": "LAN offline play and snakes fixes"
   }
  ]
 }
