@@ -1,14 +1,14 @@
 {
- "code": 202,
+ "code": 204,
  "ver": "2.1",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b202.apk",
- "sha256": "90cb36be91a55a03e8100c1f90f6df6b04db842da23e9765fcda75a552759efd",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b204.apk",
+ "sha256": "06c8c64fb2cf17fdcf38d42ec8e17b59bd04bccd302f2b191e798cc0c0ce7859",
  "date": "2026-12-19",
  "size": 37460245,
  "notes": [
   {
-   "ar": "كارت البينج في الرئيسية تحت الدهب، تحسينات سرعة الاستجابة، وإصلاحات التحديث",
-   "en": "Ping card under the gold card, faster responses, update fixes"
+   "ar": "رقم البينج بقى في كارت الرئيسية بس واتشال من كل الشاشات التانية، والقياس بقى أدق",
+   "en": "Ping number only in the home card (removed from every other screen), more accurate measurement"
   }
  ]
 }
