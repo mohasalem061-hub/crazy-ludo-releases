@@ -1,14 +1,14 @@
 {
- "code": 204,
+ "code": 205,
  "ver": "2.1",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b204.apk",
- "sha256": "06c8c64fb2cf17fdcf38d42ec8e17b59bd04bccd302f2b191e798cc0c0ce7859",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b205.apk",
+ "sha256": "99c889faeb011eaa262502cd2a65ff113cfbdd56886cf0d55318bc358e38b63e",
  "date": "2026-12-19",
  "size": 37460245,
  "notes": [
   {
-   "ar": "رقم البينج بقى في كارت الرئيسية بس واتشال من كل الشاشات التانية، والقياس بقى أدق",
-   "en": "Ping number only in the home card (removed from every other screen), more accurate measurement"
+   "ar": "التحديثات بقت تيجي جوه اللعبة لوحدها، وكارت التحديث بيوضح النسخة المثبتة وآخر نسخة على السيرفر",
+   "en": "In-game updates now work, and the update card shows installed vs latest version"
   }
  ]
 }
