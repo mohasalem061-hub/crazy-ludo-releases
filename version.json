@@ -1,27 +1,33 @@
 {
- "code": 213,
+ "code": 216,
  "ver": "2.1",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b213.apk",
- "sha256": "705883359588060c3c15665c17fd6779867c57561b526f93f61e98cd4d60acd0",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b216.apk",
+ "sha256": "5947952934170d0b0dcaaab5b90ca6cce8f5f5d5a5f3800d6d34c04c1e15e46f",
  "date": "2026-12-19",
  "size": 37468437,
  "notes": [
   {
-   "ar": "١) كارت هيرو مركز المكافآت بقى مظبوط: الشريط والنص مش بيخرجوا بره الكارت. ٢) صفحة الأصدقاء: بيل «ادعُ صاحبك» بقى فوق زرار «رجوع» ومش بيركب عليه. ٣) شريط الإيموجي في اللعب بيقفل لوحده بعد ٣ ثواني. ٤) قياس داخلي لتقطيط اللعب (مش ظاهر على الشاشة).",
-   "en": "1) Rewards center hero card: the strip and caption no longer spill out of the card. 2) Friends page: the invite pill sits above Back instead of overlapping it. 3) The in-game emoji strip closes by itself after 3 seconds. 4) Internal play-lag measurement (nothing visible on screen)."
+   "ar": "١) ضغطة العسكري في اللعب الأونلاين بقت فورية: الحجر بيتحرك مع اللمسة على طول بدل ما يستنى رد السيرفر. ٢) إعادة المباراة في البلياردو بقت تشتغل حتى لو الطلب وصل والشاشة لسه بتخلص. ٣) الفويس مبقى بيتشغل مرتين عند اللي بيبعته. ٤) كارت هيرو المكافآت وبيل الأصدقاء وشريط الإيموجي اللي بيقفل بعد ٣ ثواني.",
+   "en": "1) An online pawn tap moves at once instead of waiting for the server. 2) Pool rematch now works even when the request lands while the table is still settling. 3) A voice quip no longer plays twice for the sender. 4) Rewards hero card, friends invite pill and the 3-second emoji strip."
   }
  ],
  "patches": {
+  "213": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-213-216.ldp",
+   "size": 1062213,
+   "sha256": "ba6e42379f516c56bdbf8f1eb25f7fd1eaba0aa8dcfaa02b0912fa23a08f8271",
+   "from_sha256": "705883359588060c3c15665c17fd6779867c57561b526f93f61e98cd4d60acd0"
+  },
   "212": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-212-213.ldp",
-   "size": 1060777,
-   "sha256": "1228a0ddc44042a340ee3786cd4dacda0f7586bd21afeff7073e250c2b667b5c",
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-212-216.ldp",
+   "size": 1062214,
+   "sha256": "17305f00471cb71ff6120067e1624eb5c0e404985c6df685bde7a76c9d94be02",
    "from_sha256": "6b4b3138383ccff9374067751bc10f3cc4267745e63a66d4c08e60afce713738"
   },
   "210": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-210-213.ldp",
-   "size": 1060777,
-   "sha256": "1228a0ddc44042a340ee3786cd4dacda0f7586bd21afeff7073e250c2b667b5c",
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-210-216.ldp",
+   "size": 1038034,
+   "sha256": "e9e1ee6b63bca8711105b839973a6578d205f44baed529afae67063831a006c7",
    "from_sha256": "5abf9ef4999a4617e0a2269f33a9bbd863d2de2e4b86b973ed5dd41d421d946f"
   }
  }
