@@ -1,14 +1,14 @@
 {
- "code": 206,
+ "code": 210,
  "ver": "2.1",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b206.apk",
- "sha256": "0beb89aca7ef1912006aa9c769d9ffa536e30953ad6158e8ec4dd55d61acec48",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b210.apk",
+ "sha256": "5abf9ef4999a4617e0a2269f33a9bbd863d2de2e4b86b973ed5dd41d421d946f",
  "date": "2026-12-19",
- "size": 37460245,
+ "size": 37464341,
  "notes": [
   {
-   "ar": "كارت البينج وكارت الأونلاين بقوا زي كروت الدهب، ورقم البينج أصفر. تاب المكافآت اتصمم من الأول، وباج الصفحة الفاضية بعد عجلة الحظ اتصلح، وكلمة «رجوع» بقت تحت في كل الصفحات، وقسم «طريقة اللعب» في الإعدادات اترتب ومبقى النص مش متراكب",
-   "en": "Ping and online cards now match the gold cards, with a yellow ping. The rewards tab is rebuilt, the empty-tab bug after the lucky wheel is fixed, Back sits under every page, and the play-mode section in Settings no longer overlaps its own text"
+   "ar": "وضع الإنجليزي اتكمل: الشات بقى من الشمال لليمين (رسايلك على اليمين ورسايل الخصم على الشمال)، والنصوص اللي كانت فاضلة عربي في وضع EN اتحوّلت (رسايل البوت، كروت ومتجر البلياردو، الفويسات، والأزرار)، وهيدر البورد وسطر الدور بيتبعوا اللغة أول ما تبدّلها، وخانة الكتابة والكيرسور كمان. أي حاجة بتتكلف دهب بقت بتسأل الأول وتوضّح التكلفة (عجلة الحظ وشراء الجواهر)، ومفيش خصم مرتين لو دوست مرتين.",
+   "en": "English mode is finished: chat runs left to right (your messages right, the opponent's left), the strings that stayed Arabic in EN are translated (bot lines, pool cards, store and voices, buttons), the board header and turn line follow the language the moment you switch, and so do the input field and caret. Anything that costs gold now asks first and shows the price (the lucky wheel and gem packs), and a double tap cannot charge twice."
   }
  ]
 }
