@@ -1,14 +1,22 @@
 {
- "code": 210,
+ "code": 212,
  "ver": "2.1",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b210.apk",
- "sha256": "5abf9ef4999a4617e0a2269f33a9bbd863d2de2e4b86b973ed5dd41d421d946f",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b212.apk",
+ "sha256": "6b4b3138383ccff9374067751bc10f3cc4267745e63a66d4c08e60afce713738",
  "date": "2026-12-19",
  "size": 37464341,
  "notes": [
   {
-   "ar": "وضع الإنجليزي اتكمل: الشات بقى من الشمال لليمين (رسايلك على اليمين ورسايل الخصم على الشمال)، والنصوص اللي كانت فاضلة عربي في وضع EN اتحوّلت (رسايل البوت، كروت ومتجر البلياردو، الفويسات، والأزرار)، وهيدر البورد وسطر الدور بيتبعوا اللغة أول ما تبدّلها، وخانة الكتابة والكيرسور كمان. أي حاجة بتتكلف دهب بقت بتسأل الأول وتوضّح التكلفة (عجلة الحظ وشراء الجواهر)، ومفيش خصم مرتين لو دوست مرتين.",
-   "en": "English mode is finished: chat runs left to right (your messages right, the opponent's left), the strings that stayed Arabic in EN are translated (bot lines, pool cards, store and voices, buttons), the board header and turn line follow the language the moment you switch, and so do the input field and caret. Anything that costs gold now asks first and shows the price (the lucky wheel and gem packs), and a double tap cannot charge twice."
+   "ar": "قسم «طريقة اللعب» في الإعدادات بقى بمقاس مضبوط زي باقي الصفوف - كان بيطلع أكبر من الكارت والنص بيخرج بره حدوده، واتشال خالص من إعدادات اللعبة اللي جوه الماتش ومكانه بقى في الإعدادات الرئيسية بس.",
+   "en": "The Play mode section in Settings is now sized like the other rows (it used to overflow its card), and it is gone from the in-match settings card - it lives on the main Settings page only."
   }
- ]
+ ],
+ "patches": {
+  "210": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-210-212.ldp",
+   "sha256": "ee2d24b94d55804694baf33e7868a80583cd32b67e261dd00cbe21898052aa7d",
+   "size": 1060511,
+   "from_sha256": "5abf9ef4999a4617e0a2269f33a9bbd863d2de2e4b86b973ed5dd41d421d946f"
+  }
+ }
 }
