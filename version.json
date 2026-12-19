@@ -1,21 +1,27 @@
 {
- "code": 212,
+ "code": 213,
  "ver": "2.1",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b212.apk",
- "sha256": "6b4b3138383ccff9374067751bc10f3cc4267745e63a66d4c08e60afce713738",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b213.apk",
+ "sha256": "705883359588060c3c15665c17fd6779867c57561b526f93f61e98cd4d60acd0",
  "date": "2026-12-19",
- "size": 37464341,
+ "size": 37468437,
  "notes": [
   {
-   "ar": "قسم «طريقة اللعب» في الإعدادات بقى بمقاس مضبوط زي باقي الصفوف - كان بيطلع أكبر من الكارت والنص بيخرج بره حدوده، واتشال خالص من إعدادات اللعبة اللي جوه الماتش ومكانه بقى في الإعدادات الرئيسية بس.",
-   "en": "The Play mode section in Settings is now sized like the other rows (it used to overflow its card), and it is gone from the in-match settings card - it lives on the main Settings page only."
+   "ar": "١) كارت هيرو مركز المكافآت بقى مظبوط: الشريط والنص مش بيخرجوا بره الكارت. ٢) صفحة الأصدقاء: بيل «ادعُ صاحبك» بقى فوق زرار «رجوع» ومش بيركب عليه. ٣) شريط الإيموجي في اللعب بيقفل لوحده بعد ٣ ثواني. ٤) قياس داخلي لتقطيط اللعب (مش ظاهر على الشاشة).",
+   "en": "1) Rewards center hero card: the strip and caption no longer spill out of the card. 2) Friends page: the invite pill sits above Back instead of overlapping it. 3) The in-game emoji strip closes by itself after 3 seconds. 4) Internal play-lag measurement (nothing visible on screen)."
   }
  ],
  "patches": {
+  "212": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-212-213.ldp",
+   "size": 1060777,
+   "sha256": "1228a0ddc44042a340ee3786cd4dacda0f7586bd21afeff7073e250c2b667b5c",
+   "from_sha256": "6b4b3138383ccff9374067751bc10f3cc4267745e63a66d4c08e60afce713738"
+  },
   "210": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-210-212.ldp",
-   "sha256": "ee2d24b94d55804694baf33e7868a80583cd32b67e261dd00cbe21898052aa7d",
-   "size": 1060511,
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-210-213.ldp",
+   "size": 1060777,
+   "sha256": "1228a0ddc44042a340ee3786cd4dacda0f7586bd21afeff7073e250c2b667b5c",
    "from_sha256": "5abf9ef4999a4617e0a2269f33a9bbd863d2de2e4b86b973ed5dd41d421d946f"
   }
  }
