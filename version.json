@@ -1,33 +1,39 @@
 {
- "code": 216,
+ "code": 217,
  "ver": "2.1",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b216.apk",
- "sha256": "5947952934170d0b0dcaaab5b90ca6cce8f5f5d5a5f3800d6d34c04c1e15e46f",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b217.apk",
+ "sha256": "6651426c06488907647984ef1a9974e84547a92572fcdacaaa793b7385fbdf7e",
  "date": "2026-12-19",
  "size": 37468437,
  "notes": [
   {
-   "ar": "١) ضغطة العسكري في اللعب الأونلاين بقت فورية: الحجر بيتحرك مع اللمسة على طول بدل ما يستنى رد السيرفر. ٢) إعادة المباراة في البلياردو بقت تشتغل حتى لو الطلب وصل والشاشة لسه بتخلص. ٣) الفويس مبقى بيتشغل مرتين عند اللي بيبعته. ٤) كارت هيرو المكافآت وبيل الأصدقاء وشريط الإيموجي اللي بيقفل بعد ٣ ثواني.",
-   "en": "1) An online pawn tap moves at once instead of waiting for the server. 2) Pool rematch now works even when the request lands while the table is still settling. 3) A voice quip no longer plays twice for the sender. 4) Rewards hero card, friends invite pill and the 3-second emoji strip."
+   "ar": "١) لو اللعبة فصلت وعملت خروج، لما تفتح تاني هيسألك «ترجع لنفس الأوضة؟» — اللودو لحد ٣٠ دقيقة، والهوكي والبلياردو لحد ٩٠ ثانية، وبيرجعك للعبة اللي كنت فيها بالظبط. ٢) كل حاجة من ٢١٦: العسكري بيتحرك فورًا، إعادة المباراة في البلياردو، والفويس مرة واحدة.",
+   "en": "1) If the app dropped you out, opening it again asks whether to go back to the same room - Ludo for up to 30 minutes, hockey and pool for 90 seconds - and it takes you to the right game. 2) Everything from 216: the pawn moves at once, pool rematch, and a voice plays once."
   }
  ],
  "patches": {
+  "216": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-216-217.ldp",
+   "size": 1062107,
+   "sha256": "5979b4613ced3a8cbf3ca99c57ce5eeb5dc0a0e41473df805ea0bea44ec72e91",
+   "from_sha256": "5947952934170d0b0dcaaab5b90ca6cce8f5f5d5a5f3800d6d34c04c1e15e46f"
+  },
   "213": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-213-216.ldp",
-   "size": 1062213,
-   "sha256": "ba6e42379f516c56bdbf8f1eb25f7fd1eaba0aa8dcfaa02b0912fa23a08f8271",
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-213-217.ldp",
+   "size": 1062107,
+   "sha256": "5979b4613ced3a8cbf3ca99c57ce5eeb5dc0a0e41473df805ea0bea44ec72e91",
    "from_sha256": "705883359588060c3c15665c17fd6779867c57561b526f93f61e98cd4d60acd0"
   },
   "212": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-212-216.ldp",
-   "size": 1062214,
-   "sha256": "17305f00471cb71ff6120067e1624eb5c0e404985c6df685bde7a76c9d94be02",
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-212-217.ldp",
+   "size": 1062108,
+   "sha256": "f3ed9f5e8f707e19f54e92ffb6d5d24ea9901725719fd71f826bddcca1b58205",
    "from_sha256": "6b4b3138383ccff9374067751bc10f3cc4267745e63a66d4c08e60afce713738"
   },
   "210": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-210-216.ldp",
-   "size": 1038034,
-   "sha256": "e9e1ee6b63bca8711105b839973a6578d205f44baed529afae67063831a006c7",
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-210-217.ldp",
+   "size": 1062108,
+   "sha256": "f3ed9f5e8f707e19f54e92ffb6d5d24ea9901725719fd71f826bddcca1b58205",
    "from_sha256": "5abf9ef4999a4617e0a2269f33a9bbd863d2de2e4b86b973ed5dd41d421d946f"
   }
  }
