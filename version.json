@@ -1,14 +1,14 @@
 {
- "code": 205,
+ "code": 206,
  "ver": "2.1",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b205.apk",
- "sha256": "99c889faeb011eaa262502cd2a65ff113cfbdd56886cf0d55318bc358e38b63e",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b206.apk",
+ "sha256": "0beb89aca7ef1912006aa9c769d9ffa536e30953ad6158e8ec4dd55d61acec48",
  "date": "2026-12-19",
  "size": 37460245,
  "notes": [
   {
-   "ar": "التحديثات بقت تيجي جوه اللعبة لوحدها، وكارت التحديث بيوضح النسخة المثبتة وآخر نسخة على السيرفر",
-   "en": "In-game updates now work, and the update card shows installed vs latest version"
+   "ar": "كارت البينج وكارت الأونلاين بقوا زي كروت الدهب، ورقم البينج أصفر. تاب المكافآت اتصمم من الأول، وباج الصفحة الفاضية بعد عجلة الحظ اتصلح، وكلمة «رجوع» بقت تحت في كل الصفحات، وقسم «طريقة اللعب» في الإعدادات اترتب ومبقى النص مش متراكب",
+   "en": "Ping and online cards now match the gold cards, with a yellow ping. The rewards tab is rebuilt, the empty-tab bug after the lucky wheel is fixed, Back sits under every page, and the play-mode section in Settings no longer overlaps its own text"
   }
  ]
 }
