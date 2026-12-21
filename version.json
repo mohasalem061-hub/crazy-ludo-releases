@@ -1,1 +1,21 @@
-{"code":229,"ver":"2.1","date":"2026-12-21","size":37472533,"sha256":"44a62f3fe733edb492e25de703d0a943cd7e399782a58a4036236046353fe9f3","url":"https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b229.apk","notes":[{"ar":"تحديث 2.1 (229): ١) إصلاح إعادة المباراة في كل الألعاب — الماتش بيبدأ بعد الموافقة. ٢) كارت الإعادة بقى فيه موافقة ورفض في كل الحالات. ٣) إصلاح رفض الإعادة في البلياردو.","en":"Update 2.1 (229): 1) Rematch fixed in every game - the match starts after both agree. 2) The rematch card now offers accept and decline in every case. 3) Declining a rematch in billiards fixed."}],"patches":{"228":{"url":"https://ludo-online.mohasalem061.workers.dev/dl/patch-228-229.ldp","size":983366,"sha256":"30e9bf38ccd2c6f5c9ab2fa290af9554e54edd455a8a463285d0e65068fd2727"}}}
+{
+ "code": 230,
+ "ver": "2.1",
+ "date": "2026-12-21",
+ "size": 37472533,
+ "sha256": "ff5e4f860e98e4a61797b774ec6a25ffd231ed7404bd2c92e564cea7b7f5989b",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b230.apk",
+ "notes": [
+  {
+   "ar": "تحديث 2.1 (230): ١) الإعادة بقت تشتغل لما توافق من الإشعار حتى لو الخصم ساب اللعبة. ٢) الإعادة بتبدأ بأقل دخول. ٣) الغرفة المنتهية بتفضل مفتوحة ١٠ دقايق عشان الإشعار يوصل.",
+   "en": "Update 2.1 (230): 1) Rematch works when you accept from the notification even if the opponent left the game. 2) A rematch starts at the lowest entry. 3) A finished room stays open for 10 minutes so the notification can land."
+  }
+ ],
+ "patches": {
+  "229": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-229-230.ldp",
+   "sha256": "017da75b9917716fd3924b3a78935cb0e9d761833528794d4504ceb76267f958",
+   "size": 1025069
+  }
+ }
+}
