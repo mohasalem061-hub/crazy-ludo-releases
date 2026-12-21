@@ -1,13 +1,13 @@
 {
- "code": 29,
- "ver": "1.29",
+ "code": 31,
+ "ver": "1.31",
  "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/admin/ludo-admin.apk",
- "sha256": "79ae849a9b8c984d6ee569305b720732784da381f5894e84760f03e7c69f6808",
- "size": 217055,
+ "sha256": "305ed2757dc77af73c8f617f5987f862d4d16f5a0b195d0dc78666c7b26b26eb",
+ "size": 225247,
  "notes": [
   {
-   "ar": "تحديث 1.29: بصمة أمان، التوكن متشفر، ودخول من خطوة واحدة.",
-   "en": "1.29: security fingerprint, encrypted token, one-step sign-in."
+   "ar": "تحديث 1.31: كراشات، غرف حية، سجل نشر ورفع أجزاء، إعدادات، ملاحظات لاعب، إلغاء جلسة، بصمة، دخول خطوة واحدة.",
+   "en": "1.31: crashes, live rooms, publish log + part upload, settings, player notes, session revoke, fingerprint, one-step sign-in."
   }
  ]
 }
