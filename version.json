@@ -1,21 +1,21 @@
 {
- "code": 233,
+ "code": 234,
  "ver": "2.1",
  "date": "2026-12-21",
  "size": 37472533,
- "sha256": "920a6ab07c889479bc946657290d2354e496d393237422d52a16e5dd7455229e",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b233.apk",
+ "sha256": "31e1166e96e0d53231dae08fd8b7af7780b3978dfb9daaf738e396ec9dc2adc3",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b234.apk",
  "notes": [
   {
-   "ar": "تحديث 2.1 (233): إصلاح اختفاء العسكري أثناء حركة الخصم.",
-   "en": "Update 2.1 (233): the token no longer disappears while the opponent is moving."
+   "ar": "تحديث 2.1 (234): رقم الاستجابة ظاهر جوه الأوضة، وبيتحدث مع كل قياس.",
+   "en": "Update 2.1 (234): the response-time number shows inside the room and updates with every measurement."
   }
  ],
  "patches": {
-  "232": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-232-233.ldp",
-   "sha256": "2d99f272e488a74f74d2b8a60d14b424f233cf0453c23c70408bedc5f6662df2",
-   "size": 995560
+  "233": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-233-234.ldp",
+   "sha256": "7314bd074ac098f1d5320da95f9b216406e11217efcca3ca1c40d1a88445f528",
+   "size": 970411
   }
  }
 }
