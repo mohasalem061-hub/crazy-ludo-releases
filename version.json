@@ -1,21 +1,21 @@
 {
- "code": 230,
+ "code": 231,
  "ver": "2.1",
  "date": "2026-12-21",
  "size": 37472533,
- "sha256": "ff5e4f860e98e4a61797b774ec6a25ffd231ed7404bd2c92e564cea7b7f5989b",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b230.apk",
+ "sha256": "0b6f877b0750bd54c16de9d8cb4004f7f35a10da26a5c8190263a5684eb079ca",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b231.apk",
  "notes": [
   {
-   "ar": "تحديث 2.1 (230): ١) الإعادة بقت تشتغل لما توافق من الإشعار حتى لو الخصم ساب اللعبة. ٢) الإعادة بتبدأ بأقل دخول. ٣) الغرفة المنتهية بتفضل مفتوحة ١٠ دقايق عشان الإشعار يوصل.",
-   "en": "Update 2.1 (230): 1) Rematch works when you accept from the notification even if the opponent left the game. 2) A rematch starts at the lowest entry. 3) A finished room stays open for 10 minutes so the notification can land."
+   "ar": "تحديث 2.1 (231): أداء أحسن — الحالات بتتدمج والحركة مبتتلغيش والرسم أقل في الخمول، وRTT ظاهر جوه الأوضة. والرمية مابقتش تستنى المحفظة.",
+   "en": "Update 2.1 (231): better performance - states coalesce, a move is no longer cancelled, less redraw when idle, and the in-room RTT is shown. The roll no longer waits on the wallet."
   }
  ],
  "patches": {
-  "229": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-229-230.ldp",
-   "sha256": "017da75b9917716fd3924b3a78935cb0e9d761833528794d4504ceb76267f958",
-   "size": 1025069
+  "230": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-230-231.ldp",
+   "sha256": "13b90dd3c165934d6f604348842db7a4635b62897893523e7f5a9cb05bdbb471",
+   "size": 973116
   }
  }
 }
