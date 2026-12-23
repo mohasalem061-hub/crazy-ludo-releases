@@ -1,21 +1,16 @@
 {
- "code": 234,
+ "code": 235,
  "ver": "2.1",
- "date": "2026-12-21",
- "size": 37472533,
- "sha256": "31e1166e96e0d53231dae08fd8b7af7780b3978dfb9daaf738e396ec9dc2adc3",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b234.apk",
- "notes": [
-  {
-   "ar": "تحديث 2.1 (234): رقم الاستجابة ظاهر جوه الأوضة، وبيتحدث مع كل قياس.",
-   "en": "Update 2.1 (234): the response-time number shows inside the room and updates with every measurement."
-  }
- ],
+ "date": "2026-12-23",
+ "size": 37480725,
+ "sha256": "a0a074d8e120e481f7333c81064e31e1fe62df524f23fadcfafe3b58be4d0d61",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.1-b235.apk",
+ "notes": [],
  "patches": {
-  "233": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-233-234.ldp",
-   "sha256": "7314bd074ac098f1d5320da95f9b216406e11217efcca3ca1c40d1a88445f528",
-   "size": 970411
+  "234": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-234-235.ldp",
+   "sha256": "b047067f24699bca14fae6b7b42d9824dd171f056bccb8d61bc01a9484b8d627",
+   "size": 980526
   }
  }
 }
