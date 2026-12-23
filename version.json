@@ -9,8 +9,8 @@
  "patches": {
   "234": {
    "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-234-235.ldp",
-   "sha256": "b047067f24699bca14fae6b7b42d9824dd171f056bccb8d61bc01a9484b8d627",
-   "size": 980526
+   "sha256": "9dc4b7bf5836b66df5e5398627946ed158f3c045dc97ad6f582361f6baf41856",
+   "size": 1000880
   }
  }
 }
