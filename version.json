@@ -1,111 +1,111 @@
 {
- "code": 284,
- "ver": "2.2",
+ "code": 285,
+ "ver": "2.3",
  "date": "2026-12-25",
  "size": 38439165,
- "sha256": "5dec02c1cd9733f6f48b60c07113855f0e7aa25725b47690e7ff2a204a57017e",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.2-b284.apk",
+ "sha256": "425569c0e38cef20bfb5da5f7c2f84600fcbe28af97d3d6b62489c61e6d7e1b4",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.3-b285.apk",
  "notes": [],
  "patches": {
-  "220": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-220-284.ldp",
-   "size": 1121098,
-   "sha256": "a497c5498108f975c7ab5e73ebfe831e8e78d3569ba272e9f475da75136fb345"
-  },
   "243": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-243-284.ldp",
-   "size": 1121275,
-   "sha256": "83c4994e1896958c1d8ef55c9bdf98355f75238c73f65ef99278db19f041396a"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-243-285.ldp",
+   "size": 1120680,
+   "sha256": "2da8fdc19968e7857f51d0e25c16297f52d6746dbf6c4a38bc0c2aa08089ddc9"
   },
   "244": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-244-284.ldp",
-   "size": 1121039,
-   "sha256": "c422a4224d312c184c21603411812507639c9b3fe20d6432131995b0d2d1913a"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-244-285.ldp",
+   "size": 1121708,
+   "sha256": "f7073b2c8382c1e874a3d9de8c9812cc0b5c5ec4374d783a1d9e3739e2ac09fa"
   },
   "245": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-245-284.ldp",
-   "size": 1121051,
-   "sha256": "b9dec9778db4f75c47f304898311d2ed7428730124a0564a659ebaafc25ca762"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-245-285.ldp",
+   "size": 1121985,
+   "sha256": "453a64c8709b96263531f24d54ecf66a97e10da257e52b5aeab3814fe88648f2"
   },
   "246": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-246-284.ldp",
-   "size": 1122046,
-   "sha256": "5ecb537d1e9d971214b9a23e832ef1fe038158f73cf1c378f690d796cc72424d"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-246-285.ldp",
+   "size": 1109041,
+   "sha256": "61c18826ada75529ca37289bfc6bdc7a692bfc0105eb3870be265c7204b88e38"
   },
   "247": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-247-284.ldp",
-   "size": 1121299,
-   "sha256": "e4f45060669f6b0ab212759e0196668876c92458e9cb63069070c5a35f5a40ab"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-247-285.ldp",
+   "size": 1121644,
+   "sha256": "1e00feff78ab06aea3b7dec831b8e3aedf6c45ae468f2721e9aca1e535531618"
   },
   "248": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-248-284.ldp",
-   "size": 1120836,
-   "sha256": "582852dc3047e88365d29808fc0b0a676cf925df4f5226c721119ceef193c840"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-248-285.ldp",
+   "size": 1122679,
+   "sha256": "ef0525b3013abd188a186b67de12b9ef3a97b57bbeb77b0276936f8611ce4d46"
   },
   "250": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-250-284.ldp",
-   "size": 1092731,
-   "sha256": "15e1a28dbd18d5b9f2fef0b03fac4da146deaf7960e788ef8e9b676cecfaca4c"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-250-285.ldp",
+   "size": 1122057,
+   "sha256": "8a1a172d30878ff9e8d65d955962b1f7d74ad8c2f8aec4cbb5f4d5df4ea01ca9"
   },
   "255": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-255-284.ldp",
-   "size": 1120156,
-   "sha256": "92c8df53162bdf1b86f83f76a267dac0825b17971b694a483abba82a28b62e8f"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-255-285.ldp",
+   "size": 1121916,
+   "sha256": "7a5aeff7fcdac44e7a31f8a05303d5ccf5f28bc43d899886685f2bc2d4ed0f0a"
   },
   "256": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-256-284.ldp",
-   "size": 1121111,
-   "sha256": "6c33ebacff0e347a0a88571ff4aa537030049f319309029ebb763a772da8428b"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-256-285.ldp",
+   "size": 1080265,
+   "sha256": "baa9ebfe38bcaac86aa5f9d8361b299e917b4c0fcfda0edf40dfae8a50ce71f9"
   },
   "257": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-257-284.ldp",
-   "size": 1093063,
-   "sha256": "45e8fbaf96e55c90cb29cfdb36d0f4ec5fe137ad84e681d0e9f75fde9cf26aea"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-257-285.ldp",
+   "size": 1121932,
+   "sha256": "76f017daff5a7c2bf02649ff35324cbb598ed23a0f48f58ea9e4696d4d616ad6"
   },
   "258": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-258-284.ldp",
-   "size": 1120960,
-   "sha256": "c3eee742f2a5292ecc230323ca62eec1bc32b39d9dd9cbebca7ba5f0eb1b0bdc"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-258-285.ldp",
+   "size": 1093742,
+   "sha256": "0b3b4dca0f4048bc5c17f475c94562c77e05c44759b029fba3c243bf7b7e6b17"
   },
   "268": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-268-284.ldp",
-   "size": 1080610,
-   "sha256": "bc9da98e3eb534d8cb24cb9b0c53cc812cebf407db68c2b0fc070ac305f3db16"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-268-285.ldp",
+   "size": 1121661,
+   "sha256": "bcb45604669d79c18d3b63907f2521f3a40bf309824e0176f302f6ba7b93d675"
   },
   "270": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-270-284.ldp",
-   "size": 1120985,
-   "sha256": "62220f6a8fcf4f6c0057d72b928798690ac676e9218dcbb7c504b22ea52d5192"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-270-285.ldp",
+   "size": 1121562,
+   "sha256": "0468f6b1eb3c8d79977b8977cc793546ed3aa7e4dd0b23e5990b22b89367db63"
   },
   "272": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-272-284.ldp",
-   "size": 1016428,
-   "sha256": "880064fa56ec38b6963606f3378b82d54107bdbc10ad2ea0650a41c2cdd90893"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-272-285.ldp",
+   "size": 1045836,
+   "sha256": "9cf0032291c966dbc04b547438bcfd1a62790dba888a642ed0c90670995aa997"
   },
   "273": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-273-284.ldp",
-   "size": 1045068,
-   "sha256": "157ba48e3e55585d66b69b10893ca4ec13bd260fcd964d27d4500d1ff163dde6"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-273-285.ldp",
+   "size": 1042393,
+   "sha256": "ca8d14cdc13f2aae440ece6526f8bc5ff226ee933d7618995f27b7b0a8b00c7c"
   },
   "275": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-275-284.ldp",
-   "size": 1044534,
-   "sha256": "fe69c7c7a8c22d992cae30eb9829ccb6e8f6cd1d8f0de54e23d6a2bc45c6439e"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-275-285.ldp",
+   "size": 1017031,
+   "sha256": "a8454ae69d9ec78f4acabb78df92cd53ecde77d310d2eb851450383db48fa04b"
   },
   "280": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-280-284.ldp",
-   "size": 1043143,
-   "sha256": "2fddc779b72962f027389589fc0aa0dab8a6e885d20f2c67f8c67312928a003c"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-280-285.ldp",
+   "size": 1045102,
+   "sha256": "568930c27baff5343c4b14870759f16322b64ed895abb423a15e5a41169e2b92"
   },
   "281": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-281-284.ldp",
-   "size": 1044207,
-   "sha256": "822847203189064e8237c2a9d071bcc74b102529a733bd002b8144661e0454bb"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-281-285.ldp",
+   "size": 1045274,
+   "sha256": "638e78c1e43e85d41f56dd0fbcd29f7110264a73efc66d07e9deb526d6cec6be"
   },
   "283": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-283-284.ldp",
-   "size": 1044782,
-   "sha256": "5c96d5c1bedac88112328387975565364df51bd1c3bb4ae32717d3aa8be7a857"
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-283-285.ldp",
+   "size": 1044954,
+   "sha256": "7b41d694c3e23ca99e295e4359a605d760773055c53dac72e41e9d8f8f42b754"
+  },
+  "284": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-284-285.ldp",
+   "size": 207266,
+   "sha256": "22774b07174ff22fac76a47544df54df3f5a13953a16cf50bee95bac30c164ae"
   }
  }
 }
