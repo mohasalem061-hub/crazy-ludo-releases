@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>كريزي لودو | Crazy Ludo</title>
-<meta name="description" content="كريزي لودو: لودو، تعبان شقي ودومينو في لعبة واحدة على أندرويد. أونلاين مع صحابك أو ضد الكمبيوتر. مجانية وبدون إعلانات.">
+<meta name="description" content="كريزي لودو: لودو، تعبان شقي، دومينو، بلياردو وهوكي في لعبة واحدة على أندرويد. أونلاين مع صحابك أو ضد الكمبيوتر. مجانية وبدون إعلانات.">
 <meta name="theme-color" content="#0d1a4a">
 <meta property="og:title" content="كريزي لودو | Crazy Ludo">
 <meta property="og:description" content="لودو وتعبان شقي ودومينو مع صحابك. مجانية، بدون إعلانات.">
@@ -129,16 +129,16 @@ canvas#cf{position:fixed;inset:0;pointer-events:none;z-index:50}
     <p class="surp" data-t="surp">أسلوب اللعب: مفاجأة!!</p>
     <h1 data-t="h1" data-html="1">اضرب واهرب.. <em>دي كريزي لودو!</em></h1>
     <p class="tag" data-t="tag">الزهر بيتكلم مصري</p>
-    <p class="sub" data-t="sub">لودو وتعبان شقي ودومينو في لعبة واحدة. العب أونلاين مع صحابك أو اتحدّى الكمبيوتر. مجانية وبدون إعلانات.</p>
+    <p class="sub" data-t="sub">لودو وتعبان شقي ودومينو وبلياردو وهوكي في لعبة واحدة. العب أونلاين مع صحابك أو اتحدّى الكمبيوتر. مجانية وبدون إعلانات.</p>
     <a class="cta" id="dl" href="https://ludo-online.mohasalem061.workers.dev/dl/ludo-v2.4-b286.apk" rel="noopener"><span data-t="dl">⬇ حمّل اللعبة</span><small id="dlsmall" data-t="dlsmall">ملف APK لأندرويد</small></a>
-    <p class="meta"><span data-t="ver">آخر إصدار</span>: <b id="verv">2.1</b> · <span data-t="size">حوالي 36 ميجا</span> · <span data-t="free">مجانية</span></p>
+    <p class="meta"><span data-t="ver">آخر إصدار</span>: <b id="verv">2.4</b> · <span data-t="size">حوالي 38.4 ميجا</span> · <span data-t="free">مجانية</span></p>
   </div>
 </header>
 
 <section>
   <div class="wrap">
-    <h2 class="rv" data-t="s_games">تلات ألعاب في تطبيق واحد</h2>
-    <p class="lead rv" data-t="s_games_p">اختار اللي على مزاجك. كلهم أونلاين مع صحابك أو ضد الكمبيوتر.</p>
+    <h2 class="rv" data-t="s_games">خمس ألعاب في تطبيق واحد</h2>
+    <p class="lead rv" data-t="s_games_p">لودو · تعبان · دومينو · بلياردو · هوكي. كلهم أونلاين مع صحابك أو ضد الكمبيوتر.</p>
     <div class="cards">
       <div class="card rv" style="--c:#FFC53D"><img class="gi" src="assets/g1.webp" alt="" width="256" height="223" loading="lazy"><h3 data-t="g1">لودو المجنونة</h3><p data-t="g1p">اللودو اللي بتعرفه، بس بدماغ مصرية. أربع لاعبين، وكل واحد يوصّل حجره الأول.</p></div>
       <div class="card rv" style="--c:#4caf50"><img class="gi" src="assets/g2.webp" alt="" width="256" height="229" loading="lazy"><h3 data-t="g2">التعبان الشقي</h3><p data-t="g2p">السلم والتعبان الكلاسيكي. أول واحد يوصل 100 يكسب، والتعبان مش بيرحم.</p></div>
@@ -228,9 +228,9 @@ canvas#cf{position:fixed;inset:0;pointer-events:none;z-index:50}
 <script>
 const T={ar:{},en:{
 brand:"Crazy Ludo",tag:"The dice talk Egyptian",surp:"Play style: SURPRISE!!",navdl:"Download",h1:"Hit and run.. <em>this is Crazy Ludo!</em>",
-sub:"Ludo, Snake race and Dominoes in one game. Play online with friends or take on the computer. Free, no ads.",
+sub:"Ludo, Snake race, Dominoes, Pool and Hockey in one game. Play online with friends or take on the computer. Free, no ads.",
 dl:"⬇ Download the game",dlsmall:"Android APK file",ver:"Latest version",size:"about 6 MB",free:"Free",
-s_games:"Three games, one app",s_games_p:"Pick your mood. All of them work online with friends or against the computer.",
+s_games:"Five games, one app",s_games_p:"Ludo · Snake · Dominoes · Pool · Hockey. All of them work online with friends or against the computer.",
 g1:"Crazy Ludo",g1p:"The Ludo you know, with an Egyptian twist. Four players, first to bring all pawns home.",
 g2:"Crazy Snake",g2p:"The classic snakes and ladders race to 100. The snakes show no mercy.",g3:"Dominoes",g3p:"Draw and block. Play online or against the computer.",
 s_roll:"Try the dice",s_roll_p:"Tap the dice. (Just for fun, not the game itself.)",
@@ -262,7 +262,7 @@ if(sl==="en"||(!sl&&!/^ar/i.test(navigator.language||"ar")))setLang("en");
 function applyManifest(j){if(!j||!/^https:\/\//.test(String(j.url||"")))return;
  document.getElementById("dl").href=j.url;document.getElementById("dl2").href=j.url;
  if(j.ver)document.getElementById("verv").textContent=j.ver;
- if(j.size){const mb=Math.round(j.size/1048576*10)/10;
+ if(j.size){const mb=Math.round(j.size/1e6*10)/10;
   T.ar.size="حوالي "+mb+" ميجا";T.en.size="about "+mb+" MB";
   document.querySelectorAll('[data-t="size"]').forEach(e=>{e.textContent=T[document.documentElement.lang].size});}}
 fetch("https://ludo-online.mohasalem061.workers.dev/version",{cache:"no-cache"}).then(r=>r.json()).then(applyManifest).catch(()=>{
