@@ -10,13 +10,13 @@
 
 | البند | القيمة |
 |---|---|
-| الإصدار الحالي (الحي) | `2.7` · `versionCode 289` · 37,649,389 بايت · `sha256 991e6c15132d5914a15ee288a80bc2d9ba96807443bfb67e87883b5b2e11327b` |
-| الرجوع | `2.6` · `versionCode 288` · 37,649,389 بايت · `sha256 f972e42f7e55b2b7014320ac45ba20d43a7c4b944a3068e2673bded60f14af6e` |
+| الإصدار الحالي (الحي) | `2.9` · `versionCode 291` · 37,649,389 بايت · `sha256 d85108d103fb1649637a76265c926c148fbb782b039a21a2d31bd9949eb0575c` (اتنشر ٢٦ ديسمبر ٢٢:١١:٤٩) |
+| الرجوع | `2.8` · `versionCode 290` · 37,649,389 بايت · `sha256 f3c59ad2e8a631e7671282a685ad542bfd30aa1285bc20286f0b8a39c10d13e4` |
 | اللغة والتقنية | Java خالص (مفيش Kotlin) · `minSdkVersion 21` · `targetSdkVersion 34` · `compileSdk 34` |
 | الكود | 137 ملف جافا · 39,423 سطر (أكبرهم `BoardView.java` 8,483 سطر) |
 | التوقيع | `ludo.keystore` · شهادة `ED:AE:55:B7…` · `sha256 edae55b706449ef260c875c2a61bf9ec16c944cec7af5ee85426c83ebb991088` |
 | السيرفر | Worker `ludo-online` على `ludo-online.mohasalem061.workers.dev` |
-| التحديث الذاتي | `Config.SELF_UPDATE = true` · `Updater.CURRENT_CODE = 289` · `Config.UPDATE_HOST` = نفس الدومين |
+| التحديث الذاتي | `Config.SELF_UPDATE = true` · `Updater.CURRENT_CODE = 291` · `Config.UPDATE_HOST` = نفس الدومين |
 
 **مين بيلعب:** أونلاين (غرف بكود أو لينك دعوة، ٢ أو ٤ لاعبين في اللودو، ٢ في البلياردو والهوكي، ٢/٣/٤ في الدومينو)، أوفلاين (ضد بوتات بمستويات)، ولعب محلي على نفس التليفون (٢–٤ على نفس الجهاز)، وLAN عبر `LanTransport` (MulticastLock + سيرفر محلي).
 
@@ -55,10 +55,11 @@
 | `/crash` · `/report` · `/rtt-report` · `/bancheck` | الكراشات والبلاغات وقياس الـRTT والحظر |
 | `/delta` · `/delta/seen` | فروق حالة اللاعب |
 | `/admin` · `/admin/api/*` | اللوحة: `overview` · `players` · `player` · `rooms` · `rooms-live` · `tune` · `release` · `deploys` · `crashes` · `gamestats` · `versions` · `bans` · `gold` · `ledger` … |
+| `GET /admin/api/errors` | مراقبة الأخطاء: بيرجّع العدادات (`cnt:gs:<يوم>:<name>` لـ buy/signup/match/errors) وآخر ٤٠ خطأ، TTL ١٤ يوم، ومحتاج صلاحية `pl` |
 
 ### التخزين والبايندنجز
 
-- **KV** لتخزين حالة اللاعب والمحفظة والبروفايل (`env.STORE` / `env.STORE_SHARDS` / `env.WALLET` / `env.HUB` / `env.PRESENCE`) — مفتاح اللاعب `p:<id>` وجواه `prof` (منها `own_*` الملكية و`rw_*` المكافآت) والذهب والجواهر.
+- **KV** لتخزين حالة اللاعب والمحفظة والبروفايل (`env.STORE` / `env.STORE_SHARDS` / `env.WALLET` / `env.HUB` / `env.PRESENCE`) — مفتاح اللاعب `p:<id>` وجواه `prof` (منها `own_*` الملكية و`rw_*` المكافآت) والذهب والجواهر. `stat:gold` بيتكتب في نفس معاملة الرصيد (مش كتابة منفصلة)، والعدّاد بيمشي على كل المفاتيح مش أول ١٠٠٠. وعدّادات المراقبة `cnt:gs:<يوم>:<name>` (buy · signup · match · errors) بتتكتب مع غلاف الأخطاء وبتتقري من `/admin/api/errors`.
 
 - **Durable Objects** للغرف: `ROOM` (لودو/دومينو/تعبان) · `POOL` (بلياردو) · `HOCKEY` (هوكي) · `HUB`/`PRESENCE` للحضور والإشعارات.
 
@@ -69,11 +70,10 @@
 ```json
 "timers": {"turn": 60000, "turn2": 40000, "domTurn": 40000, "domPace": 3000, "idle": 1800000, "verdict": 15000}
 "entry":  {"min": 200, "max": 50000, "step": 100}
-"vc":     {"count": 49, "paid": 3000}
 "prices": {"fr": [34 سعر], "d": [15], "ds": [15], "pn": [18], "bd": [9], "cue": [12], "ml": [6], "tbl": [14]}
 ```
 
-`turn` = البلياردو (٦٠ ثانية) · `turn2` = اللودو والتعبان (٤٠) · `domTurn` = الدومينو (٤٠) · `domPace` = إيقاع البوت في الدومينو (٣ ثواني) · `idle` = مهلة الخمول (٣٠ دقيقة) · `verdict` = مهلة حسم النتيجة. التغيير من `/admin/api/tune` وبيوصل كل الـisolates بعد ~٧٠ ثانية (كاش ٦٠ ثانية).
+`turn` = البلياردو (٦٠ ثانية) · `turn2` = اللودو والتعبان (٤٠) · `domTurn` = الدومينو (٤٠، والافتراضي في كود الوركر `DOM_TURN_MS` بقى ٤٠ ثانية بعد ما كان ٢٠) · `domPace` = إيقاع البوت في الدومينو (٣ ثواني) · `idle` = مهلة الخمول (٣٠ دقيقة) · `verdict` = مهلة حسم النتيجة. التغيير من `/admin/api/tune` وبيوصل كل الـisolates بعد ~٧٠ ثانية (كاش ٦٠ ثانية).
 
 ---
 
@@ -273,4 +273,4 @@
 
 ---
 
-*اتكتب من شجرة `b289` ونسخة الوركر المحفوظة ٢٥ ديسمبر و`/cfg` الحي — ٢٦ ديسمبر ٢٠٢٦.*
+*اتكتب من شجرة `b289` ونسخة الوركر المحفوظة ٢٥ ديسمبر و`/cfg` الحي — ٢٦ ديسمبر ٢٠٢٦. تحديث ٢.٩/٢٩١ (٢٦ ديسمبر ٢٢:٢٦): أرقام النسخة والرجوع، تايمر الدومينو الافتراضي ٤٠، و`/admin/api/errors` وعدّادات `cnt:gs:` وكتابة `stat:gold` في نفس المعاملة.*
