@@ -1,13 +1,14 @@
 {
- "code": 31,
- "ver": "1.31",
+ "code": 32,
+ "ver": "1.32",
  "url": "https://raw.githubusercontent.com/mohasalem061-hub/crazy-ludo-releases/main/admin/ludo-admin.apk",
- "sha256": "305ed2757dc77af73c8f617f5987f862d4d16f5a0b195d0dc78666c7b26b26eb",
- "size": 225247,
+ "sha256": "a97de670b8c751dbb55a7b2ba4299f7494b7b71683dbdb2cf76a18dd132661f8",
+ "size": 229343,
+ "date": "2026-12-27",
  "notes": [
   {
-   "ar": "تحديث 1.31: كراشات، غرف حية، سجل نشر ورفع أجزاء، إعدادات، ملاحظات لاعب، إلغاء جلسة، بصمة، دخول خطوة واحدة.",
-   "en": "1.31: crashes, live rooms, publish log + part upload, settings, player notes, session revoke, fingerprint, one-step sign-in."
+   "ar": "تحديث 1.32: شاشة الأخطاء بتصنيف الويب الجديد، وشاشة تدقيق الفويسات، وباقي الشاشات زي ما هي.",
+   "en": "1.32: errors screen with the new web classification, and a voice-audit screen; other screens unchanged."
   }
  ]
 }
