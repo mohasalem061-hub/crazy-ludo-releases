@@ -11,5 +11,16 @@
    "en": "updater loop fix: internal code is generated from versionCode at build time"
   }
  ],
- "patches": {}
+ "patches": {
+  "298": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-298-300.ldp",
+   "size": 1050164,
+   "sha256": "db5120d7461f2ccd2add36ca105745de53d1a1f3fcc5bfc9fe0dfe234125fba3"
+  },
+  "299": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-299-300.ldp",
+   "size": 1032016,
+   "sha256": "8225100e0b8eb556012e9b834ee79d70aed86e5eef940db4805058017e69102d"
+  }
+ }
 }
