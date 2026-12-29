@@ -1,101 +1,21 @@
 {
- "code": 298,
- "ver": "3.6",
- "date": "2026-12-27",
- "size": 37649389,
- "sha256": "3e8a59618e5bdee6783dabd132b6b197d9006bc34d525734ea8df990ce1889f9",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v3.6-b298.apk",
- "notes": [],
+ "code": 299,
+ "ver": "3.7",
+ "date": "2026-12-29",
+ "size": 37657581,
+ "sha256": "8e8e4ba755ff41212444e2b3f49c58a6bd6c4348115d0633167e2acd2f89be92",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v3.7-b299.apk",
+ "notes": [
+  {
+   "ar": "إصلاحات 3.7: كارت أوضة التدريب، شاشة أوضة الهوكي، كود الأوضة الغلط، تعليق الدور، الدومينو، خروج الهوكي",
+   "en": ""
+  }
+ ],
  "patches": {
-  "273": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-273-298.ldp",
-   "size": 1017231,
-   "sha256": "152d05c7157923a3ffb63e45355a59ec394661e2b8bc530baff79e9d6bdf57ec"
-  },
-  "275": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-275-298.ldp",
-   "size": 1058264,
-   "sha256": "4460b18950429a9a36eee966cb833b465954490a49d989911831682b21322619"
-  },
-  "280": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-280-298.ldp",
-   "size": 1032115,
-   "sha256": "ecfc674cf389020ee81b0ae5352ae09055801aa1ff997e6c9afe7d91278ef469"
-  },
-  "281": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-281-298.ldp",
-   "size": 1061128,
-   "sha256": "1d04be004d47cec9589fbd51714797b5118acbdd0c93cb0305e0327962c83bd3"
-  },
-  "283": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-283-298.ldp",
-   "size": 1031484,
-   "sha256": "257f62459622e528eecdf1f9d0445dfebfd8b42928bfa7f78c3979609f862552"
-  },
-  "284": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-284-298.ldp",
-   "size": 1081073,
-   "sha256": "3ab11193182845d4dc490625cb7201137047bb2eca1dfd8c200f10bb4d3c9c95"
-  },
-  "285": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-285-298.ldp",
-   "size": 1074429,
-   "sha256": "2c616c76472628906acfddaa7ea7b4e370cfe381c7383fc38da2c2e1ddd58a7f"
-  },
-  "286": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-286-298.ldp",
-   "size": 1080923,
-   "sha256": "e32f9b09a4a65342abe2546a65698631d825cc1732c859a4acff4bab45a25bc6"
-  },
-  "287": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-287-298.ldp",
-   "size": 1056760,
-   "sha256": "94f56bd51b0fef1628eb1b6b0248802994fb005336c96f024484e3d852d09b6d"
-  },
-  "288": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-288-298.ldp",
-   "size": 1029099,
-   "sha256": "ba9f49f88070054c10eb74ae4f01e531676d0e90bc6d1fdc8dec3becb70ddb8f"
-  },
-  "289": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-289-298.ldp",
-   "size": 1055793,
-   "sha256": "75cc3540984ae7e1aff4ca0330987e8c63c30efd01bc1bc8472fc5aa0c937098"
-  },
-  "290": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-290-298.ldp",
-   "size": 1023758,
-   "sha256": "01867a76e3c08b43fc668cd38dd73f57cc76891ea328c647654961ddc436933c"
-  },
-  "291": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-291-298.ldp",
-   "size": 1039588,
-   "sha256": "2c83e5b194eeb27cb61b88610c97dee91c71e17434582e7db451543615ca9492"
-  },
-  "293": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-293-298.ldp",
-   "size": 1022803,
-   "sha256": "23b4ad1ab015bc36d0be754e0da6e187473ca0b55013df454cf5434ac0bb9a73"
-  },
-  "294": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-294-298.ldp",
-   "size": 1011649,
-   "sha256": "0be285d6f3f0b184f408c3f25ffb1704c36510a5e9fec9573d176b3254d7826a"
-  },
-  "295": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-295-298.ldp",
-   "size": 1031901,
-   "sha256": "d21dd4f5a2c7c8477546a386bd230c523adcc89491d0fe295034ee545f83ec7c"
-  },
-  "296": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-296-298.ldp",
-   "size": 980486,
-   "sha256": "dbf5858127535ad98f54d2085ffa07461deabc95c4a134b746470585897d9bdc"
-  },
-  "297": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-297-298.ldp",
-   "size": 1002539,
-   "sha256": "f210de0d0c9d04326732654acc510124f146b2b197dbf277b7461f42d369e62f"
+  "298": {
+   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-298-299.ldp",
+   "size": 1050468,
+   "sha256": "b64a0a9dfcda24821fe44c6b970a4cf5d5dc932486ab1ae12dfeef533ae6b747"
   }
  }
 }
