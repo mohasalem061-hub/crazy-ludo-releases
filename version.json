@@ -1,21 +1,15 @@
 {
- "code": 299,
- "ver": "3.7",
+ "code": 300,
+ "ver": "3.0",
  "date": "2026-12-29",
  "size": 37657581,
- "sha256": "8e8e4ba755ff41212444e2b3f49c58a6bd6c4348115d0633167e2acd2f89be92",
- "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v3.7-b299.apk",
+ "sha256": "fa98792db21e2d48223e7003c71962be9977eccaad3f687f7dffb3303fb19555",
+ "url": "https://ludo-online.mohasalem061.workers.dev/dl/ludo-v3.0-b300.apk",
  "notes": [
   {
-   "ar": "إصلاحات 3.7: كارت أوضة التدريب، شاشة أوضة الهوكي، كود الأوضة الغلط، تعليق الدور، الدومينو، خروج الهوكي",
-   "en": ""
+   "ar": "إصلاح حلقة التحديث: رقم النسخة الداخلي بقى بيتولّد من versionCode وقت البيلد بدل ثابت قديم، فالتطبيق مبقاش يعرض تحديث لنفسه",
+   "en": "updater loop fix: internal code is generated from versionCode at build time"
   }
  ],
- "patches": {
-  "298": {
-   "url": "https://ludo-online.mohasalem061.workers.dev/dl/patch-298-299.ldp",
-   "size": 1050468,
-   "sha256": "b64a0a9dfcda24821fe44c6b970a4cf5d5dc932486ab1ae12dfeef533ae6b747"
-  }
- }
+ "patches": {}
 }
